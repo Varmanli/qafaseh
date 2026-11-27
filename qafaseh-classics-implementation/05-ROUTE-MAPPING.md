@@ -6,7 +6,7 @@
 |---|---|---|---|---|---|
 | / | /classics/ferdowsi | عمومی | منتقل؛ نیازمند QA مطابق گزارش 10 | /classics/ferdowsi | پیشنهاد 301 پس از انتشار آینده |
 | /about | /classics/ferdowsi/about | عمومی | منتقل؛ نیازمند QA مطابق گزارش 10 | /classics/ferdowsi/about | پیشنهاد 301 پس از انتشار آینده |
-| /admin/(protected) | /admin/classics/ferdowsi/(protected) | مدیریت؛ Auth میزبان | منتقل؛ نیازمند QA مطابق گزارش 10 | /admin/classics/ferdowsi/(protected) | پیشنهاد 301 پس از انتشار آینده |
+| /admin | /admin/classics/ferdowsi | مدیریت؛ Auth میزبان | منتقل؛ نیازمند QA مطابق گزارش 10 | /admin/classics/ferdowsi | پیشنهاد 301 پس از انتشار آینده |
 | /admin/characters | /admin/classics/ferdowsi/characters | مدیریت؛ Auth میزبان | منتقل؛ نیازمند QA مطابق گزارش 10 | /admin/classics/ferdowsi/characters | پیشنهاد 301 پس از انتشار آینده |
 | /admin/characters/new | /admin/classics/ferdowsi/characters/new | مدیریت؛ Auth میزبان | منتقل؛ نیازمند QA مطابق گزارش 10 | /admin/classics/ferdowsi/characters/new | پیشنهاد 301 پس از انتشار آینده |
 | /admin/characters/[id]/edit | /admin/classics/ferdowsi/characters/[id]/edit | مدیریت؛ Auth میزبان | منتقل؛ نیازمند QA مطابق گزارش 10 | /admin/classics/ferdowsi/characters/[id]/edit | پیشنهاد 301 پس از انتشار آینده |
