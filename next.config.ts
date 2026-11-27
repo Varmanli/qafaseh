@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import {execFileSync} from "node:child_process";
 
 /**
  * هاست‌های مجاز برای next/image. هاست‌های رایجِ ذخیره‌سازی را به‌صورت صریح
@@ -68,9 +69,15 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   output: "standalone",
-  // Local migration databases, backups and reference clones are never runtime assets.
+  compiler: {
+    // Instrumentation traces must be pruned before Next copies the standalone bundle.
+    runAfterProductionCompile: async ({projectDir}) => {
+      execFileSync(process.execPath,["scripts/prune-local-build-artifacts.mjs","--before-standalone"],{cwd:projectDir});
+    },
+  },
+  // Include non-route entries such as instrumentation: runtime data is never a build asset.
   outputFileTracingExcludes: {
-    "/*": ["./.local-upload-metadata/**/*", "./qafaseh-classics-implementation/**/*", "./qafaseh-classics-audit/**/*", "./artifacts/**/*"],
+    "**/*": ["./.local-upload-metadata/**/*", "./qafaseh-classics-implementation/**/*", "./qafaseh-classics-audit/**/*", "./artifacts/**/*"],
   },
   cacheMaxMemorySize: 16 * 1024 * 1024,
   outputFileTracingIncludes: {
