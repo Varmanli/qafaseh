@@ -1,0 +1,281 @@
+TAP version 13
+# Subtest: password signup keeps phone unverified and preserves secure OTP flows
+    # Subtest: phone step validates without creating accounts; final API rejects bypass and weak passwords
+    ok 1 - phone step validates without creating accounts; final API rejects bypass and weak passwords
+      ---
+      duration_ms: 68.0015
+      type: 'test'
+      ...
+    # Subtest: successful API signup creates a hashed unverified account, session and password login
+    ok 2 - successful API signup creates a hashed unverified account, session and password login
+      ---
+      duration_ms: 982.334
+      type: 'test'
+      ...
+    # Subtest: concurrent signup creates one account and leaves an existing owner's password intact
+    ok 3 - concurrent signup creates one account and leaves an existing owner's password intact
+      ---
+      duration_ms: 1911.3236
+      type: 'test'
+      ...
+    # Subtest: unverified phone cannot recover a password or log in by OTP; same authenticated account can verify later
+    ok 4 - unverified phone cannot recover a password or log in by OTP; same authenticated account can verify later
+      ---
+      duration_ms: 669.0242
+      type: 'test'
+      ...
+    # Subtest: server flag blocks password signup even with an older ticket, while enabled OTP still works
+    ok 5 - server flag blocks password signup even with an older ticket, while enabled OTP still works
+      ---
+      duration_ms: 261.8492
+      type: 'test'
+      ...
+    # Subtest: shared limits bound both phone checks and final submissions
+    ok 6 - shared limits bound both phone checks and final submissions
+      ---
+      duration_ms: 35.7593
+      type: 'test'
+      ...
+    1..6
+ok 1 - password signup keeps phone unverified and preserves secure OTP flows
+  ---
+  duration_ms: 4942.5989
+  type: 'test'
+  ...
+# Subtest: security transactions resist concurrent abuse
+    # Subtest: new rate-limit migration applies and concurrent requests share an atomic allowance
+    ok 1 - new rate-limit migration applies and concurrent requests share an atomic allowance
+      ---
+      duration_ms: 585.6559
+      type: 'test'
+      ...
+    # Subtest: reset token succeeds exactly once under concurrent requests
+    ok 2 - reset token succeeds exactly once under concurrent requests
+      ---
+      duration_ms: 1681.1861
+      type: 'test'
+      ...
+# [email] Development mode: email delivery skipped.
+    # Subtest: parallel OTP issuance creates one code and parallel verification consumes it once
+    ok 3 - parallel OTP issuance creates one code and parallel verification consumes it once
+      ---
+      duration_ms: 32.5223
+      type: 'test'
+      ...
+    # Subtest: parallel wrong OTP guesses cannot bypass the five-attempt ceiling
+    ok 4 - parallel wrong OTP guesses cannot bypass the five-attempt ceiling
+      ---
+      duration_ms: 13.9742
+      type: 'test'
+      ...
+    # Subtest: Google linking revokes passwords and sessions from unverified registrations
+    ok 5 - Google linking revokes passwords and sessions from unverified registrations
+      ---
+      duration_ms: 6.7697
+      type: 'test'
+      ...
+    # Subtest: updated spreadsheet parser imports normal files and bounds untrusted rows
+    ok 6 - updated spreadsheet parser imports normal files and bounds untrusted rows
+      ---
+      duration_ms: 186.2006
+      type: 'test'
+      ...
+    1..6
+ok 2 - security transactions resist concurrent abuse
+  ---
+  duration_ms: 3462.016
+  type: 'test'
+  ...
+# Subtest: SMS OTP creates and links accounts safely under concurrent requests
+    # Subtest: parallel issuance and redemption produce one new account and one successful login
+    ok 1 - parallel issuance and redemption produce one new account and one successful login
+      ---
+      duration_ms: 176.6174
+      type: 'test'
+      ...
+    # Subtest: parallel failed guesses respect the five-attempt ceiling
+    ok 2 - parallel failed guesses respect the five-attempt ceiling
+      ---
+      duration_ms: 21.5319
+      type: 'test'
+      ...
+    # Subtest: linking requires the requesting account and current session, preserving its library
+    ok 3 - linking requires the requesting account and current session, preserving its library
+      ---
+      duration_ms: 23.8336
+      type: 'test'
+      ...
+    # Subtest: provider failure leaves no redeemable SMS challenge
+    ok 4 - provider failure leaves no redeemable SMS challenge
+      ---
+      duration_ms: 4.5759
+      type: 'test'
+      ...
+# [email] Development mode: email delivery skipped.
+    # Subtest: optional email login proves ownership and removes an unverified registration's password
+    ok 5 - optional email login proves ownership and removes an unverified registration's password
+      ---
+      duration_ms: 12.9368
+      type: 'test'
+      ...
+    # Subtest: phone signup requires a password and phone proof without overwriting an existing account
+    ok 6 - phone signup requires a password and phone proof without overwriting an existing account
+      ---
+      duration_ms: 993.6633
+      type: 'test'
+      ...
+    # Subtest: SMS recovery is one-use, keeps the library and does not verify the account email
+    ok 7 - SMS recovery is one-use, keeps the library and does not verify the account email
+      ---
+      duration_ms: 838.203
+      type: 'test'
+      ...
+    # Subtest: failed email delivery does not pretend success or leave a redeemable challenge
+    ok 8 - failed email delivery does not pretend success or leave a redeemable challenge
+      ---
+      duration_ms: 1020.239
+      type: 'test'
+      ...
+    1..8
+ok 3 - SMS OTP creates and links accounts safely under concurrent requests
+  ---
+  duration_ms: 4273.8197
+  type: 'test'
+  ...
+# Subtest: category cover persistence, public counts and article navigation
+    # Subtest: migration applies repeatedly without losing categories
+    ok 1 - migration applies repeatedly without losing categories
+      ---
+      duration_ms: 31.3444
+      type: 'test'
+      ...
+    # Subtest: cover changes preserve the slug and omitted covers; null removes the image
+    ok 2 - cover changes preserve the slug and omitted covers; null removes the image
+      ---
+      duration_ms: 12.2697
+      type: 'test'
+      ...
+    # Subtest: public cards count only visible articles, including empty categories
+    ok 3 - public cards count only visible articles, including empty categories
+      ---
+      duration_ms: 2.4079
+      type: 'test'
+      ...
+    # Subtest: pagination shows every article exactly once and keeps categories isolated
+    ok 4 - pagination shows every article exactly once and keeps categories isolated
+      ---
+      duration_ms: 17.5867
+      type: 'test'
+      ...
+    1..4
+ok 4 - category cover persistence, public counts and article navigation
+  ---
+  duration_ms: 2642.1555
+  type: 'test'
+  ...
+# {"syntheticCatalogRows":20000,"arrayQueryMedianMs":{"before":103.478,"after":95.175}}
+# Subtest: discovery author arrays preserve empty arrays, role filtering and order at 20k scale
+ok 5 - discovery author arrays preserve empty arrays, role filtering and order at 20k scale
+  ---
+  duration_ms: 2206.2884
+  type: 'test'
+  ...
+# Subtest: curated relations keep priority/order, then metadata fills remaining slots
+ok 6 - curated relations keep priority/order, then metadata fills remaining slots
+  ---
+  duration_ms: 349.3467
+  type: 'test'
+  ...
+# Subtest: new books work in both directions without curated config
+ok 7 - new books work in both directions without curated config
+  ---
+  duration_ms: 0.8932
+  type: 'test'
+  ...
+# Subtest: shared genre and same author increase similarity
+ok 8 - shared genre and same author increase similarity
+  ---
+  duration_ms: 0.6729
+  type: 'test'
+  ...
+# Subtest: structured author identity works across display-name variants
+ok 9 - structured author identity works across display-name variants
+  ---
+  duration_ms: 0.3961
+  type: 'test'
+  ...
+# Subtest: self, duplicate canonical rows, hidden books and test books are excluded
+ok 10 - self, duplicate canonical rows, hidden books and test books are excluded
+  ---
+  duration_ms: 0.5315
+  type: 'test'
+  ...
+# Subtest: results are bounded to six canonical works
+ok 11 - results are bounded to six canonical works
+  ---
+  duration_ms: 2.1758
+  type: 'test'
+  ...
+# Subtest: a broad fiction label alone does not imply similarity
+ok 12 - a broad fiction label alone does not imply similarity
+  ---
+  duration_ms: 0.4257
+  type: 'test'
+  ...
+# Subtest: automatic results prefer specific taxonomy and diversify near-equal authors
+ok 13 - automatic results prefer specific taxonomy and diversify near-equal authors
+  ---
+  duration_ms: 0.6709
+  type: 'test'
+  ...
+# Subtest: indexed candidates preserve full-catalog recommendations
+ok 14 - indexed candidates preserve full-catalog recommendations
+  ---
+  duration_ms: 256.5977
+  type: 'test'
+  ...
+# Subtest: public search includes publishers and profile aggregates preserve private viewer semantics
+    # Subtest: publisher search returns the existing response shape
+    ok 1 - publisher search returns the existing response shape
+      ---
+      duration_ms: 290.3955
+      type: 'test'
+      ...
+    # Subtest: status, favorites and rating aggregates do not mix users
+    ok 2 - status, favorites and rating aggregates do not mix users
+      ---
+      duration_ms: 280.141
+      type: 'test'
+      ...
+    1..2
+ok 15 - public search includes publishers and profile aggregates preserve private viewer semantics
+  ---
+  duration_ms: 2657.739
+  type: 'test'
+  ...
+# Subtest: comment API handles authentication, malformed bodies, retries, privacy and CRUD
+not ok 16 - comment API handles authentication, malformed bodies, retries, privacy and CRUD
+  ---
+  duration_ms: 577.6084
+  type: 'test'
+  location: 'C:\\Users\\amirhosein\\Desktop\\Project\\multi-project-deploy\\ghafaseh\\lib\\social\\comments-api.test.ts:5:1'
+  failureType: 'testCodeFailure'
+  error: 'fetch failed'
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    node:internal/deps/undici/undici:13510:13
+    process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    async TestContext.<anonymous> (C:\Users\amirhosein\Desktop\Project\multi-project-deploy\ghafaseh\lib\social\comments-api.test.ts:33:25)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+1..16
+# tests 42
+# suites 0
+# pass 41
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 23470.7384

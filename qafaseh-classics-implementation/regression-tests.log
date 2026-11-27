@@ -1,0 +1,2805 @@
+
+> book-libray@0.1.0 test
+> tsx --test --test-concurrency=1 lib/**/*.test.ts
+
+TAP version 13
+# Subtest: same ids in a different order are valid
+ok 1 - same ids in a different order are valid
+  ---
+  duration_ms: 1.3768
+  type: 'test'
+  ...
+# Subtest: missing selected id fails the invariant
+ok 2 - missing selected id fails the invariant
+  ---
+  duration_ms: 0.233
+  type: 'test'
+  ...
+# Subtest: duplicate ids fail the invariant
+ok 3 - duplicate ids fail the invariant
+  ---
+  duration_ms: 0.1036
+  type: 'test'
+  ...
+# Subtest: extra ids fail the invariant
+ok 4 - extra ids fail the invariant
+  ---
+  duration_ms: 0.1031
+  type: 'test'
+  ...
+# Subtest: cross-book editions in a primary-edition response are rejected
+ok 5 - cross-book editions in a primary-edition response are rejected
+  ---
+  duration_ms: 0.1825
+  type: 'test'
+  ...
+# Subtest: duplicate ids and an unknown primary are rejected
+ok 6 - duplicate ids and an unknown primary are rejected
+  ---
+  duration_ms: 0.0955
+  type: 'test'
+  ...
+# Subtest: quote timestamp and owner migration backfills before NOT NULL
+ok 7 - quote timestamp and owner migration backfills before NOT NULL
+  ---
+  duration_ms: 0.8734
+  type: 'test'
+  ...
+# Subtest: quote migration is additive and carries query indexes
+ok 8 - quote migration is additive and carries query indexes
+  ---
+  duration_ms: 0.2374
+  type: 'test'
+  ...
+# Subtest: IranKetab session migration follows the journal without a duplicate sequence
+ok 9 - IranKetab session migration follows the journal without a duplicate sequence
+  ---
+  duration_ms: 0.6608
+  type: 'test'
+  ...
+# Subtest: IranKetab session migration is additive and defines recovery indexes
+ok 10 - IranKetab session migration is additive and defines recovery indexes
+  ---
+  duration_ms: 0.1402
+  type: 'test'
+  ...
+# Subtest: IranKetab preview-operation migration is journaled and has durable identity indexes
+ok 11 - IranKetab preview-operation migration is journaled and has durable identity indexes
+  ---
+  duration_ms: 0.3084
+  type: 'test'
+  ...
+# Subtest: every committed SQL migration is represented exactly once in the Drizzle journal
+ok 12 - every committed SQL migration is represented exactly once in the Drizzle journal
+  ---
+  duration_ms: 2.3988
+  type: 'test'
+  ...
+# Subtest: production image backs up, migrates, verifies, then starts Next.js
+ok 13 - production image backs up, migrates, verifies, then starts Next.js
+  ---
+  duration_ms: 0.4914
+  type: 'test'
+  ...
+# Subtest: final ledger repair records exactly the audited legacy prefix and leaves 0038 pending
+ok 14 - final ledger repair records exactly the audited legacy prefix and leaves 0038 pending
+  ---
+  duration_ms: 0.9135
+  type: 'test'
+  ...
+# Subtest: 0038 reconciliation is additive and restores the reading schema without data rewrites
+ok 15 - 0038 reconciliation is additive and restores the reading schema without data rewrites
+  ---
+  duration_ms: 0.5837
+  type: 'test'
+  ...
+# Subtest: 0039 expands note capacity without rewriting existing notes
+ok 16 - 0039 expands note capacity without rewriting existing notes
+  ---
+  duration_ms: 0.4584
+  type: 'test'
+  ...
+# Subtest: postflight foreign-key verification is structural and ignores constraint names
+ok 17 - postflight foreign-key verification is structural and ignores constraint names
+  ---
+  duration_ms: 0.7424
+  type: 'test'
+  ...
+# Subtest: migration audit log summary prints complete diagnostics without target fingerprints
+ok 18 - migration audit log summary prints complete diagnostics without target fingerprints
+  ---
+  duration_ms: 0.3854
+  type: 'test'
+  ...
+# Subtest: ledger repair permits an empty ledger only for an existing canonical schema
+ok 19 - ledger repair permits an empty ledger only for an existing canonical schema
+  ---
+  duration_ms: 0.117
+  type: 'test'
+  ...
+# Subtest: ledger repair refuses a populated ledger or missing canonical schema
+ok 20 - ledger repair refuses a populated ledger or missing canonical schema
+  ---
+  duration_ms: 0.1255
+  type: 'test'
+  ...
+# Subtest: ledger repair writes only the Drizzle ledger and normal startup still reaches preflight
+ok 21 - ledger repair writes only the Drizzle ledger and normal startup still reaches preflight
+  ---
+  duration_ms: 0.3712
+  type: 'test'
+  ...
+# Subtest: baseline audit classifies a clean historical schema as applied
+ok 22 - baseline audit classifies a clean historical schema as applied
+  ---
+  duration_ms: 1.7686
+  type: 'test'
+  ...
+# Subtest: baseline audit requires explicit later SQL before calling absent evidence superseded
+ok 23 - baseline audit requires explicit later SQL before calling absent evidence superseded
+  ---
+  duration_ms: 0.4676
+  type: 'test'
+  ...
+# Subtest: baseline audit reports genuinely missing historical evidence and later inconsistency
+ok 24 - baseline audit reports genuinely missing historical evidence and later inconsistency
+  ---
+  duration_ms: 0.2187
+  type: 'test'
+  ...
+# Subtest: baseline audit identifies empty schemas and exposes populated-ledger handling without writes
+ok 25 - baseline audit identifies empty schemas and exposes populated-ledger handling without writes
+  ---
+  duration_ms: 0.4023
+  type: 'test'
+  ...
+# Subtest: a failed baseline is recorded so the next identical startup stops before backup
+ok 26 - a failed baseline is recorded so the next identical startup stops before backup
+  ---
+  duration_ms: 0.2703
+  type: 'test'
+  ...
+# Subtest: production preflight permits only migrations newer than the production baseline
+not ok 27 - production preflight permits only migrations newer than the production baseline
+  ---
+  duration_ms: 1.7982
+  type: 'test'
+  location: 'C:\\Users\\amirhosein\\Desktop\\Project\\multi-project-deploy\\ghafaseh\\lib\\admin\\migrations.test.ts:300:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    ... Skipped lines
+    
+      [
+        '0034_reading_progress',
+        '0035_personal_book_notes',
+        '0036_reading_history',
+        '0037_public_book_thoughts',
+    ...
+        '0079_blog_category_covers',
+    +   '0080_classics_integration',
+    +   '0081_classics_worlds'
+      ]
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    0: '0034_reading_progress'
+    1: '0035_personal_book_notes'
+    2: '0036_reading_history'
+    3: '0037_public_book_thoughts'
+    4: '0038_production_schema_reconciliation'
+    5: '0039_expand_published_book_note_capacity'
+    6: '0040_curved_the_stranger'
+    7: '0041_quote_backgrounds'
+    8: '0042_add_stopped_book_status'
+    9: '0043_iranketab_discovery'
+    10: '0044_iranketab_discovery_import_queue'
+    11: '0045_iranketab_discovery_scheduler'
+    12: '0046_iranketab_discovery_scheduler_lease'
+    13: '0047_iranketab_discovery_review_approval'
+    14: '0048_iranketab_discovery_auto_import_policy'
+    15: '0049_first_party_analytics'
+    16: '0050_magazine_phase1'
+    17: '0051_magazine_content_graph'
+    18: '0052_public_route_normalized_keys'
+    19: '0053_book_search_index'
+    20: '0054_homepage_curation'
+    21: '0055_analytics_request_context'
+    22: '0056_iranketab_publisher_import_control'
+    23: '0057_reading_lists'
+    24: '0058_homepage_reading_lists'
+    25: '0059_reading_list_subtitle'
+    26: '0060_reading_list_categories'
+    27: '0061_reading_list_display_groups'
+    28: '0062_contact_messages'
+    29: '0063_reference_person_roles'
+    30: '0064_book_loans_purchase_list'
+    31: '0065_book_detail_indexes'
+    32: '0066_discovery_text_index'
+    33: '0067_discovery_stored_text'
+    34: '0068_discovery_reading_history_index'
+    35: '0069_social_graph_activity'
+    36: '0070_social_comments'
+    37: '0071_social_comment_integrity'
+    38: '0072_social_comment_pagination_indexes'
+    39: '0073_activity_likes_and_shelves'
+    40: '0074_content_activity_comments'
+    41: '0075_content_activity_likes'
+    42: '0076_security_rate_limits'
+    43: '0077_sms_otp'
+    44: '0078_sms_signup_recovery'
+    45: '0079_blog_category_covers'
+  actual:
+    0: '0034_reading_progress'
+    1: '0035_personal_book_notes'
+    2: '0036_reading_history'
+    3: '0037_public_book_thoughts'
+    4: '0038_production_schema_reconciliation'
+    5: '0039_expand_published_book_note_capacity'
+    6: '0040_curved_the_stranger'
+    7: '0041_quote_backgrounds'
+    8: '0042_add_stopped_book_status'
+    9: '0043_iranketab_discovery'
+    10: '0044_iranketab_discovery_import_queue'
+    11: '0045_iranketab_discovery_scheduler'
+    12: '0046_iranketab_discovery_scheduler_lease'
+    13: '0047_iranketab_discovery_review_approval'
+    14: '0048_iranketab_discovery_auto_import_policy'
+    15: '0049_first_party_analytics'
+    16: '0050_magazine_phase1'
+    17: '0051_magazine_content_graph'
+    18: '0052_public_route_normalized_keys'
+    19: '0053_book_search_index'
+    20: '0054_homepage_curation'
+    21: '0055_analytics_request_context'
+    22: '0056_iranketab_publisher_import_control'
+    23: '0057_reading_lists'
+    24: '0058_homepage_reading_lists'
+    25: '0059_reading_list_subtitle'
+    26: '0060_reading_list_categories'
+    27: '0061_reading_list_display_groups'
+    28: '0062_contact_messages'
+    29: '0063_reference_person_roles'
+    30: '0064_book_loans_purchase_list'
+    31: '0065_book_detail_indexes'
+    32: '0066_discovery_text_index'
+    33: '0067_discovery_stored_text'
+    34: '0068_discovery_reading_history_index'
+    35: '0069_social_graph_activity'
+    36: '0070_social_comments'
+    37: '0071_social_comment_integrity'
+    38: '0072_social_comment_pagination_indexes'
+    39: '0073_activity_likes_and_shelves'
+    40: '0074_content_activity_comments'
+    41: '0075_content_activity_likes'
+    42: '0076_security_rate_limits'
+    43: '0077_sms_otp'
+    44: '0078_sms_signup_recovery'
+    45: '0079_blog_category_covers'
+    46: '0080_classics_integration'
+    47: '0081_classics_worlds'
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (C:\Users\amirhosein\Desktop\Project\multi-project-deploy\ghafaseh\lib\admin\migrations.test.ts:303:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: publisher import control migration enforces one active publisher and keeps existing work
+ok 28 - publisher import control migration enforces one active publisher and keeps existing work
+  ---
+  duration_ms: 0.2678
+  type: 'test'
+  ...
+# Subtest: homepage curation migration is journaled and keeps selections referential
+ok 29 - homepage curation migration is journaled and keeps selections referential
+  ---
+  duration_ms: 0.2116
+  type: 'test'
+  ...
+# Subtest: magazine migration is journaled, additive, and seeds the editorial taxonomy
+ok 30 - magazine migration is journaled, additive, and seeds the editorial taxonomy
+  ---
+  duration_ms: 0.2435
+  type: 'test'
+  ...
+# Subtest: content graph migration has unique bidirectional relation indexes
+ok 31 - content graph migration has unique bidirectional relation indexes
+  ---
+  duration_ms: 0.1989
+  type: 'test'
+  ...
+# Subtest: first-party analytics migration is additive and indexed for reporting
+ok 32 - first-party analytics migration is additive and indexed for reporting
+  ---
+  duration_ms: 0.1802
+  type: 'test'
+  ...
+# Subtest: STOPPED book status migration is journaled and preserves existing data
+ok 33 - STOPPED book status migration is journaled and preserves existing data
+  ---
+  duration_ms: 0.2394
+  type: 'test'
+  ...
+# Subtest: IranKetab discovery review and auto-import migrations are ordered, additive, and indexed
+ok 34 - IranKetab discovery review and auto-import migrations are ordered, additive, and indexed
+  ---
+  duration_ms: 0.2807
+  type: 'test'
+  ...
+# Subtest: production preflight refuses empty or incomplete historical ledgers
+ok 35 - production preflight refuses empty or incomplete historical ledgers
+  ---
+  duration_ms: 0.2389
+  type: 'test'
+  ...
+# Subtest: production preflight refuses historical hash mismatches and a missing baseline
+ok 36 - production preflight refuses historical hash mismatches and a missing baseline
+  ---
+  duration_ms: 0.1935
+  type: 'test'
+  ...
+# Subtest: production preflight refuses a database target that changes before execution
+ok 37 - production preflight refuses a database target that changes before execution
+  ---
+  duration_ms: 0.1438
+  type: 'test'
+  ...
+# Subtest: migration-history inspection derives the same hash and timestamp semantics as Drizzle
+ok 38 - migration-history inspection derives the same hash and timestamp semantics as Drizzle
+  ---
+  duration_ms: 0.3713
+  type: 'test'
+  ...
+# [prod-db-repair] IranKetab preview-operation schema created and verified.
+# [prod-db-repair] IranKetab preview-operation schema already matches migration 0033.
+# [prod-db-repair] IranKetab preview-operation schema created and verified.
+# Subtest: preview-operation repair creates 0033 objects once and preserves existing data
+ok 39 - preview-operation repair creates 0033 objects once and preserves existing data
+  ---
+  duration_ms: 2.3077
+  type: 'test'
+  ...
+# Subtest: preview-operation enum inspection uses JSON so pg returns a JavaScript array
+ok 40 - preview-operation enum inspection uses JSON so pg returns a JavaScript array
+  ---
+  duration_ms: 0.4998
+  type: 'test'
+  ...
+# Subtest: preview-operation repair refuses incomplete or conflicting existing objects without touching data
+ok 41 - preview-operation repair refuses incomplete or conflicting existing objects without touching data
+  ---
+  duration_ms: 0.596
+  type: 'test'
+  ...
+# Subtest: analytics normalizes public paths and drops query strings
+ok 42 - analytics normalizes public paths and drops query strings
+  ---
+  duration_ms: 0.872
+  type: 'test'
+  ...
+# Subtest: analytics refuses internal routes and static assets
+ok 43 - analytics refuses internal routes and static assets
+  ---
+  duration_ms: 0.2064
+  type: 'test'
+  ...
+# Subtest: analytics classifies only supported public content routes
+ok 44 - analytics classifies only supported public content routes
+  ---
+  duration_ms: 0.6151
+  type: 'test'
+  ...
+# Subtest: analytics filters common automated user agents
+ok 45 - analytics filters common automated user agents
+  ---
+  duration_ms: 0.2312
+  type: 'test'
+  ...
+# Subtest: production mutation origins cannot be forged through Host or forwarding headers
+ok 46 - production mutation origins cannot be forged through Host or forwarding headers
+  ---
+  duration_ms: 11.4376
+  type: 'test'
+  ...
+# Subtest: development accepts equivalent loopback hosts only at the same port and protocol
+ok 47 - development accepts equivalent loopback hosts only at the same port and protocol
+  ---
+  duration_ms: 1.6486
+  type: 'test'
+  ...
+# Subtest: bounded JSON reader rejects actual streamed oversize bodies without Content-Length
+ok 48 - bounded JSON reader rejects actual streamed oversize bodies without Content-Length
+  ---
+  duration_ms: 3.7387
+  type: 'test'
+  ...
+# Subtest: multipart reader counts real streamed bytes, including oversized text fields
+ok 49 - multipart reader counts real streamed bytes, including oversized text fields
+  ---
+  duration_ms: 25.257
+  type: 'test'
+  ...
+# Subtest: transactional SMTP requires encryption, disables tracking and reports failures
+ok 50 - transactional SMTP requires encryption, disables tracking and reports failures
+  ---
+  duration_ms: 6.8882
+  type: 'test'
+  ...
+# Subtest: email OTP is disabled unless explicitly enabled
+ok 51 - email OTP is disabled unless explicitly enabled
+  ---
+  duration_ms: 0.8795
+  type: 'test'
+  ...
+# Subtest: runtime OTP options hide missing providers and never return credentials
+ok 52 - runtime OTP options hide missing providers and never return credentials
+  ---
+  duration_ms: 6.1752
+  type: 'test'
+  ...
+# Subtest: password signup keeps phone unverified and preserves secure OTP flows
+ok 53 - password signup keeps phone unverified and preserves secure OTP flows # SKIP
+  ---
+  duration_ms: 0.5353
+  type: 'test'
+  ...
+# Subtest: Iranian phone formats and digits share one canonical key
+ok 54 - Iranian phone formats and digits share one canonical key
+  ---
+  duration_ms: 1.9568
+  type: 'test'
+  ...
+# Subtest: signup validates password strength and confirmation on both API paths
+ok 55 - signup validates password strength and confirmation on both API paths
+  ---
+  duration_ms: 1.8716
+  type: 'test'
+  ...
+# Subtest: signup ticket is time-limited, phone-bound, signed and cannot become a session
+ok 56 - signup ticket is time-limited, phone-bound, signed and cannot become a session
+  ---
+  duration_ms: 4.0187
+  type: 'test'
+  ...
+# Subtest: uses localhost as the development redirect origin
+ok 57 - uses localhost as the development redirect origin
+  ---
+  duration_ms: 0.7587
+  type: 'test'
+  ...
+# Subtest: uses the configured public production origin
+ok 58 - uses the configured public production origin
+  ---
+  duration_ms: 0.2539
+  type: 'test'
+  ...
+# Subtest: resolves /books against the public production origin
+ok 59 - resolves /books against the public production origin
+  ---
+  duration_ms: 0.226
+  type: 'test'
+  ...
+# Subtest: rejects malicious external redirect attempts
+ok 60 - rejects malicious external redirect attempts
+  ---
+  duration_ms: 0.1726
+  type: 'test'
+  ...
+# Subtest: keeps public browsing routes accessible to guests
+ok 61 - keeps public browsing routes accessible to guests
+  ---
+  duration_ms: 0.7098
+  type: 'test'
+  ...
+# Subtest: protects private account workspaces only
+ok 62 - protects private account workspaces only
+  ---
+  duration_ms: 0.1752
+  type: 'test'
+  ...
+# Subtest: accepts only internal post-login destinations
+ok 63 - accepts only internal post-login destinations
+  ---
+  duration_ms: 0.1227
+  type: 'test'
+  ...
+# Subtest: security transactions resist concurrent abuse
+ok 64 - security transactions resist concurrent abuse # SKIP
+  ---
+  duration_ms: 0.669
+  type: 'test'
+  ...
+# Subtest: admin email allowlist requires verified ownership
+ok 65 - admin email allowlist requires verified ownership
+  ---
+  duration_ms: 0.7075
+  type: 'test'
+  ...
+# Subtest: JWT rejects alternate algorithms, missing expiry/version, malformed claims and weak secrets
+ok 66 - JWT rejects alternate algorithms, missing expiry/version, malformed claims and weak secrets
+  ---
+  duration_ms: 4.7175
+  type: 'test'
+  ...
+# Subtest: auth inputs respect bcrypt's byte limit and bound login/reset input
+ok 67 - auth inputs respect bcrypt's byte limit and bound login/reset input
+  ---
+  duration_ms: 2.082
+  type: 'test'
+  ...
+# Subtest: profile links reject executable protocols without throwing on malformed URLs
+ok 68 - profile links reject executable protocols without throwing on malformed URLs
+  ---
+  duration_ms: 1.287
+  type: 'test'
+  ...
+# Subtest: Iranian phone formats have one canonical identity
+ok 69 - Iranian phone formats have one canonical identity
+  ---
+  duration_ms: 2.9989
+  type: 'test'
+  ...
+# Subtest: SMS uses the approved provider template and never exposes secret-bearing failures
+ok 70 - SMS uses the approved provider template and never exposes secret-bearing failures
+  ---
+  duration_ms: 16.5307
+  type: 'test'
+  ...
+# Subtest: SMS.ir uses authenticated template sending and fails closed on invalid configuration or responses
+ok 71 - SMS.ir uses authenticated template sending and fails closed on invalid configuration or responses
+  ---
+  duration_ms: 4.9591
+  type: 'test'
+  ...
+# Subtest: SMS OTP creates and links accounts safely under concurrent requests
+ok 72 - SMS OTP creates and links accounts safely under concurrent requests # SKIP
+  ---
+  duration_ms: 0.6
+  type: 'test'
+  ...
+# Subtest: main magazine filters retain their existing URL format
+ok 73 - main magazine filters retain their existing URL format
+  ---
+  duration_ms: 0.7628
+  type: 'test'
+  ...
+# Subtest: category search, sort and clearing stay on the category page
+ok 74 - category search, sort and clearing stay on the category page
+  ---
+  duration_ms: 0.2762
+  type: 'test'
+  ...
+# Subtest: article headings receive stable ids while body H1 is never produced
+ok 75 - article headings receive stable ids while body H1 is never produced
+  ---
+  duration_ms: 10.1775
+  type: 'test'
+  ...
+# Subtest: book embeds retain only their stable catalog identifier during parsing
+ok 76 - book embeds retain only their stable catalog identifier during parsing
+  ---
+  duration_ms: 14.1227
+  type: 'test'
+  ...
+# Subtest: legacy articles without embeds preserve their normal HTML content
+ok 77 - legacy articles without embeds preserve their normal HTML content
+  ---
+  duration_ms: 3.2246
+  type: 'test'
+  ...
+# Subtest: multiple embeds retain article order while batch IDs are deduplicated
+ok 78 - multiple embeds retain article order while batch IDs are deduplicated
+  ---
+  duration_ms: 5.1978
+  type: 'test'
+  ...
+# Subtest: unsafe placeholder attributes are removed rather than rendered as embeds
+ok 79 - unsafe placeholder attributes are removed rather than rendered as embeds
+  ---
+  duration_ms: 4.6003
+  type: 'test'
+  ...
+# Subtest: Phase 1 magazine category slugs resolve from one source of truth
+ok 80 - Phase 1 magazine category slugs resolve from one source of truth
+  ---
+  duration_ms: 2.116
+  type: 'test'
+  ...
+# Subtest: category cover persistence, public counts and article navigation
+ok 81 - category cover persistence, public counts and article navigation # SKIP
+  ---
+  duration_ms: 0.5701
+  type: 'test'
+  ...
+# Subtest: category covers accept uploaded media and support removal and older clients
+ok 82 - category covers accept uploaded media and support removal and older clients
+  ---
+  duration_ms: 2.145
+  type: 'test'
+  ...
+# Subtest: category covers reject unsafe schemes, protocol-relative paths, and oversized input
+ok 83 - category covers reject unsafe schemes, protocol-relative paths, and oversized input
+  ---
+  duration_ms: 0.8107
+  type: 'test'
+  ...
+# Subtest: normalizes encoded Persian category path segments
+ok 84 - normalizes encoded Persian category path segments
+  ---
+  duration_ms: 2.8133
+  type: 'test'
+  ...
+# Subtest: normalizes common Persian input variations
+ok 85 - normalizes common Persian input variations
+  ---
+  duration_ms: 0.7326
+  type: 'test'
+  ...
+# Subtest: search defaults to relevance without changing archive or explicit sorts
+ok 86 - search defaults to relevance without changing archive or explicit sorts
+  ---
+  duration_ms: 2.3692
+  type: 'test'
+  ...
+# [book-cover-resolution] {
+#   catalogBookId: '728b875e-0c54-4e2f-adcd-cbe653bfccf9',
+#   primaryEditionId: '9dc89794-9e65-4c8d-bdce-f6e664b47299',
+#   selectedEditionId: '569e23c0-c3e1-4ae2-abe3-0dbd9295f400',
+#   selectedEditionCover: '/test-cover-1.webp',
+#   primaryEditionCover: '/test-cover-0.webp',
+#   fallbackEditionCover: '/test-cover-0.webp',
+#   catalogCover: null,
+#   legacyBookCover: null,
+#   finalDisplayCover: '/test-cover-1.webp'
+# }
+# [book-cover-resolution] {
+#   catalogBookId: '728b875e-0c54-4e2f-adcd-cbe653bfccf9',
+#   primaryEditionId: '9dc89794-9e65-4c8d-bdce-f6e664b47299',
+#   selectedEditionId: '569e23c0-c3e1-4ae2-abe3-0dbd9295f400',
+#   selectedEditionCover: '/test-cover-1.webp',
+#   primaryEditionCover: '/test-cover-0.webp',
+#   fallbackEditionCover: '/test-cover-0.webp',
+#   catalogCover: null,
+#   legacyBookCover: null,
+#   finalDisplayCover: '/test-cover-1.webp'
+# }
+# [book-cover-resolution] {
+#   catalogBookId: '728b875e-0c54-4e2f-adcd-cbe653bfccf9',
+#   primaryEditionId: '9dc89794-9e65-4c8d-bdce-f6e664b47299',
+#   selectedEditionId: '9dc89794-9e65-4c8d-bdce-f6e664b47299',
+#   selectedEditionCover: '/test-cover-0.webp',
+#   primaryEditionCover: '/test-cover-0.webp',
+#   fallbackEditionCover: '/test-cover-1.webp',
+#   catalogCover: null,
+#   legacyBookCover: null,
+#   finalDisplayCover: '/test-cover-0.webp'
+# }
+# [book-cover-resolution] {
+#   catalogBookId: '728b875e-0c54-4e2f-adcd-cbe653bfccf9',
+#   primaryEditionId: '9dc89794-9e65-4c8d-bdce-f6e664b47299',
+#   selectedEditionId: '9dc89794-9e65-4c8d-bdce-f6e664b47299',
+#   selectedEditionCover: '/test-cover-0.webp',
+#   primaryEditionCover: '/test-cover-0.webp',
+#   fallbackEditionCover: '/test-cover-1.webp',
+#   catalogCover: null,
+#   legacyBookCover: null,
+#   finalDisplayCover: '/test-cover-0.webp'
+# }
+# Subtest: book loading preserves editions, privacy, ratings, likes and pagination
+ok 87 - book loading preserves editions, privacy, ratings, likes and pagination
+  ---
+  duration_ms: 1496.6074
+  type: 'test'
+  ...
+# Subtest: new non-curated books enter Discover and quiz through real genres
+ok 88 - new non-curated books enter Discover and quiz through real genres
+  ---
+  duration_ms: 18.9162
+  type: 'test'
+  ...
+# Subtest: curated traits boost but never restrict candidates
+ok 89 - curated traits boost but never restrict candidates
+  ---
+  duration_ms: 0.6514
+  type: 'test'
+  ...
+# Subtest: commitment uses edition length and missing length stays eligible
+ok 90 - commitment uses edition length and missing length stays eligible
+  ---
+  duration_ms: 2.7145
+  type: 'test'
+  ...
+# Subtest: reroll keeps relevant books, excludes shown IDs and deduplicates canonical works
+ok 91 - reroll keeps relevant books, excludes shown IDs and deduplicates canonical works
+  ---
+  duration_ms: 1.4921
+  type: 'test'
+  ...
+# Subtest: reroll may return fewer books without padding with weak matches
+ok 92 - reroll may return fewer books without padding with weak matches
+  ---
+  duration_ms: 0.3533
+  type: 'test'
+  ...
+# Subtest: the daily seed changes at Tehran midnight, not UTC midnight
+ok 93 - the daily seed changes at Tehran midnight, not UTC midnight
+  ---
+  duration_ms: 0.7946
+  type: 'test'
+  ...
+# Subtest: exact metadata outranks weak curation and seeded rotation
+ok 94 - exact metadata outranks weak curation and seeded rotation
+  ---
+  duration_ms: 0.7076
+  type: 'test'
+  ...
+# Subtest: curation wins a relevance tie, but unknown page count is still eligible
+ok 95 - curation wins a relevance tie, but unknown page count is still eligible
+  ---
+  duration_ms: 0.6743
+  type: 'test'
+  ...
+# Subtest: equal matches rotate by day but stay fixed for the same seed and input order
+ok 96 - equal matches rotate by day but stay fixed for the same seed and input order
+  ---
+  duration_ms: 3.3103
+  type: 'test'
+  ...
+# Subtest: similarly relevant alternatives prevent one author filling the quiz
+ok 97 - similarly relevant alternatives prevent one author filling the quiz
+  ---
+  duration_ms: 0.8852
+  type: 'test'
+  ...
+# Subtest: same-score selection is deterministic and diversifies authors
+ok 98 - same-score selection is deterministic and diversifies authors
+  ---
+  duration_ms: 0.5016
+  type: 'test'
+  ...
+# Subtest: calm and thematic discovery use descriptions beyond fixed editorial books
+ok 99 - calm and thematic discovery use descriptions beyond fixed editorial books
+  ---
+  duration_ms: 1.2341
+  type: 'test'
+  ...
+# Subtest: short stays short and every stated preference has actual evidence
+ok 100 - short stays short and every stated preference has actual evidence
+  ---
+  duration_ms: 1.5076
+  type: 'test'
+  ...
+# Subtest: complete content matches precede disclosed partial choices and duplicates collapse
+ok 101 - complete content matches precede disclosed partial choices and duplicates collapse
+  ---
+  duration_ms: 0.5621
+  type: 'test'
+  ...
+# Subtest: large-catalog selection reaches a strongest late book and remains deterministic
+ok 102 - large-catalog selection reaches a strongest late book and remains deterministic
+  ---
+  duration_ms: 2093.0382
+  type: 'test'
+  ...
+# Subtest: discovery author arrays preserve empty arrays, role filtering and order at 20k scale
+ok 103 - discovery author arrays preserve empty arrays, role filtering and order at 20k scale # SKIP
+  ---
+  duration_ms: 0.5684
+  type: 'test'
+  ...
+# Subtest: new public catalog books participate without config edits
+not ok 104 - new public catalog books participate without config edits
+  ---
+  duration_ms: 736.5167
+  type: 'test'
+  location: 'C:\\Users\\amirhosein\\Desktop\\Project\\multi-project-deploy\\ghafaseh\\lib\\book\\discovery-db.test.ts:5:1'
+  failureType: 'testCodeFailure'
+  error: 'false == true'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (C:\Users\amirhosein\Desktop\Project\multi-project-deploy\ghafaseh\lib\book\discovery-db.test.ts:48:5)
+    process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# {"scaleCatalog":19999,"calmCandidates":3334,"maxCandidateQueryMs":1320,"ranking96Ms":481,"totalCheckMs":23346,"usesTextIndex":true}
+# Subtest: indexed discovery covers 20,000 works without a pre-ranking cutoff
+ok 105 - indexed discovery covers 20,000 works without a pre-ranking cutoff
+  ---
+  duration_ms: 29428.7076
+  type: 'test'
+  ...
+# Subtest: primary edition is a visual fallback and keeps general links canonical
+ok 106 - primary edition is a visual fallback and keeps general links canonical
+  ---
+  duration_ms: 0.8698
+  type: 'test'
+  ...
+# Subtest: an explicit display edition controls metadata and navigation context
+ok 107 - an explicit display edition controls metadata and navigation context
+  ---
+  duration_ms: 0.2501
+  type: 'test'
+  ...
+# Subtest: language is an allowlisted edition field
+ok 108 - language is an allowlisted edition field
+  ---
+  duration_ms: 0.7283
+  type: 'test'
+  ...
+# Subtest: edition field validation still rejects arbitrary identifiers
+ok 109 - edition field validation still rejects arbitrary identifiers
+  ---
+  duration_ms: 0.3301
+  type: 'test'
+  ...
+# Subtest: edition-originated links preserve the active edition
+ok 110 - edition-originated links preserve the active edition
+  ---
+  duration_ms: 0.7104
+  type: 'test'
+  ...
+# Subtest: general links remain canonical and do not add an edition query
+ok 111 - general links remain canonical and do not add an edition query
+  ---
+  duration_ms: 0.1442
+  type: 'test'
+  ...
+# Subtest: database-backed list workflow and imported paths
+    # Subtest: all eight imported slugs, notes, order, and directed edges survive
+    ok 1 - all eight imported slugs, notes, order, and directed edges survive
+      ---
+      duration_ms: 17.9729
+      type: 'test'
+      ...
+    # Subtest: ordered draft is editable, ordered, and not public
+    ok 2 - ordered draft is editable, ordered, and not public
+      ---
+      duration_ms: 37.95
+      type: 'test'
+      ...
+    # Subtest: duplicate slug and self-related edge are rejected
+    ok 3 - duplicate slug and self-related edge are rejected
+      ---
+      duration_ms: 4.1359
+      type: 'test'
+      ...
+    # Subtest: duplicate books, missing related lists, and empty publication are rejected
+    ok 4 - duplicate books, missing related lists, and empty publication are rejected
+      ---
+      duration_ms: 11.285
+      type: 'test'
+      ...
+    # Subtest: hub previews stay bounded while public counts reflect all valid books
+    ok 5 - hub previews stay bounded while public counts reflect all valid books
+      ---
+      duration_ms: 6.7922
+      type: 'test'
+      ...
+    # Subtest: unordered collection publishes in display order without public difficulty
+    ok 6 - unordered collection publishes in display order without public difficulty
+      ---
+      duration_ms: 3.7063
+      type: 'test'
+      ...
+    # Subtest: reorder normalizes positions, private books are hidden, directed related list is public
+    ok 7 - reorder normalizes positions, private books are hidden, directed related list is public
+      ---
+      duration_ms: 21.7027
+      type: 'test'
+      ...
+    # Subtest: unpublished related list disappears, then returns when republished
+    ok 8 - unpublished related list disappears, then returns when republished
+      ---
+      duration_ms: 12.057
+      type: 'test'
+      ...
+    # Subtest: deleting list cascades items and incoming/outgoing edges without deleting books
+    ok 9 - deleting list cascades items and incoming/outgoing edges without deleting books
+      ---
+      duration_ms: 4.2042
+      type: 'test'
+      ...
+    1..9
+ok 112 - database-backed list workflow and imported paths
+  ---
+  duration_ms: 870.3062
+  type: 'test'
+  ...
+# Subtest: public items preserve editorial order, not query order
+ok 113 - public items preserve editorial order, not query order
+  ---
+  duration_ms: 326.5815
+  type: 'test'
+  ...
+# Subtest: public items omit missing slugs and duplicate canonical IDs
+ok 114 - public items omit missing slugs and duplicate canonical IDs
+  ---
+  duration_ms: 0.2031
+  type: 'test'
+  ...
+# Subtest: reorder normalizes positions without gaps
+ok 115 - reorder normalizes positions without gaps
+  ---
+  duration_ms: 4.0225
+  type: 'test'
+  ...
+# Subtest: ordered and unordered payloads validate
+ok 116 - ordered and unordered payloads validate
+  ---
+  duration_ms: 2.8072
+  type: 'test'
+  ...
+# Subtest: slug, mode, status, duplicate books, and duplicate related IDs are rejected
+ok 117 - slug, mode, status, duplicate books, and duplicate related IDs are rejected
+  ---
+  duration_ms: 1.0697
+  type: 'test'
+  ...
+# Subtest: Persian book queries normalize spacing, half-spaces, and Arabic letters
+ok 118 - Persian book queries normalize spacing, half-spaces, and Arabic letters
+  ---
+  duration_ms: 3.0189
+  type: 'test'
+  ...
+# Subtest: edition titles remain discoverable while canonical titles rank first
+ok 119 - edition titles remain discoverable while canonical titles rank first
+  ---
+  duration_ms: 2.6748
+  type: 'test'
+  ...
+# Subtest: title ranks ahead of author and metadata for Persian variants
+ok 120 - title ranks ahead of author and metadata for Persian variants
+  ---
+  duration_ms: 0.581
+  type: 'test'
+  ...
+# Subtest: short book keys round-trip without URL escaping
+ok 121 - short book keys round-trip without URL escaping
+  ---
+  duration_ms: 0.9975
+  type: 'test'
+  ...
+# Subtest: curated relations keep priority/order, then metadata fills remaining slots
+ok 122 - curated relations keep priority/order, then metadata fills remaining slots
+  ---
+  duration_ms: 385.1517
+  type: 'test'
+  ...
+# Subtest: new books work in both directions without curated config
+ok 123 - new books work in both directions without curated config
+  ---
+  duration_ms: 0.7767
+  type: 'test'
+  ...
+# Subtest: shared genre and same author increase similarity
+ok 124 - shared genre and same author increase similarity
+  ---
+  duration_ms: 0.6593
+  type: 'test'
+  ...
+# Subtest: structured author identity works across display-name variants
+ok 125 - structured author identity works across display-name variants
+  ---
+  duration_ms: 0.3339
+  type: 'test'
+  ...
+# Subtest: self, duplicate canonical rows, hidden books and test books are excluded
+ok 126 - self, duplicate canonical rows, hidden books and test books are excluded
+  ---
+  duration_ms: 0.466
+  type: 'test'
+  ...
+# Subtest: results are bounded to six canonical works
+ok 127 - results are bounded to six canonical works
+  ---
+  duration_ms: 2.099
+  type: 'test'
+  ...
+# Subtest: a broad fiction label alone does not imply similarity
+ok 128 - a broad fiction label alone does not imply similarity
+  ---
+  duration_ms: 0.4182
+  type: 'test'
+  ...
+# Subtest: automatic results prefer specific taxonomy and diversify near-equal authors
+ok 129 - automatic results prefer specific taxonomy and diversify near-equal authors
+  ---
+  duration_ms: 0.7101
+  type: 'test'
+  ...
+# Subtest: indexed candidates preserve full-catalog recommendations
+ok 130 - indexed candidates preserve full-catalog recommendations # SKIP
+  ---
+  duration_ms: 0.2084
+  type: 'test'
+  ...
+# Subtest: Persian and Arabic forms share the same public route key
+ok 131 - Persian and Arabic forms share the same public route key
+  ---
+  duration_ms: 3.4207
+  type: 'test'
+  ...
+# Subtest: punctuation and spacing normalize without joining words
+ok 132 - punctuation and spacing normalize without joining words
+  ---
+  duration_ms: 0.2041
+  type: 'test'
+  ...
+# Subtest: duplicate titles receive distinct canonical slugs
+ok 133 - duplicate titles receive distinct canonical slugs
+  ---
+  duration_ms: 0.1683
+  type: 'test'
+  ...
+# Subtest: regular users can update only personal library state
+ok 134 - regular users can update only personal library state
+  ---
+  duration_ms: 2.1021
+  type: 'test'
+  ...
+# Subtest: regular users can create or update a ten-point rating with reading feelings
+ok 135 - regular users can create or update a ten-point rating with reading feelings
+  ---
+  duration_ms: 0.237
+  type: 'test'
+  ...
+# Subtest: regular users can update personal reading information independently
+ok 136 - regular users can update personal reading information independently
+  ---
+  duration_ms: 0.2045
+  type: 'test'
+  ...
+# Subtest: regular users cannot submit canonical Book metadata
+ok 137 - regular users cannot submit canonical Book metadata
+  ---
+  duration_ms: 0.7626
+  type: 'test'
+  ...
+# Subtest: library cards no longer expose the edit flow but keep deletion
+ok 138 - library cards no longer expose the edit flow but keep deletion
+  ---
+  duration_ms: 0.3662
+  type: 'test'
+  ...
+# Subtest: the former user edit route is gone while admin editing remains available
+ok 139 - the former user edit route is gone while admin editing remains available
+  ---
+  duration_ms: 0.3166
+  type: 'test'
+  ...
+# Subtest: identical normalized titles share the physical-variant grouping key
+ok 140 - identical normalized titles share the physical-variant grouping key
+  ---
+  duration_ms: 0.7691
+  type: 'test'
+  ...
+# Subtest: similar Harry Potter titles remain different
+ok 141 - similar Harry Potter titles remain different
+  ---
+  duration_ms: 0.1549
+  type: 'test'
+  ...
+# Subtest: publisher and translator cannot make different titles equal
+ok 142 - publisher and translator cannot make different titles equal
+  ---
+  duration_ms: 0.0795
+  type: 'test'
+  ...
+# Subtest: safe whitespace, invisible characters, and Arabic/Persian variants match
+ok 143 - safe whitespace, invisible characters, and Arabic/Persian variants match
+  ---
+  duration_ms: 0.08
+  type: 'test'
+  ...
+# Subtest: volumes, subtitles, and sequels remain meaningful title content
+ok 144 - volumes, subtitles, and sequels remain meaningful title content
+  ---
+  duration_ms: 0.1631
+  type: 'test'
+  ...
+# Subtest: pool defaults are bounded and invalid overrides cannot remove timeouts
+ok 145 - pool defaults are bounded and invalid overrides cannot remove timeouts
+  ---
+  duration_ms: 1.2629
+  type: 'test'
+  ...
+# Subtest: public cache reuses JSON data, isolates arguments and expires after successful writes
+ok 146 - public cache reuses JSON data, isolates arguments and expires after successful writes
+  ---
+  duration_ms: 186.339
+  type: 'test'
+  ...
+# Subtest: public search includes publishers and profile aggregates preserve private viewer semantics
+ok 147 - public search includes publishers and profile aggregates preserve private viewer semantics # SKIP
+  ---
+  duration_ms: 0.8681
+  type: 'test'
+  ...
+# Subtest: literary HTML preserves verses, emphasis, images and alignment
+ok 148 - literary HTML preserves verses, emphasis, images and alignment
+  ---
+  duration_ms: 16.6902
+  type: 'test'
+  ...
+# Subtest: imported HTML cannot execute scripts, handlers or unsafe CSS
+ok 149 - imported HTML cannot execute scripts, handlers or unsafe CSS
+  ---
+  duration_ms: 14.6543
+  type: 'test'
+  ...
+# Subtest: malformed HTML is repaired without deleting Persian text
+ok 150 - malformed HTML is repaired without deleting Persian text
+  ---
+  duration_ms: 4.449
+  type: 'test'
+  ...
+# Subtest: Markdown detection leaves ordinary Persian prose on the native paste path
+ok 151 - Markdown detection leaves ordinary Persian prose on the native paste path
+  ---
+  duration_ms: 0.8485
+  type: 'test'
+  ...
+# Subtest: Markdown paste creates separate semantic blocks and downgrades body H1
+ok 152 - Markdown paste creates separate semantic blocks and downgrades body H1
+  ---
+  duration_ms: 12.9572
+  type: 'test'
+  ...
+# Subtest: Markdown metadata, rules, lists, quotes, and links retain structure
+ok 153 - Markdown metadata, rules, lists, quotes, and links retain structure
+  ---
+  duration_ms: 12.3329
+  type: 'test'
+  ...
+# Subtest: long Markdown input does not flatten later sections
+ok 154 - long Markdown input does not flatten later sections
+  ---
+  duration_ms: 23.4424
+  type: 'test'
+  ...
+# Subtest: rich notes keep supported structure and remove unsafe markup
+ok 155 - rich notes keep supported structure and remove unsafe markup
+  ---
+  duration_ms: 10.6331
+  type: 'test'
+  ...
+# Subtest: plain-text conversion supports legacy text and structured Persian notes
+ok 156 - plain-text conversion supports legacy text and structured Persian notes
+  ---
+  duration_ms: 4.0075
+  type: 'test'
+  ...
+# Subtest: note validation rejects empty editor markup and measures visible text
+ok 157 - note validation rejects empty editor markup and measures visible text
+  ---
+  duration_ms: 4.6952
+  type: 'test'
+  ...
+# Subtest: book and edition notes accept long-form content on create and update
+ok 158 - book and edition notes accept long-form content on create and update
+  ---
+  duration_ms: 29.0284
+  type: 'test'
+  ...
+# Subtest: note validation retains a bounded payload limit
+ok 159 - note validation retains a bounded payload limit
+  ---
+  duration_ms: 48.8161
+  type: 'test'
+  ...
+# Subtest: source success rate is safe for sources with no runs
+ok 160 - source success rate is safe for sources with no runs
+  ---
+  duration_ms: 0.6781
+  type: 'test'
+  ...
+# Subtest: analytics service exposes overview, performance, and recent activity queries
+ok 161 - analytics service exposes overview, performance, and recent activity queries
+  ---
+  duration_ms: 2.7525
+  type: 'test'
+  ...
+# Subtest: bulk import validates selected IDs, queues only eligible candidates, and starts a bounded worker pass
+ok 162 - bulk import validates selected IDs, queues only eligible candidates, and starts a bounded worker pass
+  ---
+  duration_ms: 3.0977
+  type: 'test'
+  ...
+# Subtest: collection parser extracts canonical book candidates and their hints
+ok 163 - collection parser extracts canonical book candidates and their hints
+  ---
+  duration_ms: 9.6171
+  type: 'test'
+  ...
+# Subtest: collection parser deduplicates repeated book links while retaining the earliest rank
+ok 164 - collection parser deduplicates repeated book links while retaining the earliest rank
+  ---
+  duration_ms: 3.5485
+  type: 'test'
+  ...
+# Subtest: runner preserves one item identity while recording memberships from multiple sources
+ok 165 - runner preserves one item identity while recording memberships from multiple sources
+  ---
+  duration_ms: 2.7749
+  type: 'test'
+  ...
+# Subtest: approved candidate starts the shared importer preview and records its linked session
+ok 166 - approved candidate starts the shared importer preview and records its linked session
+  ---
+  duration_ms: 3.5381
+  type: 'test'
+  ...
+# Subtest: bridge lookup uses only the candidate ID and logs missing or rejected candidates clearly
+ok 167 - bridge lookup uses only the candidate ID and logs missing or rejected candidates clearly
+  ---
+  duration_ms: 0.924
+  type: 'test'
+  ...
+# Subtest: bridge reuses an active linked import instead of creating a duplicate session
+ok 168 - bridge reuses an active linked import instead of creating a duplicate session
+  ---
+  duration_ms: 1.0509
+  type: 'test'
+  ...
+# Subtest: preview failures persist failure state and retry information on the discovery item
+ok 169 - preview failures persist failure state and retry information on the discovery item
+  ---
+  duration_ms: 0.7796
+  type: 'test'
+  ...
+# Subtest: an active preview is treated as a temporary queue collision
+ok 170 - an active preview is treated as a temporary queue collision
+  ---
+  duration_ms: 1.1139
+  type: 'test'
+  ...
+# Subtest: a successful preview leaves IMPORTING and awaits explicit importer review
+ok 171 - a successful preview leaves IMPORTING and awaits explicit importer review
+  ---
+  duration_ms: 0.6145
+  type: 'test'
+  ...
+# Subtest: enqueue duplicate prevention is enforced by the active-job partial unique index
+ok 172 - enqueue duplicate prevention is enforced by the active-job partial unique index
+  ---
+  duration_ms: 5.6364
+  type: 'test'
+  ...
+# Subtest: claims prioritize higher-priority ready jobs and use SKIP LOCKED atomically
+ok 173 - claims prioritize higher-priority ready jobs and use SKIP LOCKED atomically
+  ---
+  duration_ms: 1.3782
+  type: 'test'
+  ...
+# Subtest: worker receives the explicitly aliased discovery item ID from the raw claim query
+ok 174 - worker receives the explicitly aliased discovery item ID from the raw claim query
+  ---
+  duration_ms: 0.6372
+  type: 'test'
+  ...
+# Subtest: failed jobs back off exponentially and become terminal after max attempts
+ok 175 - failed jobs back off exponentially and become terminal after max attempts
+  ---
+  duration_ms: 0.6062
+  type: 'test'
+  ...
+# Subtest: in-progress preview collisions return to the queue without consuming an attempt
+ok 176 - in-progress preview collisions return to the queue without consuming an attempt
+  ---
+  duration_ms: 0.6289
+  type: 'test'
+  ...
+# Subtest: missing-candidate jobs are finalized before claim and cannot be manually retried
+ok 177 - missing-candidate jobs are finalized before claim and cannot be manually retried
+  ---
+  duration_ms: 0.6348
+  type: 'test'
+  ...
+# Subtest: successful processing delegates to the bridge then completes exactly the claimed job
+ok 178 - successful processing delegates to the bridge then completes exactly the claimed job
+  ---
+  duration_ms: 0.547
+  type: 'test'
+  ...
+# Subtest: abandoned processing jobs are reclaimed after their lease and terminal failures update the candidate
+ok 179 - abandoned processing jobs are reclaimed after their lease and terminal failures update the candidate
+  ---
+  duration_ms: 1.0581
+  type: 'test'
+  ...
+# Subtest: an explicit retry retains the job candidate ID and restores only a failed candidate to QUEUED
+ok 180 - an explicit retry retains the job candidate ID and restores only a failed candidate to QUEUED
+  ---
+  duration_ms: 0.7505
+  type: 'test'
+  ...
+# Subtest: bounded worker processes only the requested number of queued jobs
+ok 181 - bounded worker processes only the requested number of queued jobs
+  ---
+  duration_ms: 0.6969
+  type: 'test'
+  ...
+# Subtest: AUTO_IMPORT jobs are source-scoped and use the shared commit service after preview
+ok 182 - AUTO_IMPORT jobs are source-scoped and use the shared commit service after preview
+  ---
+  duration_ms: 0.4781
+  type: 'test'
+  ...
+# Subtest: worker logs source policy and rejects missing provenance instead of silently choosing manual review
+ok 183 - worker logs source policy and rejects missing provenance instead of silently choosing manual review
+  ---
+  duration_ms: 0.5145
+  type: 'test'
+  ...
+# Subtest: job listing retains legacy orphan jobs and exposes the linked import session
+ok 184 - job listing retains legacy orphan jobs and exposes the linked import session
+  ---
+  duration_ms: 0.5506
+  type: 'test'
+  ...
+# Subtest: detects a rel=next pagination URL and normalizes tracking parameters
+ok 185 - detects a rel=next pagination URL and normalizes tracking parameters
+  ---
+  duration_ms: 5.7863
+  type: 'test'
+  ...
+# Subtest: detects common pagination navigation links
+ok 186 - detects common pagination navigation links
+  ---
+  duration_ms: 2.1006
+  type: 'test'
+  ...
+# Subtest: detects IranKetab button pagination and retains the page query parameter
+ok 187 - detects IranKetab button pagination and retains the page query parameter
+  ---
+  duration_ms: 1.4735
+  type: 'test'
+  ...
+# Subtest: rejects untrusted pagination destinations
+ok 188 - rejects untrusted pagination destinations
+  ---
+  duration_ms: 0.1117
+  type: 'test'
+  ...
+# Subtest: publisher controls are durable, serialized, and exposed to admins
+ok 189 - publisher controls are durable, serialized, and exposed to admins
+  ---
+  duration_ms: 3.1594
+  type: 'test'
+  ...
+# Subtest: publisher worker repairs the queue, finishes explicitly, and starts with the app
+ok 190 - publisher worker repairs the queue, finishes explicitly, and starts with the app
+  ---
+  duration_ms: 1.1764
+  type: 'test'
+  ...
+# Subtest: normalizes a publisher link to one stable source
+ok 191 - normalizes a publisher link to one stable source
+  ---
+  duration_ms: 4.467
+  type: 'test'
+  ...
+# Subtest: NEEDS_REVIEW approval requires an existing PREVIEW_READY session
+ok 192 - NEEDS_REVIEW approval requires an existing PREVIEW_READY session
+  ---
+  duration_ms: 3.1047
+  type: 'test'
+  ...
+# Subtest: only an approved discovery candidate can enter the existing importer commit
+ok 193 - only an approved discovery candidate can enter the existing importer commit
+  ---
+  duration_ms: 0.9674
+  type: 'test'
+  ...
+# Subtest: a rejected or duplicate discovery commit never creates a catalog book
+ok 194 - a rejected or duplicate discovery commit never creates a catalog book
+  ---
+  duration_ms: 0.8924
+  type: 'test'
+  ...
+# Subtest: start-import only opens the existing human review workflow after approval
+ok 195 - start-import only opens the existing human review workflow after approval
+  ---
+  duration_ms: 0.6687
+  type: 'test'
+  ...
+# Subtest: manual discovery endpoint workflow sends the requested source to the runner
+ok 196 - manual discovery endpoint workflow sends the requested source to the runner
+  ---
+  duration_ms: 1.9273
+  type: 'test'
+  ...
+# Subtest: run request rejects an invalid source id before execution
+ok 197 - run request rejects an invalid source id before execution
+  ---
+  duration_ms: 0.5018
+  type: 'test'
+  ...
+# Subtest: an enabled source creates and completes a discovery run
+ok 198 - an enabled source creates and completes a discovery run
+  ---
+  duration_ms: 4.7426
+  type: 'test'
+  ...
+# Subtest: a failed discovery records a failed run and exposes the failure
+ok 199 - a failed discovery records a failed run and exposes the failure
+  ---
+  duration_ms: 0.5624
+  type: 'test'
+  ...
+# Subtest: runner crawls multiple pages, prevents duplicate pages, and records pagination diagnostics
+ok 200 - runner crawls multiple pages, prevents duplicate pages, and records pagination diagnostics
+  ---
+  duration_ms: 10.2885
+  type: 'test'
+  ...
+# Subtest: runner stops at the configured maximum page limit
+ok 201 - runner stops at the configured maximum page limit
+  ---
+  duration_ms: 1.5197
+  type: 'test'
+  ...
+# Subtest: runner stops after a single page when no next link exists
+ok 202 - runner stops after a single page when no next link exists
+  ---
+  duration_ms: 1.0217
+  type: 'test'
+  ...
+# Subtest: runner stops before persisting more than the discovered-book safety limit
+ok 203 - runner stops before persisting more than the discovered-book safety limit
+  ---
+  duration_ms: 0.6689
+  type: 'test'
+  ...
+# Subtest: scheduler selects only enabled due sources and skips sources already running
+ok 204 - scheduler selects only enabled due sources and skips sources already running
+  ---
+  duration_ms: 1.1999
+  type: 'test'
+  ...
+# Subtest: scheduler advances the next crawl by the configured source interval
+ok 205 - scheduler advances the next crawl by the configured source interval
+  ---
+  duration_ms: 0.7497
+  type: 'test'
+  ...
+# Subtest: automatic queue preparation accepts only high-confidence scored candidates above threshold
+ok 206 - automatic queue preparation accepts only high-confidence scored candidates above threshold
+  ---
+  duration_ms: 0.1355
+  type: 'test'
+  ...
+# Subtest: single high-value award source receives a high priority score
+ok 207 - single high-value award source receives a high priority score
+  ---
+  duration_ms: 0.9059
+  type: 'test'
+  ...
+# Subtest: multiple source discovery adds an explainable corroboration bonus
+ok 208 - multiple source discovery adds an explainable corroboration bonus
+  ---
+  duration_ms: 0.2587
+  type: 'test'
+  ...
+# Subtest: low-importance discovery source remains low confidence
+ok 209 - low-importance discovery source remains low confidence
+  ---
+  duration_ms: 0.1311
+  type: 'test'
+  ...
+# Subtest: a newly created enabled source is immediately scheduler-eligible
+ok 210 - a newly created enabled source is immediately scheduler-eligible
+  ---
+  duration_ms: 3.1005
+  type: 'test'
+  ...
+# Subtest: the production tick is fail-closed, bounded, and uses a real admin actor
+ok 211 - the production tick is fail-closed, bounded, and uses a real admin actor
+  ---
+  duration_ms: 3.2823
+  type: 'test'
+  ...
+# Subtest: scheduler work is bounded so one cron invocation cannot claim every source
+ok 212 - scheduler work is bounded so one cron invocation cannot claim every source
+  ---
+  duration_ms: 1.0347
+  type: 'test'
+  ...
+# Subtest: Genre search finds expected public Genre names
+ok 213 - Genre search finds expected public Genre names
+  ---
+  duration_ms: 1.1707
+  type: 'test'
+  ...
+# Subtest: empty Genre search retains eligible rows and excludes empty catalog references
+ok 214 - empty Genre search retains eligible rows and excludes empty catalog references
+  ---
+  duration_ms: 0.137
+  type: 'test'
+  ...
+# Subtest: Genre pagination has correct totals and does not duplicate pages
+ok 215 - Genre pagination has correct totals and does not duplicate pages
+  ---
+  duration_ms: 0.1633
+  type: 'test'
+  ...
+# Subtest: Genre search and pagination work together
+ok 216 - Genre search and pagination work together
+  ---
+  duration_ms: 0.1327
+  type: 'test'
+  ...
+# Subtest: invalid pages normalize safely and no-result searches return an empty archive page
+ok 217 - invalid pages normalize safely and no-result searches return an empty archive page
+  ---
+  duration_ms: 0.3058
+  type: 'test'
+  ...
+# Subtest: eligible genre archive rows retain public slugs with approved-book counts
+ok 218 - eligible genre archive rows retain public slugs with approved-book counts
+  ---
+  duration_ms: 1.1014
+  type: 'test'
+  ...
+# Subtest: Genre catalog matching retains every supported separator
+ok 219 - Genre catalog matching retains every supported separator
+  ---
+  duration_ms: 0.9033
+  type: 'test'
+  ...
+# Subtest: exactly 100 editions are accepted
+ok 220 - exactly 100 editions are accepted
+  ---
+  duration_ms: 3.766
+  type: 'test'
+  ...
+# Subtest: more than 100 editions within the new limit are accepted
+ok 221 - more than 100 editions within the new limit are accepted
+  ---
+  duration_ms: 0.4222
+  type: 'test'
+  ...
+# Subtest: exactly the new edition maximum is accepted
+ok 222 - exactly the new edition maximum is accepted
+  ---
+  duration_ms: 0.9899
+  type: 'test'
+  ...
+# Subtest: over the edition maximum reports collection, actual count, maximum, and Zod path
+ok 223 - over the edition maximum reports collection, actual count, maximum, and Zod path
+  ---
+  duration_ms: 14.1943
+  type: 'test'
+  ...
+# Subtest: unrelated author arrays retain their smaller independent limit
+ok 224 - unrelated author arrays retain their smaller independent limit
+  ---
+  duration_ms: 0.7398
+  type: 'test'
+  ...
+# Subtest: approved cover URLs report the former failing path and exact count in Persian
+ok 225 - approved cover URLs report the former failing path and exact count in Persian
+  ---
+  duration_ms: 1.1891
+  type: 'test'
+  ...
+# Subtest: repeated approved cover URLs are normalized without dropping distinct URLs
+ok 226 - repeated approved cover URLs are normalized without dropping distinct URLs
+  ---
+  duration_ms: 2.5794
+  type: 'test'
+  ...
+# Subtest: manual route delegates all commit business logic to the shared service
+ok 227 - manual route delegates all commit business logic to the shared service
+  ---
+  duration_ms: 3.102
+  type: 'test'
+  ...
+# Subtest: new IranKetab reference inputs retain profile data but omit source SEO titles
+ok 228 - new IranKetab reference inputs retain profile data but omit source SEO titles
+  ---
+  duration_ms: 1.1432
+  type: 'test'
+  ...
+# Subtest: new IranKetab reference inputs handle absent profiles
+ok 229 - new IranKetab reference inputs handle absent profiles
+  ---
+  duration_ms: 0.137
+  type: 'test'
+  ...
+# Subtest: client accepts the exact top-level apiSuccess cover response
+ok 230 - client accepts the exact top-level apiSuccess cover response
+  ---
+  duration_ms: 4.7309
+  type: 'test'
+  ...
+# Subtest: the obsolete data envelope is rejected at path ok
+ok 231 - the obsolete data envelope is rejected at path ok
+  ---
+  duration_ms: 0.5596
+  type: 'test'
+  ...
+# Subtest: normalized duplicate cover URLs do not falsely invalidate prepared state
+ok 232 - normalized duplicate cover URLs do not falsely invalidate prepared state
+  ---
+  duration_ms: 0.3362
+  type: 'test'
+  ...
+# Subtest: cover URL accepts only trusted IranKetab HTTPS image paths
+ok 233 - cover URL accepts only trusted IranKetab HTTPS image paths
+  ---
+  duration_ms: 4.5219
+  type: 'test'
+  ...
+# Subtest: cover fetch rejects oversized and non-image responses before decoding
+ok 234 - cover fetch rejects oversized and non-image responses before decoding
+  ---
+  duration_ms: 2505.3314
+  type: 'test'
+  ...
+# Subtest: promoted IranKetab cover persists as a canonical covers object key
+ok 235 - promoted IranKetab cover persists as a canonical covers object key
+  ---
+  duration_ms: 1.1095
+  type: 'test'
+  ...
+# Subtest: final author avatar persists as canonical reference media
+ok 236 - final author avatar persists as canonical reference media
+  ---
+  duration_ms: 0.2563
+  type: 'test'
+  ...
+# Subtest: final translator avatar persists as canonical reference media
+ok 237 - final translator avatar persists as canonical reference media
+  ---
+  duration_ms: 0.2323
+  type: 'test'
+  ...
+# Subtest: final publisher logo persists as canonical reference media
+ok 238 - final publisher logo persists as canonical reference media
+  ---
+  duration_ms: 0.0607
+  type: 'test'
+  ...
+# Subtest: reference keys remain rejected by the book-cover validator
+ok 239 - reference keys remain rejected by the book-cover validator
+  ---
+  duration_ms: 0.5054
+  type: 'test'
+  ...
+# Subtest: entity-specific managed reference keys are accepted
+ok 240 - entity-specific managed reference keys are accepted
+  ---
+  duration_ms: 0.2112
+  type: 'test'
+  ...
+# Subtest: temporary and malformed reference keys are rejected
+ok 241 - temporary and malformed reference keys are rejected
+  ---
+  duration_ms: 0.218
+  type: 'test'
+  ...
+# Subtest: cover object key resolves to the configured Arvan public URL
+ok 242 - cover object key resolves to the configured Arvan public URL
+  ---
+  duration_ms: 0.7959
+  type: 'test'
+  ...
+# Subtest: existing real local uploads remain local
+ok 243 - existing real local uploads remain local
+  ---
+  duration_ms: 0.3741
+  type: 'test'
+  ...
+# Subtest: legacy IranKetab local-looking value resolves through Arvan
+ok 244 - legacy IranKetab local-looking value resolves through Arvan
+  ---
+  duration_ms: 0.3933
+  type: 'test'
+  ...
+# Subtest: repair updates only verified affected rows and never uploads
+ok 245 - repair updates only verified affected rows and never uploads
+  ---
+  duration_ms: 0.9801
+  type: 'test'
+  ...
+# Subtest: previous failure followed by full success clears failed aggregation
+ok 246 - previous failure followed by full success clears failed aggregation
+  ---
+  duration_ms: 1.1837
+  type: 'test'
+  ...
+# Subtest: autosave failure does not change cover status
+ok 247 - autosave failure does not change cover status
+  ---
+  duration_ms: 0.2194
+  type: 'test'
+  ...
+# Subtest: preview rendering failure does not change preparation status
+ok 248 - preview rendering failure does not change preparation status
+  ---
+  duration_ms: 0.1495
+  type: 'test'
+  ...
+# Subtest: new extraction initializes an explicit versioned create draft
+ok 249 - new extraction initializes an explicit versioned create draft
+  ---
+  duration_ms: 1514.7675
+  type: 'test'
+  ...
+# Subtest: long IranKetab profile short descriptions are excluded from catalog authors and entities
+ok 250 - long IranKetab profile short descriptions are excluded from catalog authors and entities
+  ---
+  duration_ms: 1325.4785
+  type: 'test'
+  ...
+# Subtest: exact catalog and edition matches initialize reuse decisions
+ok 251 - exact catalog and edition matches initialize reuse decisions
+  ---
+  duration_ms: 2477.2455
+  type: 'test'
+  ...
+# Subtest: draft validation allows duplicate ISBN and rejects arbitrary cover URL
+ok 252 - draft validation allows duplicate ISBN and rejects arbitrary cover URL
+  ---
+  duration_ms: 1296.0783
+  type: 'test'
+  ...
+# Subtest: nested storage errors survive commit wrapping and API diagnostics
+ok 253 - nested storage errors survive commit wrapping and API diagnostics
+  ---
+  duration_ms: 2.9086
+  type: 'test'
+  ...
+# Subtest: a pre-promotion failure is not labeled as a cover promotion failure
+ok 254 - a pre-promotion failure is not labeled as a cover promotion failure
+  ---
+  duration_ms: 0.2559
+  type: 'test'
+  ...
+# Subtest: lastCheckpoint reports the exact last executed storage stage
+ok 255 - lastCheckpoint reports the exact last executed storage stage
+  ---
+  duration_ms: 0.2357
+  type: 'test'
+  ...
+# Subtest: diagnostics stay on the actual thrown error instead of a stale outer object
+ok 256 - diagnostics stay on the actual thrown error instead of a stale outer object
+  ---
+  duration_ms: 0.2413
+  type: 'test'
+  ...
+# Subtest: externalRequestThrottler executes requests serially and enforces delay
+ok 257 - externalRequestThrottler executes requests serially and enforces delay
+  ---
+  duration_ms: 66.659
+  type: 'test'
+  ...
+# Subtest: explicit field actions preserve curated values and omit no-op updates
+ok 258 - explicit field actions preserve curated values and omit no-op updates
+  ---
+  duration_ms: 1.1433
+  type: 'test'
+  ...
+# Subtest: canonical URL variants share an advisory lock while other books do not
+ok 259 - canonical URL variants share an advisory lock while other books do not
+  ---
+  duration_ms: 0.8356
+  type: 'test'
+  ...
+# Subtest: relation diff preserves unrelated values and removes only explicit values
+ok 260 - relation diff preserves unrelated values and removes only explicit values
+  ---
+  duration_ms: 0.7664
+  type: 'test'
+  ...
+# Subtest: edition actions preserve curated fields and keep ISBN optional metadata
+ok 261 - edition actions preserve curated fields and keep ISBN optional metadata
+  ---
+  duration_ms: 0.4783
+  type: 'test'
+  ...
+# Subtest: ISBN normalization handles Persian digits, hyphens, and checksum
+ok 262 - ISBN normalization handles Persian digits, hyphens, and checksum
+  ---
+  duration_ms: 0.2797
+  type: 'test'
+  ...
+# Subtest: translator normalization accepts optional and mixed source shapes
+ok 263 - translator normalization accepts optional and mixed source shapes
+  ---
+  duration_ms: 0.2994
+  type: 'test'
+  ...
+# Subtest: edition 71294 with malformed empty translator remains valid
+ok 264 - edition 71294 with malformed empty translator remains valid
+  ---
+  duration_ms: 0.1245
+  type: 'test'
+  ...
+# Subtest: history query parses filters, pagination and search
+ok 265 - history query parses filters, pagination and search
+  ---
+  duration_ms: 1.3145
+  type: 'test'
+  ...
+# Subtest: history query rejects invalid values
+ok 266 - history query rejects invalid values
+  ---
+  duration_ms: 0.1962
+  type: 'test'
+  ...
+# Subtest: source URL match is exact across www and edition fragments
+ok 267 - source URL match is exact across www and edition fragments
+  ---
+  duration_ms: 1411.472
+  type: 'test'
+  ...
+# Subtest: same title with incompatible authors remains a possible match
+ok 268 - same title with incompatible authors remains a possible match
+  ---
+  duration_ms: 1233.9826
+  type: 'test'
+  ...
+# Subtest: ISBN and source-code conflicts block readiness
+ok 269 - ISBN and source-code conflicts block readiness
+  ---
+  duration_ms: 1226.3609
+  type: 'test'
+  ...
+# Subtest: entity matching reuses Persian normalization and reports ambiguous candidates
+ok 270 - entity matching reuses Persian normalization and reports ambiguous candidates
+  ---
+  duration_ms: 1241.9514
+  type: 'test'
+  ...
+# Subtest: no database candidates produces new preview without writes
+ok 271 - no database candidates produces new preview without writes
+  ---
+  duration_ms: 1244.5188
+  type: 'test'
+  ...
+# Subtest: same-title books with different authors do not block auto-import
+ok 272 - same-title books with different authors do not block auto-import
+  ---
+  duration_ms: 1440.7581
+  type: 'test'
+  ...
+# Subtest: successful top-level commit response is accepted
+ok 273 - successful top-level commit response is accepted
+  ---
+  duration_ms: 2.1731
+  type: 'test'
+  ...
+# Subtest: successful commit replaces review UI and advances stepper to terminal stage
+ok 274 - successful commit replaces review UI and advances stepper to terminal stage
+  ---
+  duration_ms: 0.2649
+  type: 'test'
+  ...
+# Subtest: commit button disappears and duplicate request remains guarded after success
+ok 275 - commit button disappears and duplicate request remains guarded after success
+  ---
+  duration_ms: 0.1137
+  type: 'test'
+  ...
+# Subtest: autosave and recovery cannot overwrite terminal success
+ok 276 - autosave and recovery cannot overwrite terminal success
+  ---
+  duration_ms: 0.0779
+  type: 'test'
+  ...
+# Subtest: refresh restores success and starting another import clears it
+ok 277 - refresh restores success and starting another import clears it
+  ---
+  duration_ms: 0.1351
+  type: 'test'
+  ...
+# Subtest: success result exposes admin, public, history and restart actions
+ok 278 - success result exposes admin, public, history and restart actions
+  ---
+  duration_ms: 0.1257
+  type: 'test'
+  ...
+# Subtest: white-nights maps to a safe preview
+ok 279 - white-nights maps to a safe preview
+  ---
+  duration_ms: 1485.0346
+  type: 'test'
+  ...
+# Subtest: foucaults-pendulum maps to a safe preview
+ok 280 - foucaults-pendulum maps to a safe preview
+  ---
+  duration_ms: 43.8749
+  type: 'test'
+  ...
+# Subtest: cover preview uses an exact trusted host and path allowlist
+ok 281 - cover preview uses an exact trusted host and path allowlist
+  ---
+  duration_ms: 0.331
+  type: 'test'
+  ...
+# Subtest: preview limiter blocks concurrent and short-window duplicate requests
+ok 282 - preview limiter blocks concurrent and short-window duplicate requests
+  ---
+  duration_ms: 0.9634
+  type: 'test'
+  ...
+# Subtest: preview limiter bounds retained admins and expires idle entries without releasing active work
+ok 283 - preview limiter bounds retained admins and expires idle entries without releasing active work
+  ---
+  duration_ms: 15.8927
+  type: 'test'
+  ...
+# Subtest: reference image downloads have a bounded request and body lifetime
+ok 284 - reference image downloads have a bounded request and body lifetime
+  ---
+  duration_ms: 2.6089
+  type: 'test'
+  ...
+# Subtest: preview API rejects unauthenticated and regular users before fetching
+ok 285 - preview API rejects unauthenticated and regular users before fetching
+  ---
+  duration_ms: 4.6543
+  type: 'test'
+  ...
+# Subtest: preview API accepts an authorized admin without persistence
+ok 286 - preview API accepts an authorized admin without persistence
+  ---
+  duration_ms: 1605.0589
+  type: 'test'
+  ...
+# Subtest: preview moves a newly created session into extraction before it becomes ready
+ok 287 - preview moves a newly created session into extraction before it becomes ready
+  ---
+  duration_ms: 1376.1905
+  type: 'test'
+  ...
+# Subtest: preview rejects a redirect that changes the IranKetab book identity
+ok 288 - preview rejects a redirect that changes the IranKetab book identity
+  ---
+  duration_ms: 1.879
+  type: 'test'
+  ...
+# Subtest: concurrent equivalent URLs acquire one preview pipeline and followers receive its operation
+ok 289 - concurrent equivalent URLs acquire one preview pipeline and followers receive its operation
+  ---
+  duration_ms: 1472.7655
+  type: 'test'
+  ...
+# Subtest: strict URL validation accepts only exact HTTPS IranKetab book paths
+ok 290 - strict URL validation accepts only exact HTTPS IranKetab book paths
+  ---
+  duration_ms: 5.0938
+  type: 'test'
+  ...
+# Subtest: private, loopback, link-local and reserved IP ranges are unsafe
+ok 291 - private, loopback, link-local and reserved IP ranges are unsafe
+  ---
+  duration_ms: 0.2421
+  type: 'test'
+  ...
+# Subtest: secure fetch returns bounded HTML
+ok 292 - secure fetch returns bounded HTML
+  ---
+  duration_ms: 17.0839
+  type: 'test'
+  ...
+# Subtest: DNS resolving to private address is rejected
+ok 293 - DNS resolving to private address is rejected
+  ---
+  duration_ms: 1.1459
+  type: 'test'
+  ...
+# Subtest: redirect outside allowlist is rejected
+ok 294 - redirect outside allowlist is rejected
+  ---
+  duration_ms: 2489.1818
+  type: 'test'
+  ...
+# Subtest: redirect resolving to private address is rejected
+ok 295 - redirect resolving to private address is rejected
+  ---
+  duration_ms: 2509.3868
+  type: 'test'
+  ...
+# Subtest: too many redirects are rejected
+ok 296 - too many redirects are rejected
+  ---
+  duration_ms: 10025.602
+  type: 'test'
+  ...
+# Subtest: timeout, size, type, status and malformed HTML failures are structured
+ok 297 - timeout, size, type, status and malformed HTML failures are structured
+  ---
+  duration_ms: 12539.4926
+  type: 'test'
+  ...
+# Subtest: IranKetab history projection excludes large session payloads
+ok 298 - IranKetab history projection excludes large session payloads
+  ---
+  duration_ms: 5.7082
+  type: 'test'
+  ...
+# Subtest: IranKetab detail degradation only handles TOAST corruption
+ok 299 - IranKetab detail degradation only handles TOAST corruption
+  ---
+  duration_ms: 2.0926
+  type: 'test'
+  ...
+# Subtest: IranKetab history API keeps admin authorization
+ok 300 - IranKetab history API keeps admin authorization
+  ---
+  duration_ms: 1.633
+  type: 'test'
+  ...
+# Subtest: session lifecycle allows forward and retry transitions
+ok 301 - session lifecycle allows forward and retry transitions
+  ---
+  duration_ms: 1.4801
+  type: 'test'
+  ...
+# Subtest: retry classification separates temporary and data conflicts
+ok 302 - retry classification separates temporary and data conflicts
+  ---
+  duration_ms: 0.3441
+  type: 'test'
+  ...
+# Subtest: audit metadata strips sensitive fields
+ok 303 - audit metadata strips sensitive fields
+  ---
+  duration_ms: 1.6143
+  type: 'test'
+  ...
+# Subtest: staged media keys are exact-session scoped and cannot be reused by a newer session
+ok 304 - staged media keys are exact-session scoped and cannot be reused by a newer session
+  ---
+  duration_ms: 1.4687
+  type: 'test'
+  ...
+# Subtest: cleanup ownership cannot include another active session's files
+ok 305 - cleanup ownership cannot include another active session's files
+  ---
+  duration_ms: 1.3852
+  type: 'test'
+  ...
+# Subtest: fake headObject covers existing, missing, and provider failure
+ok 306 - fake headObject covers existing, missing, and provider failure
+  ---
+  duration_ms: 0.9871
+  type: 'test'
+  ...
+# Subtest: copy preserves metadata and never mutates its source
+ok 307 - copy preserves metadata and never mutates its source
+  ---
+  duration_ms: 0.8827
+  type: 'test'
+  ...
+# Subtest: multi-cover failure compensates successful promotions and leaves sources
+ok 308 - multi-cover failure compensates successful promotions and leaves sources
+  ---
+  duration_ms: 0.3229
+  type: 'test'
+  ...
+# Subtest: main workflow action portal is placed directly after the IranKetab URL form
+ok 309 - main workflow action portal is placed directly after the IranKetab URL form
+  ---
+  duration_ms: 1.1681
+  type: 'test'
+  ...
+# Subtest: top workflow control and mobile-safe bottom spacing remain rendered
+ok 310 - top workflow control and mobile-safe bottom spacing remain rendered
+  ---
+  duration_ms: 1.4699
+  type: 'test'
+  ...
+# Subtest: blocking actions have focusable workflow targets
+ok 311 - blocking actions have focusable workflow targets
+  ---
+  duration_ms: 0.4532
+  type: 'test'
+  ...
+# Subtest: every required workflow action is visible in the shared action model
+ok 312 - every required workflow action is visible in the shared action model
+  ---
+  duration_ms: 0.4915
+  type: 'test'
+  ...
+# Subtest: only one primary next-step control is mounted
+ok 313 - only one primary next-step control is mounted
+  ---
+  duration_ms: 0.2711
+  type: 'test'
+  ...
+# Subtest: completed technical details and edition cards are collapsed by default
+ok 314 - completed technical details and edition cards are collapsed by default
+  ---
+  duration_ms: 0.1947
+  type: 'test'
+  ...
+# Subtest: contributor import is a distinct persisted workflow step before commit
+ok 315 - contributor import is a distinct persisted workflow step before commit
+  ---
+  duration_ms: 0.8185
+  type: 'test'
+  ...
+# Subtest: new import reset switches to fresh mode before async cleanup
+ok 316 - new import reset switches to fresh mode before async cleanup
+  ---
+  duration_ms: 0.5846
+  type: 'test'
+  ...
+# Subtest: summary view mounts the initial IranKetab URL form
+ok 317 - summary view mounts the initial IranKetab URL form
+  ---
+  duration_ms: 0.1829
+  type: 'test'
+  ...
+# Subtest: unresolved catalog shows catalog action
+ok 318 - unresolved catalog shows catalog action
+  ---
+  duration_ms: 0.8265
+  type: 'test'
+  ...
+# Subtest: unresolved entity shows entity action
+ok 319 - unresolved entity shows entity action
+  ---
+  duration_ms: 0.136
+  type: 'test'
+  ...
+# Subtest: unresolved edition shows edition action
+ok 320 - unresolved edition shows edition action
+  ---
+  duration_ms: 0.0817
+  type: 'test'
+  ...
+# Subtest: conflict shows conflict action
+ok 321 - conflict shows conflict action
+  ---
+  duration_ms: 0.0779
+  type: 'test'
+  ...
+# Subtest: ready draft shows prepare-covers action
+ok 322 - ready draft shows prepare-covers action
+  ---
+  duration_ms: 0.0639
+  type: 'test'
+  ...
+# Subtest: prepared and restored drafts show final commit action
+ok 323 - prepared and restored drafts show final commit action
+  ---
+  duration_ms: 0.0652
+  type: 'test'
+  ...
+# Subtest: fixing the final blocker updates the action immediately
+ok 324 - fixing the final blocker updates the action immediately
+  ---
+  duration_ms: 0.0755
+  type: 'test'
+  ...
+# Subtest: partial and failed cover preparation remain actionable
+ok 325 - partial and failed cover preparation remain actionable
+  ---
+  duration_ms: 0.141
+  type: 'test'
+  ...
+# Subtest: guests are not eligible for the profile menu tour
+ok 326 - guests are not eligible for the profile menu tour
+  ---
+  duration_ms: 0.6173
+  type: 'test'
+  ...
+# Subtest: an authenticated unseen user can start the profile menu tour
+ok 327 - an authenticated unseen user can start the profile menu tour
+  ---
+  duration_ms: 0.1093
+  type: 'test'
+  ...
+# Subtest: seen and concurrently active tours cannot start the profile menu tour
+ok 328 - seen and concurrently active tours cannot start the profile menu tour
+  ---
+  duration_ms: 0.0814
+  type: 'test'
+  ...
+# Subtest: book-reading tour requires an authenticated user and all real targets
+ok 329 - book-reading tour requires an authenticated user and all real targets
+  ---
+  duration_ms: 0.0856
+  type: 'test'
+  ...
+# Subtest: book-notes tour needs an authenticated user and two meaningful targets
+ok 330 - book-notes tour needs an authenticated user and two meaningful targets
+  ---
+  duration_ms: 0.1444
+  type: 'test'
+  ...
+# Subtest: an unseen onboarding tour is eligible
+ok 331 - an unseen onboarding tour is eligible
+  ---
+  duration_ms: 0.6092
+  type: 'test'
+  ...
+# Subtest: completed and skipped tours remain seen
+ok 332 - completed and skipped tours remain seen
+  ---
+  duration_ms: 0.1698
+  type: 'test'
+  ...
+# Subtest: tour versions persist independently
+ok 333 - tour versions persist independently
+  ---
+  duration_ms: 0.1767
+  type: 'test'
+  ...
+# Subtest: invalid browser storage falls back safely
+ok 334 - invalid browser storage falls back safely
+  ---
+  duration_ms: 0.5046
+  type: 'test'
+  ...
+# Subtest: pagination links preserve every existing search parameter
+ok 335 - pagination links preserve every existing search parameter
+  ---
+  duration_ms: 0.7381
+  type: 'test'
+  ...
+# Subtest: pagination items show every page when small and ellipses when large
+ok 336 - pagination items show every page when small and ellipses when large
+  ---
+  duration_ms: 0.6825
+  type: 'test'
+  ...
+# Subtest: new users have a PUBLIC database/ORM default
+ok 337 - new users have a PUBLIC database/ORM default
+  ---
+  duration_ms: 0.752
+  type: 'test'
+  ...
+# Subtest: visibility has a dedicated strict mutation contract
+ok 338 - visibility has a dedicated strict mutation contract
+  ---
+  duration_ms: 2.2375
+  type: 'test'
+  ...
+# Subtest: the production migration changes only the future-row default
+ok 339 - the production migration changes only the future-row default
+  ---
+  duration_ms: 0.4101
+  type: 'test'
+  ...
+# Subtest: the PWA install prompt uses one durable browser-scoped key
+ok 340 - the PWA install prompt uses one durable browser-scoped key
+  ---
+  duration_ms: 0.6097
+  type: 'test'
+  ...
+# Subtest: standalone detection supports display mode and iOS navigator state
+ok 341 - standalone detection supports display mode and iOS navigator state
+  ---
+  duration_ms: 0.1737
+  type: 'test'
+  ...
+# Subtest: only Safari on iOS receives manual installation instructions
+ok 342 - only Safari on iOS receives manual installation instructions
+  ---
+  duration_ms: 0.2703
+  type: 'test'
+  ...
+# Subtest: quote background normalization preserves supported variants
+ok 343 - quote background normalization preserves supported variants
+  ---
+  duration_ms: 0.6519
+  type: 'test'
+  ...
+# Subtest: quote background normalization rejects legacy and unknown values
+ok 344 - quote background normalization rejects legacy and unknown values
+  ---
+  duration_ms: 0.1177
+  type: 'test'
+  ...
+# Subtest: quote content accepts text-only, image-only, and combined states
+ok 345 - quote content accepts text-only, image-only, and combined states
+  ---
+  duration_ms: 0.6814
+  type: 'test'
+  ...
+# Subtest: quote image ownership rejects other prefixes and unsafe paths
+ok 346 - quote image ownership rejects other prefixes and unsafe paths
+  ---
+  duration_ms: 0.3628
+  type: 'test'
+  ...
+# Subtest: quote uploads use the 8 MB policy and supported MIME types
+ok 347 - quote uploads use the 8 MB policy and supported MIME types
+  ---
+  duration_ms: 16.3142
+  type: 'test'
+  ...
+# Subtest: an already-liked feed item preserves its persisted count and viewer state
+ok 348 - an already-liked feed item preserves its persisted count and viewer state
+  ---
+  duration_ms: 1.6348
+  type: 'test'
+  ...
+# Subtest: a viewer who has not liked an item is represented as unliked
+ok 349 - a viewer who has not liked an item is represented as unliked
+  ---
+  duration_ms: 0.1479
+  type: 'test'
+  ...
+# Subtest: anonymous and null aggregate states safely resolve to unliked
+ok 350 - anonymous and null aggregate states safely resolve to unliked
+  ---
+  duration_ms: 0.1527
+  type: 'test'
+  ...
+# Subtest: client IP ignores untrusted headers and uses only the configured ingress header
+ok 351 - client IP ignores untrusted headers and uses only the configured ingress header
+  ---
+  duration_ms: 9.8816
+  type: 'test'
+  ...
+# Subtest: local limiter blocks after its allowance
+ok 352 - local limiter blocks after its allowance
+  ---
+  duration_ms: 0.2184
+  type: 'test'
+  ...
+# Subtest: local limiter refuses new identities once its memory budget is full
+ok 353 - local limiter refuses new identities once its memory budget is full
+  ---
+  duration_ms: 9.9322
+  type: 'test'
+  ...
+# Subtest: authors archive defaults to top authors
+ok 354 - authors archive defaults to top authors
+  ---
+  duration_ms: 0.7491
+  type: 'test'
+  ...
+# Subtest: authors archive accepts valid sort and filter URL state
+ok 355 - authors archive accepts valid sort and filter URL state
+  ---
+  duration_ms: 0.7161
+  type: 'test'
+  ...
+# Subtest: authors archive rejects unsupported ratings and sort values and ignores old book-count filters
+ok 356 - authors archive rejects unsupported ratings and sort values and ignores old book-count filters
+  ---
+  duration_ms: 0.1117
+  type: 'test'
+  ...
+# Subtest: most-books remains an explicit sort option
+ok 357 - most-books remains an explicit sort option
+  ---
+  duration_ms: 0.0845
+  type: 'test'
+  ...
+# Subtest: initial URL state does not count as a search change and reset its page
+ok 358 - initial URL state does not count as a search change and reset its page
+  ---
+  duration_ms: 0.1041
+  type: 'test'
+  ...
+# Subtest: author profile links carry the complete archive query
+ok 359 - author profile links carry the complete archive query
+  ---
+  duration_ms: 1.1381
+  type: 'test'
+  ...
+# Subtest: only authors archive return paths are accepted
+ok 360 - only authors archive return paths are accepted
+  ---
+  duration_ms: 0.4246
+  type: 'test'
+  ...
+# Subtest: public person-book relation exposes the canonical reference id column
+ok 361 - public person-book relation exposes the canonical reference id column
+  ---
+  duration_ms: 1.7188
+  type: 'test'
+  ...
+# Subtest: public bibliography, roles, counts and ordering share distinct canonical books
+ok 362 - public bibliography, roles, counts and ordering share distinct canonical books
+  ---
+  duration_ms: 62.0395
+  type: 'test'
+  ...
+# Subtest: public reference projection selects stored profile copy
+ok 363 - public reference projection selects stored profile copy
+  ---
+  duration_ms: 6.1119
+  type: 'test'
+  ...
+# Subtest: public profile note query returns published note content
+ok 364 - public profile note query returns published note content
+  ---
+  duration_ms: 38.1945
+  type: 'test'
+  ...
+# Subtest: user queries strip one leading @ and keep username spelling
+ok 365 - user queries strip one leading @ and keep username spelling
+  ---
+  duration_ms: 442.4608
+  type: 'test'
+  ...
+# Subtest: public user query selects only display fields and ranks strong matches first
+ok 366 - public user query selects only display fields and ranks strong matches first
+  ---
+  duration_ms: 8.2572
+  type: 'test'
+  ...
+# Subtest: user preview query is bounded before results reach the client
+ok 367 - user preview query is bounded before results reach the client
+  ---
+  duration_ms: 1.316
+  type: 'test'
+  ...
+# Subtest: production canonical URLs never fall back to localhost
+ok 368 - production canonical URLs never fall back to localhost
+  ---
+  duration_ms: 1.0765
+  type: 'test'
+  ...
+# Subtest: configured public origin continues to take precedence
+ok 369 - configured public origin continues to take precedence
+  ---
+  duration_ms: 0.4661
+  type: 'test'
+  ...
+# Subtest: general image processing normalizes JPEG/PNG/WebP and strips metadata
+ok 370 - general image processing normalizes JPEG/PNG/WebP and strips metadata
+  ---
+  duration_ms: 31.0548
+  type: 'test'
+  ...
+# Subtest: general image processing rejects non-image or corrupt buffers
+ok 371 - general image processing rejects non-image or corrupt buffers
+  ---
+  duration_ms: 1.8386
+  type: 'test'
+  ...
+# Subtest: upload key builder enforces safe extensions and directory traversal resistance
+ok 372 - upload key builder enforces safe extensions and directory traversal resistance
+  ---
+  duration_ms: 0.7108
+  type: 'test'
+  ...
+# Subtest: local upload creates its nested directory and returns a Next.js public URL
+ok 373 - local upload creates its nested directory and returns a Next.js public URL
+  ---
+  duration_ms: 154.6811
+  type: 'test'
+  ...
+# Subtest: quote image processing emits contained metadata-free WebP
+ok 374 - quote image processing emits contained metadata-free WebP
+  ---
+  duration_ms: 304.4633
+  type: 'test'
+  ...
+# Subtest: quote image processing rejects disguised and corrupt files
+ok 375 - quote image processing rejects disguised and corrupt files
+  ---
+  duration_ms: 2.1812
+  type: 'test'
+  ...
+# Subtest: Arvan path-style CopySource encodes the key but preserves path separators
+ok 376 - Arvan path-style CopySource encodes the key but preserves path separators
+  ---
+  duration_ms: 0.7456
+  type: 'test'
+  ...
+# Subtest: development uses local uploads unless S3 is explicitly requested
+ok 377 - development uses local uploads unless S3 is explicitly requested
+  ---
+  duration_ms: 0.8784
+  type: 'test'
+  ...
+# Subtest: production always uses S3 even when local is configured
+ok 378 - production always uses S3 even when local is configured
+  ---
+  duration_ms: 0.2084
+  type: 'test'
+  ...
+# Subtest: brand logos preserve the legacy single-logo configuration
+ok 379 - brand logos preserve the legacy single-logo configuration
+  ---
+  duration_ms: 0.9708
+  type: 'test'
+  ...
+# Subtest: brand logos select independent light and dark assets
+ok 380 - brand logos select independent light and dark assets
+  ---
+  duration_ms: 0.1299
+  type: 'test'
+  ...
+# Subtest: a single theme-specific logo safely falls back for the other theme
+ok 381 - a single theme-specific logo safely falls back for the other theme
+  ---
+  duration_ms: 0.0932
+  type: 'test'
+  ...
+# Subtest: brand logos retain the bundled default when no custom asset exists
+ok 382 - brand logos retain the bundled default when no custom asset exists
+  ---
+  duration_ms: 0.0637
+  type: 'test'
+  ...
+# Subtest: content activity likes share storage, counts and state; cards render one reaction row
+ok 383 - content activity likes share storage, counts and state; cards render one reaction row
+  ---
+  duration_ms: 2423.3001
+  type: 'test'
+  ...
+# Subtest: like migration merges duplicates without losing reactions or timestamps
+ok 384 - like migration merges duplicates without losing reactions or timestamps
+  ---
+  duration_ms: 94.299
+  type: 'test'
+  ...
+# Subtest: comment API handles authentication, malformed bodies, retries, privacy and CRUD
+ok 385 - comment API handles authentication, malformed bodies, retries, privacy and CRUD # SKIP
+  ---
+  duration_ms: 0.8821
+  type: 'test'
+  ...
+# Subtest: comment migration preserves publication threads, removes orphans and enforces cascades
+ok 386 - comment migration preserves publication threads, removes orphans and enforces cascades
+  ---
+  duration_ms: 82.5255
+  type: 'test'
+  ...
+# Subtest: comment inputs reject empty text, excessive length and invalid identifiers
+ok 387 - comment inputs reject empty text, excessive length and invalid identifiers
+  ---
+  duration_ms: 2.5417
+  type: 'test'
+  ...
+# Subtest: comments workflow: visibility, shared threads, retries, pagination, ownership and database integrity
+    # Subtest: concurrent retries save exactly once and return the same stored comment
+    ok 1 - concurrent retries save exactly once and return the same stored comment
+      ---
+      duration_ms: 207.9848
+      type: 'test'
+      ...
+    # Subtest: quotes, notes and reading activities accept replies without mixing conversations
+    ok 2 - quotes, notes and reading activities accept replies without mixing conversations
+      ---
+      duration_ms: 225.0627
+      type: 'test'
+      ...
+    # Subtest: published and liked content use one comment target; reading keeps its own thread
+    ok 3 - published and liked content use one comment target; reading keeps its own thread
+      ---
+      duration_ms: 176.3879
+      type: 'test'
+      ...
+    # Subtest: private content cannot be read or commented on by other users or guests
+    ok 4 - private content cannot be read or commented on by other users or guests
+      ---
+      duration_ms: 44.99
+      type: 'test'
+      ...
+    # Subtest: only authors can edit; authors, content owners and admins can delete
+    ok 5 - only authors can edit; authors, content owners and admins can delete
+      ---
+      duration_ms: 19.9009
+      type: 'test'
+      ...
+    # Subtest: root and reply cursors preserve microsecond order and never drop older comments
+    ok 6 - root and reply cursors preserve microsecond order and never drop older comments
+      ---
+      duration_ms: 438.5177
+      type: 'test'
+      ...
+    # Subtest: database rejects missing objects, cross-target replies and nested replies
+    not ok 7 - database rejects missing objects, cross-target replies and nested replies
+      ---
+      duration_ms: 145.9179
+      type: 'test'
+      location: 'C:\\Users\\amirhosein\\Desktop\\Project\\multi-project-deploy\\ghafaseh\\lib\\social\\comments.test.ts:183:13'
+      failureType: 'testCodeFailure'
+      error: 'Missing expected rejection.'
+      code: 'ERR_ASSERTION'
+      name: 'AssertionError'
+      operator: 'rejects'
+      stack: |-
+        process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+        async TestContext.<anonymous> (C:\Users\amirhosein\Desktop\Project\multi-project-deploy\ghafaseh\lib\social\comments.test.ts:188:7)
+        async Test.run (node:internal/test_runner/test:1054:7)
+        async TestContext.<anonymous> (C:\Users\amirhosein\Desktop\Project\multi-project-deploy\ghafaseh\lib\social\comments.test.ts:183:5)
+        async Test.run (node:internal/test_runner/test:1054:7)
+        async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+      ...
+    # Subtest: concurrent writers cannot bypass the per-user send limit
+    ok 8 - concurrent writers cannot bypass the per-user send limit
+      ---
+      duration_ms: 493.9407
+      type: 'test'
+      ...
+    # Subtest: reply creation concurrent with root deletion cannot leave an orphan
+    ok 9 - reply creation concurrent with root deletion cannot leave an orphan
+      ---
+      duration_ms: 10.4901
+      type: 'test'
+      ...
+    # Subtest: deleting events, notes and quotes has the correct comment lifecycle
+    ok 10 - deleting events, notes and quotes has the correct comment lifecycle
+      ---
+      duration_ms: 41.6489
+      type: 'test'
+      ...
+    1..10
+not ok 388 - comments workflow: visibility, shared threads, retries, pagination, ownership and database integrity
+  ---
+  duration_ms: 2511.3313
+  type: 'test'
+  location: 'C:\\Users\\amirhosein\\Desktop\\Project\\multi-project-deploy\\ghafaseh\\lib\\social\\comments.test.ts:15:1'
+  failureType: 'subtestsFailed'
+  error: '1 subtest failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: reading activities are emitted only on real transitions and cursors round-trip
+ok 389 - reading activities are emitted only on real transitions and cursors round-trip
+  ---
+  duration_ms: 252.991
+  type: 'test'
+  ...
+# Subtest: following graph, feed visibility and stable pagination
+ok 390 - following graph, feed visibility and stable pagination
+  ---
+  duration_ms: 1238.5718
+  type: 'test'
+  ...
+# Subtest: recognizes local upload path forms and rejects them in production
+ok 391 - recognizes local upload path forms and rejects them in production
+  ---
+  duration_ms: 1.0965
+  type: 'test'
+  ...
+# Subtest: allows local upload URLs in development
+ok 392 - allows local upload URLs in development
+  ---
+  duration_ms: 0.5553
+  type: 'test'
+  ...
+# Subtest: allows public S3 and external image URLs
+ok 393 - allows public S3 and external image URLs
+  ---
+  duration_ms: 0.1298
+  type: 'test'
+  ...
+# Subtest: normalizes contributor media keys and preserves full URLs
+ok 394 - normalizes contributor media keys and preserves full URLs
+  ---
+  duration_ms: 0.5717
+  type: 'test'
+  ...
+# Subtest: normalizes managed media keys to local uploads during development
+ok 395 - normalizes managed media keys to local uploads during development
+  ---
+  duration_ms: 0.3456
+  type: 'test'
+  ...
+# Subtest: pure Persian text is RTL and centered
+ok 396 - pure Persian text is RTL and centered
+  ---
+  duration_ms: 1.9362
+  type: 'test'
+  ...
+# Subtest: pure English text is LTR and centered
+ok 397 - pure English text is LTR and centered
+  ---
+  duration_ms: 0.2711
+  type: 'test'
+  ...
+# Subtest: English text beginning with quotation marks remains LTR
+ok 398 - English text beginning with quotation marks remains LTR
+  ---
+  duration_ms: 0.2389
+  type: 'test'
+  ...
+# Subtest: English text beginning with a number remains LTR
+ok 399 - English text beginning with a number remains LTR
+  ---
+  duration_ms: 0.0719
+  type: 'test'
+  ...
+# Subtest: Persian text containing a few English words remains RTL
+ok 400 - Persian text containing a few English words remains RTL
+  ---
+  duration_ms: 0.0708
+  type: 'test'
+  ...
+# Subtest: English text containing a Persian name remains LTR
+ok 401 - English text containing a Persian name remains LTR
+  ---
+  duration_ms: 0.057
+  type: 'test'
+  ...
+# Subtest: empty and ambiguous text use the default RTL direction
+ok 402 - empty and ambiguous text use the default RTL direction
+  ---
+  duration_ms: 0.1067
+  type: 'test'
+  ...
+# Subtest: direction updates while typing without changing the input value
+ok 403 - direction updates while typing without changing the input value
+  ---
+  duration_ms: 0.1698
+  type: 'test'
+  ...
+# Subtest: saved content renders with the same direction as the editor preview
+ok 404 - saved content renders with the same direction as the editor preview
+  ---
+  duration_ms: 0.1844
+  type: 'test'
+  ...
+# Subtest: empty quote textarea keeps an RTL caret and right-aligned placeholder
+ok 405 - empty quote textarea keeps an RTL caret and right-aligned placeholder
+  ---
+  duration_ms: 0.3735
+  type: 'test'
+  ...
+# Subtest: quote textarea follows only its value and returns to RTL when cleared
+ok 406 - quote textarea follows only its value and returns to RTL when cleared
+  ---
+  duration_ms: 0.1101
+  type: 'test'
+  ...
+# Subtest: direction and alignment reach the native textarea without conflicting classes
+ok 407 - direction and alignment reach the native textarea without conflicting classes
+  ---
+  duration_ms: 10.6731
+  type: 'test'
+  ...
+# Subtest: candidate list query accepts supported review filters
+ok 408 - candidate list query accepts supported review filters
+  ---
+  duration_ms: 2.4237
+  type: 'test'
+  ...
+# Subtest: import queue validation accepts bounded batches and queue filters
+ok 409 - import queue validation accepts bounded batches and queue filters
+  ---
+  duration_ms: 1.0532
+  type: 'test'
+  ...
+# Subtest: source scheduling policy validates crawl interval and automatic queue threshold
+ok 410 - source scheduling policy validates crawl interval and automatic queue threshold
+  ---
+  duration_ms: 0.7949
+  type: 'test'
+  ...
+# Subtest: candidate review actions are explicit and reject import execution
+ok 411 - candidate review actions are explicit and reject import execution
+  ---
+  duration_ms: 0.3143
+  type: 'test'
+  ...
+# Subtest: loan dates and borrower are validated at the API boundary
+ok 412 - loan dates and borrower are validated at the API boundary
+  ---
+  duration_ms: 2.3576
+  type: 'test'
+  ...
+1..412
+# tests 431
+# suites 0
+# pass 419
+# fail 4
+# cancelled 0
+# skipped 8
+# todo 0
+# duration_ms 135099.0542

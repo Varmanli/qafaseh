@@ -1,0 +1,37 @@
+
+C:\Users\amirhosein\Desktop\Project\multi-project-deploy\ghafaseh\app\(dashboard)\settings\profile\page.tsx
+  71:25  warning  Compilation Skipped: Use of incompatible library
+
+This API returns functions which cannot be memoized without leading to stale UI. To prevent this, by default React Compiler will skip memoizing this component/hook. However, you may see issues if values from this API are passed to other components/hooks that are memoized.
+
+C:\Users\amirhosein\Desktop\Project\multi-project-deploy\ghafaseh\app\(dashboard)\settings\profile\page.tsx:71:25
+  69 |     useForm<FormValues>({ defaultValues: EMPTY });
+  70 |
+> 71 |   const usernameValue = watch("username");
+     |                         ^^^^^ React Hook Form's `useForm()` API returns a `watch()` function which cannot be memoized safely.
+  72 |   const avatar = watch("image");
+  73 |   const banner = watch("bannerImage");
+  74 |  react-hooks/incompatible-library
+
+C:\Users\amirhosein\Desktop\Project\multi-project-deploy\ghafaseh\app\admin\books\import-links\IranKetabDraftReview.tsx
+  385:11  warning  Do not use `location.assign()` to navigate to internal Next.js pages. Use `redirect()` in the render phase, or `useRouter().push()` in Client Components' event handlers instead. See: https://nextjs.org/docs/messages/no-location-assign-relative-destination  @next/next/no-location-assign-relative-destination
+
+C:\Users\amirhosein\Desktop\Project\multi-project-deploy\ghafaseh\app\auth\reset-password\page.tsx
+  43:25  warning  Compilation Skipped: Use of incompatible library
+
+This API returns functions which cannot be memoized without leading to stale UI. To prevent this, by default React Compiler will skip memoizing this component/hook. However, you may see issues if values from this API are passed to other components/hooks that are memoized.
+
+C:\Users\amirhosein\Desktop\Project\multi-project-deploy\ghafaseh\app\auth\reset-password\page.tsx:43:25
+  41 |   });
+  42 |
+> 43 |   const passwordValue = form.watch("password");
+     |                         ^^^^ React Hook Form's `useForm()` API returns a `watch()` function which cannot be memoized safely.
+  44 |
+  45 |   async function onSubmit(values: ResetPasswordInput) {
+  46 |     setServerError(null);  react-hooks/incompatible-library
+
+C:\Users\amirhosein\Desktop\Project\multi-project-deploy\ghafaseh\components\admin\reading-lists\ReadingListTermsManager.tsx
+  57:6  warning  React Hook useCallback has an unnecessary dependency: 'singular'. Either exclude it or remove the dependency array  react-hooks/exhaustive-deps
+
+✖ 4 problems (0 errors, 4 warnings)
+

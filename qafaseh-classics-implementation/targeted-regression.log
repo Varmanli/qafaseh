@@ -1,0 +1,281 @@
+TAP version 13
+# Subtest: quote timestamp and owner migration backfills before NOT NULL
+ok 1 - quote timestamp and owner migration backfills before NOT NULL
+  ---
+  duration_ms: 0.9217
+  type: 'test'
+  ...
+# Subtest: quote migration is additive and carries query indexes
+ok 2 - quote migration is additive and carries query indexes
+  ---
+  duration_ms: 0.2475
+  type: 'test'
+  ...
+# Subtest: IranKetab session migration follows the journal without a duplicate sequence
+ok 3 - IranKetab session migration follows the journal without a duplicate sequence
+  ---
+  duration_ms: 0.7067
+  type: 'test'
+  ...
+# Subtest: IranKetab session migration is additive and defines recovery indexes
+ok 4 - IranKetab session migration is additive and defines recovery indexes
+  ---
+  duration_ms: 0.1492
+  type: 'test'
+  ...
+# Subtest: IranKetab preview-operation migration is journaled and has durable identity indexes
+ok 5 - IranKetab preview-operation migration is journaled and has durable identity indexes
+  ---
+  duration_ms: 0.3543
+  type: 'test'
+  ...
+# Subtest: every committed SQL migration is represented exactly once in the Drizzle journal
+ok 6 - every committed SQL migration is represented exactly once in the Drizzle journal
+  ---
+  duration_ms: 2.3799
+  type: 'test'
+  ...
+# Subtest: production image backs up, migrates, verifies, then starts Next.js
+ok 7 - production image backs up, migrates, verifies, then starts Next.js
+  ---
+  duration_ms: 0.4866
+  type: 'test'
+  ...
+# Subtest: final ledger repair records exactly the audited legacy prefix and leaves 0038 pending
+ok 8 - final ledger repair records exactly the audited legacy prefix and leaves 0038 pending
+  ---
+  duration_ms: 0.8965
+  type: 'test'
+  ...
+# Subtest: 0038 reconciliation is additive and restores the reading schema without data rewrites
+ok 9 - 0038 reconciliation is additive and restores the reading schema without data rewrites
+  ---
+  duration_ms: 0.58
+  type: 'test'
+  ...
+# Subtest: 0039 expands note capacity without rewriting existing notes
+ok 10 - 0039 expands note capacity without rewriting existing notes
+  ---
+  duration_ms: 0.467
+  type: 'test'
+  ...
+# Subtest: postflight foreign-key verification is structural and ignores constraint names
+ok 11 - postflight foreign-key verification is structural and ignores constraint names
+  ---
+  duration_ms: 0.7404
+  type: 'test'
+  ...
+# Subtest: migration audit log summary prints complete diagnostics without target fingerprints
+ok 12 - migration audit log summary prints complete diagnostics without target fingerprints
+  ---
+  duration_ms: 0.3513
+  type: 'test'
+  ...
+# Subtest: ledger repair permits an empty ledger only for an existing canonical schema
+ok 13 - ledger repair permits an empty ledger only for an existing canonical schema
+  ---
+  duration_ms: 0.1191
+  type: 'test'
+  ...
+# Subtest: ledger repair refuses a populated ledger or missing canonical schema
+ok 14 - ledger repair refuses a populated ledger or missing canonical schema
+  ---
+  duration_ms: 0.1148
+  type: 'test'
+  ...
+# Subtest: ledger repair writes only the Drizzle ledger and normal startup still reaches preflight
+ok 15 - ledger repair writes only the Drizzle ledger and normal startup still reaches preflight
+  ---
+  duration_ms: 0.3339
+  type: 'test'
+  ...
+# Subtest: baseline audit classifies a clean historical schema as applied
+ok 16 - baseline audit classifies a clean historical schema as applied
+  ---
+  duration_ms: 1.7842
+  type: 'test'
+  ...
+# Subtest: baseline audit requires explicit later SQL before calling absent evidence superseded
+ok 17 - baseline audit requires explicit later SQL before calling absent evidence superseded
+  ---
+  duration_ms: 0.465
+  type: 'test'
+  ...
+# Subtest: baseline audit reports genuinely missing historical evidence and later inconsistency
+ok 18 - baseline audit reports genuinely missing historical evidence and later inconsistency
+  ---
+  duration_ms: 0.2117
+  type: 'test'
+  ...
+# Subtest: baseline audit identifies empty schemas and exposes populated-ledger handling without writes
+ok 19 - baseline audit identifies empty schemas and exposes populated-ledger handling without writes
+  ---
+  duration_ms: 0.4138
+  type: 'test'
+  ...
+# Subtest: a failed baseline is recorded so the next identical startup stops before backup
+ok 20 - a failed baseline is recorded so the next identical startup stops before backup
+  ---
+  duration_ms: 0.2607
+  type: 'test'
+  ...
+# Subtest: production preflight permits only migrations newer than the production baseline
+ok 21 - production preflight permits only migrations newer than the production baseline
+  ---
+  duration_ms: 0.547
+  type: 'test'
+  ...
+# Subtest: publisher import control migration enforces one active publisher and keeps existing work
+ok 22 - publisher import control migration enforces one active publisher and keeps existing work
+  ---
+  duration_ms: 0.2824
+  type: 'test'
+  ...
+# Subtest: homepage curation migration is journaled and keeps selections referential
+ok 23 - homepage curation migration is journaled and keeps selections referential
+  ---
+  duration_ms: 0.2221
+  type: 'test'
+  ...
+# Subtest: magazine migration is journaled, additive, and seeds the editorial taxonomy
+ok 24 - magazine migration is journaled, additive, and seeds the editorial taxonomy
+  ---
+  duration_ms: 0.245
+  type: 'test'
+  ...
+# Subtest: content graph migration has unique bidirectional relation indexes
+ok 25 - content graph migration has unique bidirectional relation indexes
+  ---
+  duration_ms: 0.2046
+  type: 'test'
+  ...
+# Subtest: first-party analytics migration is additive and indexed for reporting
+ok 26 - first-party analytics migration is additive and indexed for reporting
+  ---
+  duration_ms: 0.1757
+  type: 'test'
+  ...
+# Subtest: STOPPED book status migration is journaled and preserves existing data
+ok 27 - STOPPED book status migration is journaled and preserves existing data
+  ---
+  duration_ms: 0.2432
+  type: 'test'
+  ...
+# Subtest: IranKetab discovery review and auto-import migrations are ordered, additive, and indexed
+ok 28 - IranKetab discovery review and auto-import migrations are ordered, additive, and indexed
+  ---
+  duration_ms: 0.2831
+  type: 'test'
+  ...
+# Subtest: production preflight refuses empty or incomplete historical ledgers
+ok 29 - production preflight refuses empty or incomplete historical ledgers
+  ---
+  duration_ms: 0.2403
+  type: 'test'
+  ...
+# Subtest: production preflight refuses historical hash mismatches and a missing baseline
+ok 30 - production preflight refuses historical hash mismatches and a missing baseline
+  ---
+  duration_ms: 0.1732
+  type: 'test'
+  ...
+# Subtest: production preflight refuses a database target that changes before execution
+ok 31 - production preflight refuses a database target that changes before execution
+  ---
+  duration_ms: 0.1476
+  type: 'test'
+  ...
+# Subtest: migration-history inspection derives the same hash and timestamp semantics as Drizzle
+ok 32 - migration-history inspection derives the same hash and timestamp semantics as Drizzle
+  ---
+  duration_ms: 0.3682
+  type: 'test'
+  ...
+# Subtest: new public catalog books participate without config edits
+ok 33 - new public catalog books participate without config edits
+  ---
+  duration_ms: 655.1639
+  type: 'test'
+  ...
+# Subtest: comment inputs reject empty text, excessive length and invalid identifiers
+ok 34 - comment inputs reject empty text, excessive length and invalid identifiers
+  ---
+  duration_ms: 2.9023
+  type: 'test'
+  ...
+# Subtest: comments workflow: visibility, shared threads, retries, pagination, ownership and database integrity
+    # Subtest: concurrent retries save exactly once and return the same stored comment
+    ok 1 - concurrent retries save exactly once and return the same stored comment
+      ---
+      duration_ms: 73.5755
+      type: 'test'
+      ...
+    # Subtest: quotes, notes and reading activities accept replies without mixing conversations
+    ok 2 - quotes, notes and reading activities accept replies without mixing conversations
+      ---
+      duration_ms: 43.4721
+      type: 'test'
+      ...
+    # Subtest: published and liked content use one comment target; reading keeps its own thread
+    ok 3 - published and liked content use one comment target; reading keeps its own thread
+      ---
+      duration_ms: 53.6912
+      type: 'test'
+      ...
+    # Subtest: private content cannot be read or commented on by other users or guests
+    ok 4 - private content cannot be read or commented on by other users or guests
+      ---
+      duration_ms: 40.4192
+      type: 'test'
+      ...
+    # Subtest: only authors can edit; authors, content owners and admins can delete
+    ok 5 - only authors can edit; authors, content owners and admins can delete
+      ---
+      duration_ms: 14.1605
+      type: 'test'
+      ...
+    # Subtest: root and reply cursors preserve microsecond order and never drop older comments
+    ok 6 - root and reply cursors preserve microsecond order and never drop older comments
+      ---
+      duration_ms: 120.7293
+      type: 'test'
+      ...
+    # Subtest: database rejects missing objects, cross-target replies and nested replies
+    ok 7 - database rejects missing objects, cross-target replies and nested replies
+      ---
+      duration_ms: 9.2914
+      type: 'test'
+      ...
+    # Subtest: concurrent writers cannot bypass the per-user send limit
+    ok 8 - concurrent writers cannot bypass the per-user send limit
+      ---
+      duration_ms: 100.228
+      type: 'test'
+      ...
+    # Subtest: reply creation concurrent with root deletion cannot leave an orphan
+    ok 9 - reply creation concurrent with root deletion cannot leave an orphan
+      ---
+      duration_ms: 8.4325
+      type: 'test'
+      ...
+    # Subtest: deleting events, notes and quotes has the correct comment lifecycle
+    ok 10 - deleting events, notes and quotes has the correct comment lifecycle
+      ---
+      duration_ms: 39.2439
+      type: 'test'
+      ...
+    1..10
+ok 35 - comments workflow: visibility, shared threads, retries, pagination, ownership and database integrity
+  ---
+  duration_ms: 1081.8674
+  type: 'test'
+  ...
+1..35
+# tests 45
+# suites 0
+# pass 45
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2549.4509

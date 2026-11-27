@@ -1,0 +1,128 @@
+[
+  {
+    "id": "character:07b544e6-8182-4360-a67c-58e01cb804a8:scene",
+    "url": "/uploads/1777545708860-f7621b5d-bc29-4d69-9a64-ae80a87b8ed8.png",
+    "key": "uploads/1777545708860-f7621b5d-bc29-4d69-9a64-ae80a87b8ed8.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777545708860-f7621b5d-bc29-4d69-9a64-ae80a87b8ed8.png",
+    "status": "BLOCKED",
+    "size": null,
+    "mimeType": null,
+    "checksum": null,
+    "error": "TimeoutError",
+    "entities": [
+      {
+        "table": "characters",
+        "id": "07b544e6-8182-4360-a67c-58e01cb804a8"
+      },
+      {
+        "table": "media",
+        "id": "character:07b544e6-8182-4360-a67c-58e01cb804a8:scene"
+      }
+    ],
+    "localCandidates": []
+  },
+  {
+    "id": "character:62404ac4-dfd4-44d2-8f27-fbcf52da8751:scene",
+    "url": "/uploads/1777421453509-c2cafe79-c659-4ee3-bdc2-426fe1aa5f3f.png",
+    "key": "uploads/1777421453509-c2cafe79-c659-4ee3-bdc2-426fe1aa5f3f.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777421453509-c2cafe79-c659-4ee3-bdc2-426fe1aa5f3f.png",
+    "status": "BLOCKED",
+    "size": null,
+    "mimeType": null,
+    "checksum": null,
+    "error": "TimeoutError",
+    "entities": [
+      {
+        "table": "characters",
+        "id": "62404ac4-dfd4-44d2-8f27-fbcf52da8751"
+      },
+      {
+        "table": "media",
+        "id": "character:62404ac4-dfd4-44d2-8f27-fbcf52da8751:scene"
+      }
+    ],
+    "localCandidates": []
+  },
+  {
+    "id": "character:d5ec2117-fc4e-48dd-81f5-1d1887edaa44:scene",
+    "url": "/uploads/1777421735163-30c43a02-83cf-46d4-82b5-a96d880e0b00.png",
+    "key": "uploads/1777421735163-30c43a02-83cf-46d4-82b5-a96d880e0b00.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777421735163-30c43a02-83cf-46d4-82b5-a96d880e0b00.png",
+    "status": "BLOCKED",
+    "size": null,
+    "mimeType": null,
+    "checksum": null,
+    "error": "TimeoutError",
+    "entities": [
+      {
+        "table": "characters",
+        "id": "d5ec2117-fc4e-48dd-81f5-1d1887edaa44"
+      },
+      {
+        "table": "media",
+        "id": "character:d5ec2117-fc4e-48dd-81f5-1d1887edaa44:scene"
+      }
+    ],
+    "localCandidates": []
+  },
+  {
+    "id": "reference-5e1225315147376b",
+    "url": "/uploads/2026/05/d5113271-ceec-4de5-9457-5979d3e32790.png",
+    "key": "uploads/2026/05/d5113271-ceec-4de5-9457-5979d3e32790.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/2026/05/d5113271-ceec-4de5-9457-5979d3e32790.png",
+    "status": "BLOCKED",
+    "size": null,
+    "mimeType": null,
+    "checksum": null,
+    "error": "TimeoutError",
+    "entities": [
+      {
+        "table": "characters",
+        "id": "9c1970d5-f31b-44fe-8cc1-760acc9cf322"
+      }
+    ],
+    "localCandidates": []
+  },
+  {
+    "id": "reference-6015c87b85952128",
+    "url": "/uploads/2026/05/2e24dcc0-37df-438e-8d68-52b21a955485.webp",
+    "key": "uploads/2026/05/2e24dcc0-37df-438e-8d68-52b21a955485.webp",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/2026/05/2e24dcc0-37df-438e-8d68-52b21a955485.webp",
+    "status": "BLOCKED",
+    "size": null,
+    "mimeType": null,
+    "checksum": null,
+    "error": "TimeoutError",
+    "entities": [
+      {
+        "table": "characters",
+        "id": "9c1970d5-f31b-44fe-8cc1-760acc9cf322"
+      }
+    ],
+    "localCandidates": []
+  },
+  {
+    "id": "reference-7b27e6735940a4a3",
+    "url": "/uploads/2026/09/ecbcd7c2-e986-4439-b08b-05e7f744e594.webp",
+    "key": "uploads/2026/09/ecbcd7c2-e986-4439-b08b-05e7f744e594.webp",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/2026/09/ecbcd7c2-e986-4439-b08b-05e7f744e594.webp",
+    "status": "BLOCKED",
+    "size": null,
+    "mimeType": null,
+    "checksum": null,
+    "error": "TimeoutError",
+    "entities": [
+      {
+        "table": "characters",
+        "id": "4ddb72f3-32d4-45af-a788-cff61c114485"
+      }
+    ],
+    "localCandidates": []
+  }
+]

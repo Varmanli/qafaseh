@@ -1,0 +1,284 @@
+▲ Next.js 16.4.3 (Turbopack)
+- Environments: .env.local, .env
+✓ Running next.config.ts took 85ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 11.4s
+  Running TypeScript ...
+  Finished TypeScript in 25.2s ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/109) ...
+  Generating static pages using 11 workers (27/109) 
+  Generating static pages using 11 workers (54/109) 
+  Generating static pages using 11 workers (81/109) 
+✓ Generating static pages using 11 workers (109/109) in 660ms
+  Finalizing page optimization ...
+
+Route (app)                                                 Revalidate  Expire
+┌ ƒ /
+├ ƒ /_not-found
+├ ƒ /[username]
+├ ƒ /[username]/activity
+├ ƒ /[username]/followers
+├ ƒ /[username]/following
+├ ƒ /[username]/notes
+├ ƒ /[username]/quotes
+├ ƒ /about
+├ ƒ /account
+├ ƒ /activity/[id]
+├ ƒ /admin
+├ ƒ /admin/approvals
+├ ƒ /admin/authors
+├ ƒ /admin/blog
+├ ƒ /admin/blog/[id]/edit
+├ ƒ /admin/blog/categories
+├ ƒ /admin/blog/new
+├ ƒ /admin/books
+├ ƒ /admin/books/[id]/edit
+├ ƒ /admin/books/covers
+├ ƒ /admin/books/import
+├ ƒ /admin/books/import-history
+├ ƒ /admin/books/import-history/[id]
+├ ƒ /admin/books/import-links
+├ ƒ /admin/books/import-links/details
+├ ƒ /admin/books/new
+├ ƒ /admin/catalog
+├ ƒ /admin/categories
+├ ƒ /admin/contact-messages
+├ ƒ /admin/home-content
+├ ƒ /admin/iranketab-discovery/dashboard
+├ ƒ /admin/iranketab-discovery/items
+├ ƒ /admin/iranketab-discovery/items/[id]
+├ ƒ /admin/iranketab-discovery/jobs
+├ ƒ /admin/iranketab-discovery/sources
+├ ƒ /admin/navigation
+├ ƒ /admin/notes
+├ ƒ /admin/publishers
+├ ƒ /admin/quotes
+├ ƒ /admin/quotes/backgrounds
+├ ƒ /admin/reading-list-categories
+├ ƒ /admin/reading-list-display-groups
+├ ƒ /admin/reading-lists
+├ ƒ /admin/reading-lists/[id]
+├ ƒ /admin/reading-lists/new
+├ ƒ /admin/reference
+├ ƒ /admin/references/import
+├ ƒ /admin/settings
+├ ƒ /admin/static-pages
+├ ƒ /admin/static-pages/[slug]
+├ ƒ /admin/stats
+├ ƒ /admin/translators
+├ ƒ /admin/users
+├ ƒ /admin/users/[id]
+├ ƒ /api/account/stats
+├ ƒ /api/activity/[id]/like
+├ ƒ /api/admin/analytics
+├ ƒ /api/admin/blog
+├ ƒ /api/admin/blog/[id]
+├ ƒ /api/admin/blog/categories
+├ ƒ /api/admin/blog/categories/[id]
+├ ƒ /api/admin/blog/entities
+├ ƒ /api/admin/book-covers
+├ ƒ /api/admin/book-covers/[editionId]/upload
+├ ƒ /api/admin/book-covers/bulk-preview
+├ ƒ /api/admin/book-covers/bulk-upload
+├ ƒ /api/admin/books
+├ ƒ /api/admin/books/[id]
+├ ƒ /api/admin/books/[id]/editions
+├ ƒ /api/admin/books/import
+├ ƒ /api/admin/books/import-history
+├ ƒ /api/admin/books/import-links/cleanup-covers
+├ ƒ /api/admin/books/import-links/commit
+├ ƒ /api/admin/books/import-links/prepare-covers
+├ ƒ /api/admin/books/import-links/preview
+├ ƒ /api/admin/books/import-links/sessions/[id]/draft
+├ ƒ /api/admin/books/import-links/sessions/active
+├ ƒ /api/admin/books/import-links/validate-draft
+├ ƒ /api/admin/books/import/preview
+├ ƒ /api/admin/catalog-books/[bookId]/primary-edition
+├ ƒ /api/admin/catalog/[id]
+├ ƒ /api/admin/catalog/pending
+├ ƒ /api/admin/contact-messages
+├ ƒ /api/admin/contact-messages/[id]
+├ ƒ /api/admin/content-options
+├ ƒ /api/admin/debug/admin-book-editions
+├ ƒ /api/admin/debug/book-cover-resolution
+├ ƒ /api/admin/editions/[id]
+├ ƒ /api/admin/home/books
+├ ƒ /api/admin/home/curation
+├ ƒ /api/admin/home/curation/search
+├ ƒ /api/admin/home/featured
+├ ƒ /api/admin/home/featured/[id]
+├ ƒ /api/admin/home/featured/reorder
+├ ƒ /api/admin/home/hero
+├ ƒ /api/admin/home/hero/[id]
+├ ƒ /api/admin/home/hero/[id]/books
+├ ƒ /api/admin/home/hero/reorder
+├ ƒ /api/admin/iranketab-discovery/analytics
+├ ƒ /api/admin/iranketab-discovery/import-jobs
+├ ƒ /api/admin/iranketab-discovery/import-jobs/[id]
+├ ƒ /api/admin/iranketab-discovery/import-jobs/run
+├ ƒ /api/admin/iranketab-discovery/items
+├ ƒ /api/admin/iranketab-discovery/items/[id]
+├ ƒ /api/admin/iranketab-discovery/items/[id]/import
+├ ƒ /api/admin/iranketab-discovery/items/[id]/start-import
+├ ƒ /api/admin/iranketab-discovery/items/batch-import
+├ ƒ /api/admin/iranketab-discovery/items/bulk-import
+├ ƒ /api/admin/iranketab-discovery/publisher
+├ ƒ /api/admin/iranketab-discovery/publisher/control
+├ ƒ /api/admin/iranketab-discovery/publisher/process
+├ ƒ /api/admin/iranketab-discovery/publisher/status
+├ ƒ /api/admin/iranketab-discovery/run
+├ ƒ /api/admin/iranketab-discovery/sources
+├ ƒ /api/admin/iranketab-discovery/sources/[id]
+├ ƒ /api/admin/iranketab-discovery/sources/[id]/enabled
+├ ƒ /api/admin/navigation
+├ ƒ /api/admin/notes
+├ ƒ /api/admin/notes/[id]
+├ ƒ /api/admin/quote-backgrounds
+├ ƒ /api/admin/quote-backgrounds/[id]
+├ ƒ /api/admin/quote-backgrounds/reorder
+├ ƒ /api/admin/quotes
+├ ƒ /api/admin/quotes/[id]
+├ ƒ /api/admin/reading-list-categories
+├ ƒ /api/admin/reading-list-categories/[id]
+├ ƒ /api/admin/reading-list-display-groups
+├ ƒ /api/admin/reading-list-display-groups/[id]
+├ ƒ /api/admin/reading-lists
+├ ƒ /api/admin/reading-lists/[id]
+├ ƒ /api/admin/reading-lists/books
+├ ƒ /api/admin/reference
+├ ƒ /api/admin/reference/[id]
+├ ƒ /api/admin/references/import/apply
+├ ƒ /api/admin/references/import/preview
+├ ƒ /api/admin/references/media/preview
+├ ƒ /api/admin/references/media/upload
+├ ƒ /api/admin/settings
+├ ƒ /api/admin/settings/storage-health
+├ ƒ /api/admin/static-pages
+├ ƒ /api/admin/static-pages/[slug]
+├ ƒ /api/admin/users
+├ ƒ /api/admin/users/[id]
+├ ƒ /api/admin/users/[id]/role
+├ ƒ /api/analytics/pageview
+├ ƒ /api/auth/change-password
+├ ƒ /api/auth/forgot-password
+├ ƒ /api/auth/google
+├ ƒ /api/auth/google/callback
+├ ƒ /api/auth/google/start
+├ ƒ /api/auth/login
+├ ƒ /api/auth/logout
+├ ƒ /api/auth/me
+├ ƒ /api/auth/options
+├ ƒ /api/auth/register
+├ ƒ /api/auth/request-code
+├ ƒ /api/auth/reset-password
+├ ƒ /api/auth/signup
+├ ƒ /api/auth/signup/phone
+├ ƒ /api/auth/sms/request-code
+├ ƒ /api/auth/sms/verify-code
+├ ƒ /api/auth/verify-code
+├ ƒ /api/authors
+├ ƒ /api/book/[id]/library
+├ ƒ /api/books
+├ ƒ /api/books/[id]
+├ ƒ /api/books/[id]/notes
+├ ƒ /api/books/[id]/personal-notes
+├ ƒ /api/books/[id]/quotes
+├ ƒ /api/books/[id]/reading-progress
+├ ƒ /api/books/search
+├ ƒ /api/catalog/books
+├ ƒ /api/catalog/search
+├ ƒ /api/comments
+├ ƒ /api/comments/[id]
+├ ƒ /api/contact
+├ ƒ /api/feed
+├ ƒ /api/health
+├ ƒ /api/internal/iranketab-discovery/tick
+├ ƒ /api/library
+├ ƒ /api/library/[username]
+├ ƒ /api/loans
+├ ƒ /api/loans/[id]
+├ ƒ /api/notes
+├ ƒ /api/notes/[id]
+├ ƒ /api/notes/[id]/like
+├ ƒ /api/personal-notes/[id]
+├ ƒ /api/personal-notes/[id]/share
+├ ƒ /api/profile
+├ ƒ /api/profile/[username]/notes
+├ ƒ /api/profile/[username]/quotes
+├ ƒ /api/profile/username-availability
+├ ƒ /api/quotes
+├ ƒ /api/quotes/[id]
+├ ƒ /api/quotes/[id]/like
+├ ƒ /api/quotes/backgrounds
+├ ƒ /api/reference
+├ ƒ /api/search/global
+├ ƒ /api/upload/image
+├ ƒ /api/users/[username]
+├ ƒ /api/users/[username]/follow
+├ ƒ /api/wishlist
+├ ƒ /api/wishlist/[id]
+├ ƒ /api/wishlist/[id]/buy
+├ ○ /auth/forgot-password                                           1m      1y
+├ ○ /auth/login                                                     1m      1y
+├ ○ /auth/reset-password                                            1m      1y
+├ ○ /auth/signup                                                    1m      1y
+├ ƒ /authors
+├ ƒ /authors/[slug]
+├ ƒ /b/[key]
+├ ƒ /blog
+├ ƒ /blog/[slug]
+├ ƒ /blog/category/[slug]
+├ ƒ /book/[id]
+├ ƒ /book/[id]/my
+├ ƒ /book/[id]/notes
+├ ƒ /book/[id]/quotes
+├ ƒ /books
+├ ƒ /books/[username]
+├ ƒ /books/add
+├ ƒ /comments
+├ ƒ /contact
+├ ƒ /countries/[slug]
+├ ƒ /dashboard
+├ ƒ /discover
+├ ƒ /discover/mood
+├ ƒ /discover/paths
+├ ƒ /discover/questions
+├ ƒ /explore
+├ ƒ /feed
+├ ○ /forbidden                                                      1m      1y
+├ ƒ /genres
+├ ƒ /genres/[slug]
+├ ƒ /help
+├ ƒ /lists
+├ ƒ /lists/[slug]
+├ ƒ /lists/all
+├ ƒ /loans
+├ ○ /login                                                          1m      1y
+├ ○ /manifest.webmanifest
+├ ƒ /note/[id]
+├ ƒ /privacy
+├ ƒ /publishers
+├ ƒ /publishers/[slug]
+├ ƒ /quote/[id]
+├ ƒ /reading
+├ ○ /robots.txt
+├ ○ /rules                                                          1m      1y
+├ ƒ /search
+├ ƒ /settings
+├ ƒ /settings/account
+├ ƒ /settings/profile
+├ ƒ /sitemap.xml
+├ ƒ /terms
+├ ƒ /translators
+├ ƒ /translators/[slug]
+├ ƒ /u/[username]
+└ ƒ /wishlist
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

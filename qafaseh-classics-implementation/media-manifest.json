@@ -1,0 +1,755 @@
+[
+  {
+    "id": "character:07b544e6-8182-4360-a67c-58e01cb804a8:portrait",
+    "url": "/uploads/1777314037324-e6f47099-8167-492e-9930-e723cadd7a09.png",
+    "key": "uploads/1777314037324-e6f47099-8167-492e-9930-e723cadd7a09.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777314037324-e6f47099-8167-492e-9930-e723cadd7a09.png",
+    "status": "VERIFIED",
+    "size": 3038219,
+    "mimeType": "image/png",
+    "checksum": "5dcb59150733928696ca91797108455ff39291afd2ae7c992b04f1b5ef7823a5",
+    "legacy": true,
+    "entities": [
+      {
+        "table": "characters",
+        "id": "07b544e6-8182-4360-a67c-58e01cb804a8"
+      },
+      {
+        "table": "media",
+        "id": "character:07b544e6-8182-4360-a67c-58e01cb804a8:portrait"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  },
+  {
+    "id": "character:07b544e6-8182-4360-a67c-58e01cb804a8:scene",
+    "url": "/uploads/1777545708860-f7621b5d-bc29-4d69-9a64-ae80a87b8ed8.png",
+    "key": "uploads/1777545708860-f7621b5d-bc29-4d69-9a64-ae80a87b8ed8.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777545708860-f7621b5d-bc29-4d69-9a64-ae80a87b8ed8.png",
+    "status": "BLOCKED",
+    "size": null,
+    "mimeType": null,
+    "checksum": null,
+    "error": "TimeoutError",
+    "entities": [
+      {
+        "table": "characters",
+        "id": "07b544e6-8182-4360-a67c-58e01cb804a8"
+      },
+      {
+        "table": "media",
+        "id": "character:07b544e6-8182-4360-a67c-58e01cb804a8:scene"
+      }
+    ]
+  },
+  {
+    "id": "character:1f58abf6-b31a-4a33-b86f-4ed1c78bb47c:portrait",
+    "url": "/uploads/1777313986439-31c9bde8-c0a0-433b-9939-d2f9c695eb90.png",
+    "key": "uploads/1777313986439-31c9bde8-c0a0-433b-9939-d2f9c695eb90.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777313986439-31c9bde8-c0a0-433b-9939-d2f9c695eb90.png",
+    "status": "VERIFIED",
+    "size": 3003842,
+    "mimeType": "image/png",
+    "checksum": "d57f197a23610617951640b09aa900d8ece72be1a61ff598fda9bd8a88a050db",
+    "legacy": true,
+    "entities": [
+      {
+        "table": "characters",
+        "id": "1f58abf6-b31a-4a33-b86f-4ed1c78bb47c"
+      },
+      {
+        "table": "media",
+        "id": "character:1f58abf6-b31a-4a33-b86f-4ed1c78bb47c:portrait"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  },
+  {
+    "id": "character:2f4f7b05-077e-417b-9e57-b4452f224cc3:portrait",
+    "url": "/uploads/1777314076762-92d57f03-9998-444e-94de-48b16c015ba4.png",
+    "key": "uploads/1777314076762-92d57f03-9998-444e-94de-48b16c015ba4.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777314076762-92d57f03-9998-444e-94de-48b16c015ba4.png",
+    "status": "VERIFIED",
+    "size": 2809625,
+    "mimeType": "image/png",
+    "checksum": "f40e92c859c3f040e3a5bc80db31cb7567f08997f55abf2aaf8f192e38b238c9",
+    "legacy": true,
+    "entities": [
+      {
+        "table": "characters",
+        "id": "2f4f7b05-077e-417b-9e57-b4452f224cc3"
+      },
+      {
+        "table": "media",
+        "id": "character:2f4f7b05-077e-417b-9e57-b4452f224cc3:portrait"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  },
+  {
+    "id": "character:2f4f7b05-077e-417b-9e57-b4452f224cc3:scene",
+    "url": "/uploads/1777418917357-b6439d75-4b58-40c3-ae46-f0f9ef0c3453.png",
+    "key": "uploads/1777418917357-b6439d75-4b58-40c3-ae46-f0f9ef0c3453.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777418917357-b6439d75-4b58-40c3-ae46-f0f9ef0c3453.png",
+    "status": "VERIFIED",
+    "size": 2628970,
+    "mimeType": "image/png",
+    "checksum": "ab392b95cb6e591978e324b24f87ae4db3ab1ffc58b224cbecd5fdeee2151fa1",
+    "legacy": true,
+    "entities": [
+      {
+        "table": "characters",
+        "id": "2f4f7b05-077e-417b-9e57-b4452f224cc3"
+      },
+      {
+        "table": "media",
+        "id": "character:2f4f7b05-077e-417b-9e57-b4452f224cc3:scene"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  },
+  {
+    "id": "character:2f978adc-0acb-4333-8111-0523af6d3055:portrait",
+    "url": "/uploads/1777314147593-305e2ec4-d23d-43c6-b170-2f134fb04795.png",
+    "key": "uploads/1777314147593-305e2ec4-d23d-43c6-b170-2f134fb04795.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777314147593-305e2ec4-d23d-43c6-b170-2f134fb04795.png",
+    "status": "VERIFIED",
+    "size": 2645323,
+    "mimeType": "image/png",
+    "checksum": "1ea5c454b4c84df51f72589a66db85f32bcd34b0ad571fd2ea915d019e5f7b01",
+    "legacy": true,
+    "entities": [
+      {
+        "table": "characters",
+        "id": "2f978adc-0acb-4333-8111-0523af6d3055"
+      },
+      {
+        "table": "media",
+        "id": "character:2f978adc-0acb-4333-8111-0523af6d3055:portrait"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  },
+  {
+    "id": "character:2f978adc-0acb-4333-8111-0523af6d3055:scene",
+    "url": "/uploads/1777421200752-0273d978-48f2-43c3-8a07-23d9a31713dc.png",
+    "key": "uploads/1777421200752-0273d978-48f2-43c3-8a07-23d9a31713dc.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777421200752-0273d978-48f2-43c3-8a07-23d9a31713dc.png",
+    "status": "VERIFIED",
+    "size": 2060532,
+    "mimeType": "image/png",
+    "checksum": "8d4edb5dccb58cc74807d8973c33c62262a005cdc6eed324921265a2a0634098",
+    "legacy": true,
+    "entities": [
+      {
+        "table": "characters",
+        "id": "2f978adc-0acb-4333-8111-0523af6d3055"
+      },
+      {
+        "table": "media",
+        "id": "character:2f978adc-0acb-4333-8111-0523af6d3055:scene"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  },
+  {
+    "id": "character:4ddb72f3-32d4-45af-a788-cff61c114485:portrait",
+    "url": "/uploads/1777313235498-f5db8b50-d3a3-4483-a605-ca5546e49f85.png",
+    "key": "uploads/1777313235498-f5db8b50-d3a3-4483-a605-ca5546e49f85.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777313235498-f5db8b50-d3a3-4483-a605-ca5546e49f85.png",
+    "status": "VERIFIED",
+    "size": 2859413,
+    "mimeType": "image/png",
+    "checksum": "47fc91f56fc8d43bba926fa37a2d570c684b00b5489bc87fd3bd7a62d599af92",
+    "legacy": true,
+    "entities": [
+      {
+        "table": "media",
+        "id": "character:4ddb72f3-32d4-45af-a788-cff61c114485:portrait"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  },
+  {
+    "id": "character:4ddb72f3-32d4-45af-a788-cff61c114485:scene",
+    "url": "/uploads/1777419058914-a0604888-8531-44f1-abd8-faa8c1e1602e.png",
+    "key": "uploads/1777419058914-a0604888-8531-44f1-abd8-faa8c1e1602e.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777419058914-a0604888-8531-44f1-abd8-faa8c1e1602e.png",
+    "status": "VERIFIED",
+    "size": 2545609,
+    "mimeType": "image/png",
+    "checksum": "d40c2a447f47d840dd9fd4bab0c6e75f3f7bba043ff7d74aa53383a1c70f62be",
+    "legacy": true,
+    "entities": [
+      {
+        "table": "characters",
+        "id": "4ddb72f3-32d4-45af-a788-cff61c114485"
+      },
+      {
+        "table": "media",
+        "id": "character:4ddb72f3-32d4-45af-a788-cff61c114485:scene"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  },
+  {
+    "id": "character:55c807a7-2a41-46a3-9b14-99e583321293:portrait",
+    "url": "/uploads/1777314095797-673a7bad-9d8a-4c3a-94fd-08a8a0260ffd.png",
+    "key": "uploads/1777314095797-673a7bad-9d8a-4c3a-94fd-08a8a0260ffd.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777314095797-673a7bad-9d8a-4c3a-94fd-08a8a0260ffd.png",
+    "status": "VERIFIED",
+    "size": 2574027,
+    "mimeType": "image/png",
+    "checksum": "7ee04a085bad5586a974dc003671ca12e7a6aa278396e90a6d3e710437c91a47",
+    "legacy": true,
+    "entities": [
+      {
+        "table": "characters",
+        "id": "55c807a7-2a41-46a3-9b14-99e583321293"
+      },
+      {
+        "table": "media",
+        "id": "character:55c807a7-2a41-46a3-9b14-99e583321293:portrait"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  },
+  {
+    "id": "character:55c807a7-2a41-46a3-9b14-99e583321293:scene",
+    "url": "/uploads/1777420555656-f1a000dc-8a1f-4275-890f-038865fb55dd.png",
+    "key": "uploads/1777420555656-f1a000dc-8a1f-4275-890f-038865fb55dd.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777420555656-f1a000dc-8a1f-4275-890f-038865fb55dd.png",
+    "status": "VERIFIED",
+    "size": 1986576,
+    "mimeType": "image/png",
+    "checksum": "34489efd9c73927fac6c7f7f6a195abd6dd2431f9b80c453701326ab166b01ea",
+    "legacy": true,
+    "entities": [
+      {
+        "table": "characters",
+        "id": "55c807a7-2a41-46a3-9b14-99e583321293"
+      },
+      {
+        "table": "media",
+        "id": "character:55c807a7-2a41-46a3-9b14-99e583321293:scene"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  },
+  {
+    "id": "character:62404ac4-dfd4-44d2-8f27-fbcf52da8751:portrait",
+    "url": "/uploads/1777314000896-a9d963ba-bf92-4f45-8243-df38da07c978.png",
+    "key": "uploads/1777314000896-a9d963ba-bf92-4f45-8243-df38da07c978.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777314000896-a9d963ba-bf92-4f45-8243-df38da07c978.png",
+    "status": "VERIFIED",
+    "size": 2803535,
+    "mimeType": "image/png",
+    "checksum": "c661fbcc64865ba3511c381b2f24b4c7a7f375da76dbeba6b8f5bc7ae979385e",
+    "legacy": true,
+    "entities": [
+      {
+        "table": "characters",
+        "id": "62404ac4-dfd4-44d2-8f27-fbcf52da8751"
+      },
+      {
+        "table": "media",
+        "id": "character:62404ac4-dfd4-44d2-8f27-fbcf52da8751:portrait"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  },
+  {
+    "id": "character:62404ac4-dfd4-44d2-8f27-fbcf52da8751:scene",
+    "url": "/uploads/1777421453509-c2cafe79-c659-4ee3-bdc2-426fe1aa5f3f.png",
+    "key": "uploads/1777421453509-c2cafe79-c659-4ee3-bdc2-426fe1aa5f3f.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777421453509-c2cafe79-c659-4ee3-bdc2-426fe1aa5f3f.png",
+    "status": "BLOCKED",
+    "size": null,
+    "mimeType": null,
+    "checksum": null,
+    "error": "TimeoutError",
+    "entities": [
+      {
+        "table": "characters",
+        "id": "62404ac4-dfd4-44d2-8f27-fbcf52da8751"
+      },
+      {
+        "table": "media",
+        "id": "character:62404ac4-dfd4-44d2-8f27-fbcf52da8751:scene"
+      }
+    ]
+  },
+  {
+    "id": "character:6719c45e-441e-4f02-b571-18e6ade231fb:portrait",
+    "url": "/uploads/1777313941910-12b3c655-745f-4f59-8f42-3a7093e73897.png",
+    "key": "uploads/1777313941910-12b3c655-745f-4f59-8f42-3a7093e73897.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777313941910-12b3c655-745f-4f59-8f42-3a7093e73897.png",
+    "status": "VERIFIED",
+    "size": 2776878,
+    "mimeType": "image/png",
+    "checksum": "8e22fd7b54e80de6dea8ce8e2197a3ae1444445675f9805803f3f4fdc9eed17d",
+    "legacy": true,
+    "entities": [
+      {
+        "table": "characters",
+        "id": "6719c45e-441e-4f02-b571-18e6ade231fb"
+      },
+      {
+        "table": "media",
+        "id": "character:6719c45e-441e-4f02-b571-18e6ade231fb:portrait"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  },
+  {
+    "id": "character:6719c45e-441e-4f02-b571-18e6ade231fb:scene",
+    "url": "/uploads/1777419286870-19cd84bd-dbb1-4642-aadc-ec1b1099a5ae.png",
+    "key": "uploads/1777419286870-19cd84bd-dbb1-4642-aadc-ec1b1099a5ae.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777419286870-19cd84bd-dbb1-4642-aadc-ec1b1099a5ae.png",
+    "status": "VERIFIED",
+    "size": 2397395,
+    "mimeType": "image/png",
+    "checksum": "c6578a24cd2542aeb863349b682bbfb667d7a6fec8d978030d250877eb9eaf5c",
+    "legacy": true,
+    "entities": [
+      {
+        "table": "characters",
+        "id": "6719c45e-441e-4f02-b571-18e6ade231fb"
+      },
+      {
+        "table": "media",
+        "id": "character:6719c45e-441e-4f02-b571-18e6ade231fb:scene"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  },
+  {
+    "id": "character:85a7a447-451d-4191-b323-1d2c8556cf17:portrait",
+    "url": "/uploads/1777313924048-89a2bb04-3e17-4ff0-a293-07319f1860f1.png",
+    "key": "uploads/1777313924048-89a2bb04-3e17-4ff0-a293-07319f1860f1.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777313924048-89a2bb04-3e17-4ff0-a293-07319f1860f1.png",
+    "status": "VERIFIED",
+    "size": 2793705,
+    "mimeType": "image/png",
+    "checksum": "b0eaea24e38da3a2ef1db13e74c8b9e137f49a71b1a454d80622f5394d4b60fe",
+    "legacy": true,
+    "entities": [
+      {
+        "table": "characters",
+        "id": "85a7a447-451d-4191-b323-1d2c8556cf17"
+      },
+      {
+        "table": "media",
+        "id": "character:85a7a447-451d-4191-b323-1d2c8556cf17:portrait"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  },
+  {
+    "id": "character:85a7a447-451d-4191-b323-1d2c8556cf17:scene",
+    "url": "/uploads/1777382799780-f782daea-0270-4252-9082-2373fe8eb5cc.png",
+    "key": "uploads/1777382799780-f782daea-0270-4252-9082-2373fe8eb5cc.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777382799780-f782daea-0270-4252-9082-2373fe8eb5cc.png",
+    "status": "VERIFIED",
+    "size": 2671186,
+    "mimeType": "image/png",
+    "checksum": "94e25f6a7d1c375bc5e2fbc9e15f834367b4b8b8583904acad74b572eaf9eec2",
+    "legacy": true,
+    "entities": [
+      {
+        "table": "characters",
+        "id": "85a7a447-451d-4191-b323-1d2c8556cf17"
+      },
+      {
+        "table": "media",
+        "id": "character:85a7a447-451d-4191-b323-1d2c8556cf17:scene"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  },
+  {
+    "id": "character:90817bd2-44c8-454c-9f1b-41cd203dbb27:portrait",
+    "url": "/uploads/1777314087230-cdc975d5-4af4-45a1-b626-89c4c65b0948.png",
+    "key": "uploads/1777314087230-cdc975d5-4af4-45a1-b626-89c4c65b0948.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777314087230-cdc975d5-4af4-45a1-b626-89c4c65b0948.png",
+    "status": "VERIFIED",
+    "size": 2601812,
+    "mimeType": "image/png",
+    "checksum": "304cabef89dbf3f4058a729bdd3dd60aaffab9dc085e5b91705a6429e68a3fd8",
+    "legacy": true,
+    "entities": [
+      {
+        "table": "characters",
+        "id": "90817bd2-44c8-454c-9f1b-41cd203dbb27"
+      },
+      {
+        "table": "media",
+        "id": "character:90817bd2-44c8-454c-9f1b-41cd203dbb27:portrait"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  },
+  {
+    "id": "character:90817bd2-44c8-454c-9f1b-41cd203dbb27:scene",
+    "url": "/uploads/1777420004375-7ad55e06-0193-47ae-bdcc-ffddd534426b.png",
+    "key": "uploads/1777420004375-7ad55e06-0193-47ae-bdcc-ffddd534426b.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777420004375-7ad55e06-0193-47ae-bdcc-ffddd534426b.png",
+    "status": "VERIFIED",
+    "size": 1839964,
+    "mimeType": "image/png",
+    "checksum": "ecde51920cf9e5c09c68885774013276d01d38ca37132938ee8398d05f839beb",
+    "legacy": true,
+    "entities": [
+      {
+        "table": "characters",
+        "id": "90817bd2-44c8-454c-9f1b-41cd203dbb27"
+      },
+      {
+        "table": "media",
+        "id": "character:90817bd2-44c8-454c-9f1b-41cd203dbb27:scene"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  },
+  {
+    "id": "character:9c1970d5-f31b-44fe-8cc1-760acc9cf322:portrait",
+    "url": "/uploads/1777314128890-d832ce31-b69a-46fc-89f6-9a3e5c5ab0f7.png",
+    "key": "uploads/1777314128890-d832ce31-b69a-46fc-89f6-9a3e5c5ab0f7.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777314128890-d832ce31-b69a-46fc-89f6-9a3e5c5ab0f7.png",
+    "status": "VERIFIED",
+    "size": 2831348,
+    "mimeType": "image/png",
+    "checksum": "103b0a1fa4b9adbedea2d484227e153a6ad76df91a9227dd5d73209abae26bac",
+    "legacy": true,
+    "entities": [
+      {
+        "table": "media",
+        "id": "character:9c1970d5-f31b-44fe-8cc1-760acc9cf322:portrait"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  },
+  {
+    "id": "character:a61496d3-54c1-4bda-b534-ee7ff97a40bb:portrait",
+    "url": "/uploads/1777314112818-8dec3f49-3eb5-488e-8adf-40159708f07e.png",
+    "key": "uploads/1777314112818-8dec3f49-3eb5-488e-8adf-40159708f07e.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777314112818-8dec3f49-3eb5-488e-8adf-40159708f07e.png",
+    "status": "VERIFIED",
+    "size": 2799292,
+    "mimeType": "image/png",
+    "checksum": "8c3b913a7a541fd1629717ac15d1fe5905b47eb1cebf82cf24bcf8196b11f1a2",
+    "legacy": true,
+    "entities": [
+      {
+        "table": "characters",
+        "id": "a61496d3-54c1-4bda-b534-ee7ff97a40bb"
+      },
+      {
+        "table": "media",
+        "id": "character:a61496d3-54c1-4bda-b534-ee7ff97a40bb:portrait"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  },
+  {
+    "id": "character:a61496d3-54c1-4bda-b534-ee7ff97a40bb:scene",
+    "url": "/uploads/1777419658565-e71651b3-067a-40f0-87f4-229c2419ad8a.png",
+    "key": "uploads/1777419658565-e71651b3-067a-40f0-87f4-229c2419ad8a.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777419658565-e71651b3-067a-40f0-87f4-229c2419ad8a.png",
+    "status": "VERIFIED",
+    "size": 2306967,
+    "mimeType": "image/png",
+    "checksum": "79b5eb56642cc2a56174d9c6f987fe1421359e132c0c421fb7c00cb6d9c081f1",
+    "legacy": true,
+    "entities": [
+      {
+        "table": "characters",
+        "id": "a61496d3-54c1-4bda-b534-ee7ff97a40bb"
+      },
+      {
+        "table": "media",
+        "id": "character:a61496d3-54c1-4bda-b534-ee7ff97a40bb:scene"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  },
+  {
+    "id": "character:a6362523-5197-4ae0-a0c7-f9b82985303d:portrait",
+    "url": "/uploads/1777313904680-cbcdfbe2-4f73-406d-8dd7-473c0ed8d21c.png",
+    "key": "uploads/1777313904680-cbcdfbe2-4f73-406d-8dd7-473c0ed8d21c.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777313904680-cbcdfbe2-4f73-406d-8dd7-473c0ed8d21c.png",
+    "status": "VERIFIED",
+    "size": 2558700,
+    "mimeType": "image/png",
+    "checksum": "472a9f388e86ad0d5faf6634e3fc7e5ebc5af6954b96abdf680008fe964f92cf",
+    "legacy": true,
+    "entities": [
+      {
+        "table": "characters",
+        "id": "a6362523-5197-4ae0-a0c7-f9b82985303d"
+      },
+      {
+        "table": "media",
+        "id": "character:a6362523-5197-4ae0-a0c7-f9b82985303d:portrait"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  },
+  {
+    "id": "character:a6362523-5197-4ae0-a0c7-f9b82985303d:scene",
+    "url": "/uploads/1777419105475-051dbdb0-6ada-43f4-8202-f9b50ec6bae4.png",
+    "key": "uploads/1777419105475-051dbdb0-6ada-43f4-8202-f9b50ec6bae4.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777419105475-051dbdb0-6ada-43f4-8202-f9b50ec6bae4.png",
+    "status": "VERIFIED",
+    "size": 2378615,
+    "mimeType": "image/png",
+    "checksum": "a491a7536731d40955395be37956985fe63364e7321430d939ac74ad10ff6919",
+    "legacy": true,
+    "entities": [
+      {
+        "table": "characters",
+        "id": "a6362523-5197-4ae0-a0c7-f9b82985303d"
+      },
+      {
+        "table": "media",
+        "id": "character:a6362523-5197-4ae0-a0c7-f9b82985303d:scene"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  },
+  {
+    "id": "character:bf0ab309-ce91-489d-82e9-5814ea8db4db:portrait",
+    "url": "/uploads/1777313882166-308d95f7-510f-45d5-9bdd-2a027a9fff49.png",
+    "key": "uploads/1777313882166-308d95f7-510f-45d5-9bdd-2a027a9fff49.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777313882166-308d95f7-510f-45d5-9bdd-2a027a9fff49.png",
+    "status": "VERIFIED",
+    "size": 2391347,
+    "mimeType": "image/png",
+    "checksum": "684c966dc1a5d932a430e5e8554cc2e00a8550e523614245234d9430bb27a1aa",
+    "legacy": true,
+    "entities": [
+      {
+        "table": "characters",
+        "id": "bf0ab309-ce91-489d-82e9-5814ea8db4db"
+      },
+      {
+        "table": "media",
+        "id": "character:bf0ab309-ce91-489d-82e9-5814ea8db4db:portrait"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  },
+  {
+    "id": "character:bf0ab309-ce91-489d-82e9-5814ea8db4db:scene",
+    "url": "/uploads/1777419010053-be18e935-35c3-4342-8713-640abe563ae5.png",
+    "key": "uploads/1777419010053-be18e935-35c3-4342-8713-640abe563ae5.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777419010053-be18e935-35c3-4342-8713-640abe563ae5.png",
+    "status": "VERIFIED",
+    "size": 2253448,
+    "mimeType": "image/png",
+    "checksum": "d08ff819c2a19f80e212d510d0d6332cd5484a555c79fb61464b081c9df651e8",
+    "legacy": true,
+    "entities": [
+      {
+        "table": "characters",
+        "id": "bf0ab309-ce91-489d-82e9-5814ea8db4db"
+      },
+      {
+        "table": "media",
+        "id": "character:bf0ab309-ce91-489d-82e9-5814ea8db4db:scene"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  },
+  {
+    "id": "character:d5ec2117-fc4e-48dd-81f5-1d1887edaa44:portrait",
+    "url": "/uploads/1777314024764-2db129b2-167d-4760-98ef-f7bcfc59b8f4.png",
+    "key": "uploads/1777314024764-2db129b2-167d-4760-98ef-f7bcfc59b8f4.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777314024764-2db129b2-167d-4760-98ef-f7bcfc59b8f4.png",
+    "status": "VERIFIED",
+    "size": 3010137,
+    "mimeType": "image/png",
+    "checksum": "820eff1837a552a0340d6dd5f67cb450a8dc0a81fe37fab8341aef6cf04f0616",
+    "legacy": true,
+    "entities": [
+      {
+        "table": "characters",
+        "id": "d5ec2117-fc4e-48dd-81f5-1d1887edaa44"
+      },
+      {
+        "table": "media",
+        "id": "character:d5ec2117-fc4e-48dd-81f5-1d1887edaa44:portrait"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  },
+  {
+    "id": "character:d5ec2117-fc4e-48dd-81f5-1d1887edaa44:scene",
+    "url": "/uploads/1777421735163-30c43a02-83cf-46d4-82b5-a96d880e0b00.png",
+    "key": "uploads/1777421735163-30c43a02-83cf-46d4-82b5-a96d880e0b00.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777421735163-30c43a02-83cf-46d4-82b5-a96d880e0b00.png",
+    "status": "BLOCKED",
+    "size": null,
+    "mimeType": null,
+    "checksum": null,
+    "error": "TimeoutError",
+    "entities": [
+      {
+        "table": "characters",
+        "id": "d5ec2117-fc4e-48dd-81f5-1d1887edaa44"
+      },
+      {
+        "table": "media",
+        "id": "character:d5ec2117-fc4e-48dd-81f5-1d1887edaa44:scene"
+      }
+    ]
+  },
+  {
+    "id": "reference-5e1225315147376b",
+    "url": "/uploads/2026/05/d5113271-ceec-4de5-9457-5979d3e32790.png",
+    "key": "uploads/2026/05/d5113271-ceec-4de5-9457-5979d3e32790.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/2026/05/d5113271-ceec-4de5-9457-5979d3e32790.png",
+    "status": "BLOCKED",
+    "size": null,
+    "mimeType": null,
+    "checksum": null,
+    "error": "TimeoutError",
+    "entities": [
+      {
+        "table": "characters",
+        "id": "9c1970d5-f31b-44fe-8cc1-760acc9cf322"
+      }
+    ]
+  },
+  {
+    "id": "reference-6015c87b85952128",
+    "url": "/uploads/2026/05/2e24dcc0-37df-438e-8d68-52b21a955485.webp",
+    "key": "uploads/2026/05/2e24dcc0-37df-438e-8d68-52b21a955485.webp",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/2026/05/2e24dcc0-37df-438e-8d68-52b21a955485.webp",
+    "status": "BLOCKED",
+    "size": null,
+    "mimeType": null,
+    "checksum": null,
+    "error": "TimeoutError",
+    "entities": [
+      {
+        "table": "characters",
+        "id": "9c1970d5-f31b-44fe-8cc1-760acc9cf322"
+      }
+    ]
+  },
+  {
+    "id": "reference-7b27e6735940a4a3",
+    "url": "/uploads/2026/09/ecbcd7c2-e986-4439-b08b-05e7f744e594.webp",
+    "key": "uploads/2026/09/ecbcd7c2-e986-4439-b08b-05e7f744e594.webp",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/2026/09/ecbcd7c2-e986-4439-b08b-05e7f744e594.webp",
+    "status": "BLOCKED",
+    "size": null,
+    "mimeType": null,
+    "checksum": null,
+    "error": "TimeoutError",
+    "entities": [
+      {
+        "table": "characters",
+        "id": "4ddb72f3-32d4-45af-a788-cff61c114485"
+      }
+    ]
+  },
+  {
+    "id": "story:548892ba-6dd3-4300-9570-e4b37226e369:cover",
+    "url": "/uploads/1777674740561-4bc57ea7-1493-4494-8647-9146d81c6033.png",
+    "key": "uploads/1777674740561-4bc57ea7-1493-4494-8647-9146d81c6033.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777674740561-4bc57ea7-1493-4494-8647-9146d81c6033.png",
+    "status": "VERIFIED",
+    "size": 2378615,
+    "mimeType": "image/png",
+    "checksum": "a491a7536731d40955395be37956985fe63364e7321430d939ac74ad10ff6919",
+    "entities": [
+      {
+        "table": "media",
+        "id": "story:548892ba-6dd3-4300-9570-e4b37226e369:cover"
+      },
+      {
+        "table": "stories",
+        "id": "548892ba-6dd3-4300-9570-e4b37226e369"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  },
+  {
+    "id": "story:726227f4-5a1f-4e11-8a81-eb80af7d0970:cover",
+    "url": "/uploads/1777676853279-6041d07b-ae53-4646-bc4f-7e20a531ddb0.png",
+    "key": "uploads/1777676853279-6041d07b-ae53-4646-bc4f-7e20a531ddb0.png",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777676853279-6041d07b-ae53-4646-bc4f-7e20a531ddb0.png",
+    "status": "VERIFIED",
+    "size": 3171763,
+    "mimeType": "image/png",
+    "checksum": "843c94a9eae9825efa8d7452df0d05d67ea8616c70e4a5a1d64a8b978aa6e032",
+    "entities": [
+      {
+        "table": "media",
+        "id": "story:726227f4-5a1f-4e11-8a81-eb80af7d0970:cover"
+      },
+      {
+        "table": "stories",
+        "id": "726227f4-5a1f-4e11-8a81-eb80af7d0970"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  },
+  {
+    "id": "story:zal-rudabeh-seed:cover",
+    "url": "/uploads/1777666117539-3cfc6592-6b11-47e3-bff0-8aa98c780039.webp",
+    "key": "uploads/1777666117539-3cfc6592-6b11-47e3-bff0-8aa98c780039.webp",
+    "source": "ShahnamehSara S3 (read only)",
+    "destination": "/classics/ferdowsi/uploads/1777666117539-3cfc6592-6b11-47e3-bff0-8aa98c780039.webp",
+    "status": "VERIFIED",
+    "size": 187816,
+    "mimeType": "image/webp",
+    "checksum": "ee84e6eee332bb209fc417476bb62528a6044b7981866faf9965ec6f7d682019",
+    "entities": [
+      {
+        "table": "media",
+        "id": "story:zal-rudabeh-seed:cover"
+      },
+      {
+        "table": "stories",
+        "id": "zal-rudabeh-seed"
+      }
+    ],
+    "verification": "Source checksum from prior successful copy; local checksum rechecked"
+  }
+]
