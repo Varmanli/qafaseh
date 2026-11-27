@@ -1,5 +1,10 @@
 # پیگیری اجرای ادغام
 
+## آخرین وضعیت: Phase 3.5
+
+TECHNICALLY VERIFIED — PENDING MANUAL VISUAL QA. برند و Account/Theme/Support با قفسه یکپارچه شدند. Regression 460/0/0، HTTP 84/0، Typecheck/Build PASS و Lint چهار هشدار قدیمی. جزئیات و Commitها در گزارش 29 است. Phase 4 آغاز نشده.
+
+
 ## وضعیت تحویل طبق دستور نهایی مالک
 
 Technical status: **TECHNICALLY VERIFIED**

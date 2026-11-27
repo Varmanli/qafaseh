@@ -1,19 +1,20 @@
-▲ Next.js 16.4.3 (webpack)
+▲ Next.js 16.4.3 (Turbopack)
 - Environments: .env.local, .env
-✓ Running next.config.ts took 27ms
+✓ Running next.config.ts took 542ms
 
   Creating an optimized production build ...
-✓ Compiled successfully in 82s
+✓ Compiled successfully in 8.6s
+  Running next.config.js provided runAfterProductionCompile ...
+✓ Completed runAfterProductionCompile in 1860ms
   Running TypeScript ...
-  Finished TypeScript in 9.8s ...
+  Finished TypeScript in 6.2s ...
   Collecting page data using 11 workers ...
   Generating static pages using 11 workers (0/111) ...
   Generating static pages using 11 workers (27/111) 
   Generating static pages using 11 workers (55/111) 
   Generating static pages using 11 workers (83/111) 
-✓ Generating static pages using 11 workers (111/111) in 7.3s
+✓ Generating static pages using 11 workers (111/111) in 1258ms
   Finalizing page optimization ...
-  Collecting build traces ...
 
 Route (app)                                                 Revalidate  Expire
 ┌ ƒ /
@@ -270,10 +271,10 @@ Route (app)                                                 Revalidate  Expire
 ├ ƒ /books/add
 ├ ƒ /classics
 ├ ƒ /classics/ferdowsi
-├ ○ /classics/ferdowsi/about                                        1m      1y
+├ ƒ /classics/ferdowsi/about
 ├ ƒ /classics/ferdowsi/characters
 ├ ƒ /classics/ferdowsi/characters/[slug]
-├ ○ /classics/ferdowsi/contact                                      1m      1y
+├ ƒ /classics/ferdowsi/contact
 ├ ƒ /classics/ferdowsi/lineage
 ├ ƒ /classics/ferdowsi/lineages/approved
 ├ ƒ /classics/ferdowsi/search
@@ -325,3 +326,38 @@ Route (app)                                                 Revalidate  Expire
 
 ○  (Static)   prerendered as static content
 ƒ  (Dynamic)  server-rendered on demand
+
+Turbopack build encountered 1 warning:
+./lib/server/local-upload.ts:13:23
+Warning: The file pattern '/ROOT/.local-upload-metadata' matches 13532 files in [project]/
+  [90m11 |[0m
+  [90m12 |[0m [36mconst[0m [33mUPLOAD_ROOT[0m = resolve(process.cwd(), [32m"public"[0m, [32m"uploads"[0m);
+[33m[1m>[0m [90m13 |[0m [36mconst[0m [33mMETADATA_ROOT[0m = resolve(process.cwd(), [32m".local-upload-metadata"[0m);
+  [90m   |[0m                       [33m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m14 |[0m
+  [90m15 |[0m [36mfunction[0m safePath(root: string, key: string) {
+  [90m16 |[0m   [36mconst[0m target = resolve(root, key);
+
+Overly broad patterns can lead to build performance issues and over bundling.
+
+Import traces:
+  App Route:
+    ./lib/server/local-upload.ts
+    ./lib/server/upload-storage.ts
+    ./app/api/admin/quote-backgrounds/[id]/route.ts
+
+  Server Component:
+    ./lib/server/local-upload.ts
+    ./lib/server/upload-storage.ts
+    ./lib/classics/ferdowsi/uploads.ts
+    ./lib/classics/ferdowsi/story-store.ts
+    ./app/classics/ferdowsi/stories/page.tsx
+
+  Instrumentation:
+    ./lib/server/local-upload.ts
+    ./lib/server/upload-storage.ts
+    ./lib/importers/iranketab/cover-preparation.ts
+    ./lib/importers/iranketab/commit-service.ts
+    ./lib/discovery/iranketab/import-queue.ts
+    ./lib/discovery/iranketab/background-worker.ts
+    ./instrumentation.ts

@@ -144,6 +144,34 @@
     "status": "PASS"
   },
   {
+    "name": "Platform brand navigation and local search coexist",
+    "status": "PASS"
+  },
+  {
+    "name": "Host session renders shared account menu",
+    "status": "PASS"
+  },
+  {
+    "name": "Local navigation marks only the matching section active",
+    "status": "PASS"
+  },
+  {
+    "name": "Guest login preserves the world return path",
+    "status": "PASS"
+  },
+  {
+    "name": "Legacy contact page redirects to central support",
+    "status": "PASS"
+  },
+  {
+    "name": "Legacy contact submissions are retired without deleting history",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin keeps content settings and retires organization fields",
+    "status": "PASS"
+  },
+  {
     "name": "Public story API returns real content",
     "status": "PASS"
   },
