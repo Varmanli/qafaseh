@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 
 import SearchComponent from "@/components/SearchComponent";
@@ -35,6 +36,7 @@ export default async function SearchPage({
   return (
     <PublicShell>
       <main className="mx-auto min-h-[55dvh] w-full max-w-5xl px-4 py-6 pb-36 sm:px-6 sm:py-10 lg:pb-12">
+        {process.env.CLASSICS_ENABLED === "true" ? <Link className="mb-4 block text-primary underline" href={`/classics/ferdowsi/search?q=${encodeURIComponent(query)}`}>جست‌وجو در شاهنامه‌سرا — قفسه کهن</Link> : null}
         <SearchComponent
           variant="page"
           initialQuery={query}

@@ -55,6 +55,7 @@ type AdminNavEntry =
     };
 
 export const ADMIN_NAV: AdminNavEntry[] = [
+ {type:"item",item:{href:"/admin/classics/ferdowsi",label:"قفسه کهن — شاهنامه‌سرا",icon:BookCopy}},
   {
     type: "item",
     item: {

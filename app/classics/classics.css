@@ -1,0 +1,581 @@
+@import "yet-another-react-lightbox/styles.css";
+
+
+.classics-world[data-theme="light"],
+.classics-world[data-theme="light"],
+.classics-world[data-theme="light"] {
+  color-scheme: light;
+  --background: #fdf6e3;
+  --foreground: #1a1a1a;
+  --primary: #1a1a1a;
+  --primary-hover: #454545;
+  --primary-active: #0f0f0f;
+  --secondary: #fdf6e3;
+  --accent: #b8860b;
+  --accent-hover: #966907;
+  --accent-active: #795108;
+  --accent-soft: #fff9e6;
+  --accent-foreground: #56370d;
+  --decorative: #1a3e8d;
+  --card: #ffffff;
+  --card-foreground: #1a1a1a;
+  --muted: #f8e8b9;
+  --muted-foreground: #4b4b4b;
+  --border: rgb(184 134 11 / 0.24);
+  --border-strong: rgb(184 134 11 / 0.48);
+  --ring: #b8860b;
+  --button-text: #ffffff;
+  --disabled: #d1d1d1;
+  --disabled-foreground: #666666;
+  --hero-background: #1a1a1a;
+  --hero-foreground: #fdf6e3;
+  --card-shadow: 0 18px 50px -28px rgb(26 26 26 / 0.35);
+}
+
+.classics-world[data-theme="dark"],
+.classics-world[data-theme="dark"],
+.classics-world[data-theme="dark"],
+.classics-world[data-theme="dark"] {
+  color-scheme: dark;
+  --background: #0f0f0f;
+  --foreground: #fdf6e3;
+  --primary: #1a3e8d;
+  --primary-hover: #f8e8b9;
+  --primary-active: #efd27e;
+  --secondary: #1a1a1a;
+  --accent: #e7bb45;
+  --accent-hover: #ffcf4a;
+  --accent-active: #d99f21;
+  --accent-soft: rgb(184 134 11 / 0.16);
+  --accent-foreground: #fff9e6;
+  --decorative: #8ec1ff;
+  --card: #1a1a1a;
+  --card-foreground: #fdf6e3;
+  --muted: #242424;
+  --muted-foreground: #c8c8c8;
+  --border: rgb(231 187 69 / 0.22);
+  --border-strong: rgb(231 187 69 / 0.44);
+  --ring: #e7bb45;
+  --button-text: #0f0f0f;
+  --disabled: #454545;
+  --disabled-foreground: #888888;
+  --hero-background: #0f0f0f;
+  --hero-foreground: #fdf6e3;
+  --card-shadow: 0 22px 60px -32px rgb(0 0 0 / 0.85);
+}
+
+@layer base {
+  .classics-world {
+    background: var(--background);
+  }
+
+  .classics-world {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-vazir), Vazirmatn, Tahoma, Arial, sans-serif;
+  }
+
+  :where(.classics-world) ::selection {
+    background: var(--accent);
+    color: var(--button-text);
+  }
+}
+
+@layer components {
+  :where(.classics-world) .ProseMirror h1,
+:where(.classics-world) .character-story h1 {
+    margin-block: 1.5rem 1rem;
+    color: var(--foreground);
+    font-size: clamp(2rem, 4vw, 3.25rem);
+    font-weight: 900;
+    line-height: 1.35;
+  }
+
+  :where(.classics-world) .ProseMirror h2,
+:where(.classics-world) .character-story h2 {
+    margin-block: 1.35rem 0.85rem;
+    color: var(--foreground);
+    font-size: clamp(1.625rem, 3vw, 2.5rem);
+    font-weight: 900;
+    line-height: 1.45;
+  }
+
+  :where(.classics-world) .ProseMirror h3,
+:where(.classics-world) .character-story h3 {
+    margin-block: 1.2rem 0.75rem;
+    color: var(--decorative);
+    font-size: clamp(1.35rem, 2.3vw, 1.875rem);
+    font-weight: 900;
+    line-height: 1.55;
+  }
+
+  :where(.classics-world) .ProseMirror h4,
+:where(.classics-world) .character-story h4 {
+    margin-block: 1rem 0.65rem;
+    color: var(--accent);
+    font-size: clamp(1.15rem, 1.8vw, 1.5rem);
+    font-weight: 900;
+    line-height: 1.65;
+  }
+
+  :where(.classics-world) .ProseMirror p {
+    margin-block: 0.85rem;
+  }
+
+  :where(.classics-world) .character-story p {
+    margin-block: 1.15rem;
+  }
+
+  :where(.classics-world) .character-story ul,
+:where(.classics-world) .character-story ol {
+    margin-block: 1rem;
+    padding-right: 1.5rem;
+  }
+
+  :where(.classics-world) .character-story ul {
+    list-style: disc;
+  }
+
+  :where(.classics-world) .character-story ol {
+    list-style: decimal;
+  }
+
+  :where(.classics-world) .character-story blockquote {
+    position: relative;
+    margin-block: 2rem;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-right: 4px solid var(--accent);
+    border-radius: 1.5rem;
+    background:
+      linear-gradient(135deg, rgb(184 134 11 / 0.1), transparent 55%),
+      var(--card);
+    padding: 1.5rem;
+    color: var(--accent-foreground);
+    font-weight: 800;
+    font-style: italic;
+    line-height: 2.2;
+    box-shadow: var(--card-shadow);
+  }
+
+  :where(.classics-world) .character-story blockquote p {
+    margin-block: 0.45rem;
+    text-align: center;
+  }
+
+  :where(.classics-world) .character-story p:has(mark) {
+    margin-block: 0.2rem;
+    text-align: center;
+    font-weight: 800;
+  }
+
+  :where(.classics-world) .character-story p:has(mark):nth-of-type(even) {
+    margin-block-end: 1.75rem;
+  }
+
+  :where(.classics-world) .character-story mark {
+    border-radius: 0.35rem;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    padding-inline: 0.25rem;
+    background: rgb(231 187 69 / 0.22);
+    color: inherit;
+  }
+
+  :where(.classics-world) .character-story strong {
+    color: var(--accent);
+    font-weight: 900;
+  }
+
+  :where(.classics-world) .btn {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: var(--radius-button);
+    border: 1px solid transparent;
+    padding: 0.75rem 1.25rem;
+    font-weight: 700;
+    line-height: 1;
+    transition:
+      background-color 160ms ease,
+      border-color 160ms ease,
+      color 160ms ease,
+      box-shadow 160ms ease,
+      transform 160ms ease;
+  }
+
+  :where(.classics-world) .btn:focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 3px;
+  }
+
+  :where(.classics-world) .btn:active {
+    transform: translateY(1px);
+  }
+
+  :where(.classics-world) .btn:disabled,
+:where(.classics-world) .btn[aria-disabled="true"] {
+    cursor: not-allowed;
+    background: var(--disabled);
+    border-color: transparent;
+    color: var(--disabled-foreground);
+    box-shadow: none;
+  }
+
+  :where(.classics-world) .btn-primary {
+    background: var(--primary);
+    color: var(--button-text);
+    box-shadow: var(--shadow-button);
+  }
+
+  :where(.classics-world) .btn-primary:hover {
+    background: var(--primary-hover);
+  }
+
+  :where(.classics-world) .btn-primary:active {
+    background: var(--primary-active);
+  }
+
+  :where(.classics-world) .btn-accent {
+    background: var(--accent);
+    color: var(--button-text);
+    box-shadow: var(--shadow-button);
+  }
+
+  :where(.classics-world) .btn-accent:hover {
+    background: var(--accent-hover);
+  }
+
+  :where(.classics-world) .btn-accent:active {
+    background: var(--accent-active);
+  }
+
+  :where(.classics-world) .btn-outline {
+    border-color: var(--border-strong);
+    background: transparent;
+    color: var(--foreground);
+  }
+
+  :where(.classics-world) .btn-outline:hover {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    color: var(--accent-foreground);
+  }
+
+  :where(.classics-world) .shah-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--radius-shah);
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--card-foreground);
+    padding: var(--spacing-card);
+    box-shadow: var(--shadow-card);
+  }
+
+  :where(.classics-world) .shah-card::before {
+    content: "";
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: 0;
+    width: 0.25rem;
+    background: linear-gradient(180deg, var(--accent), var(--decorative));
+  }
+
+  :where(.classics-world) .shah-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: var(--hero-background);
+    color: var(--hero-foreground);
+    padding-block: var(--spacing-hero);
+    box-shadow: var(--shadow-hero);
+  }
+
+  :where(.classics-world) .shah-hero::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    z-index: -1;
+    height: 0.375rem;
+    background: linear-gradient(
+      90deg,
+      var(--decorative),
+      var(--accent),
+      var(--decorative)
+    );
+  }
+
+  :where(.classics-world) .admin-input {
+    height: 3.25rem;
+    width: 100%;
+    border-radius: 1rem;
+    border: 1px solid rgb(184 134 11 / 0.18);
+    background: rgb(255 255 255 / 0.78);
+    color: var(--card-foreground);
+    padding-inline: 1rem;
+    font-size: 1rem;
+    font-weight: 700;
+    outline: none;
+    box-shadow: 0 10px 28px -24px rgb(26 26 26 / 0.45);
+    backdrop-filter: blur(16px);
+    transition:
+      border-color 160ms ease,
+      background-color 160ms ease,
+      box-shadow 160ms ease;
+  }
+
+  :where(.classics-world) .admin-input:focus {
+    border-color: var(--accent);
+    box-shadow:
+      0 0 0 4px rgb(184 134 11 / 0.14),
+      0 18px 42px -26px rgb(26 26 26 / 0.45);
+  }
+
+  :where(.classics-world) .admin-input::placeholder {
+    color: var(--muted-foreground);
+  }
+
+  :where(.classics-world) .dark .admin-input {
+    border-color: rgb(255 255 255 / 0.1);
+    background: rgb(255 255 255 / 0.055);
+  }
+
+  :where(.classics-world) .hero-reveal {
+    animation: hero-reveal 900ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  :where(.classics-world) .hero-reveal-delay-1 {
+    animation-delay: 140ms;
+  }
+
+  :where(.classics-world) .hero-reveal-delay-2 {
+    animation-delay: 280ms;
+  }
+
+  :where(.classics-world) .hero-reveal-actions {
+    animation: hero-reveal-actions 540ms cubic-bezier(0.22, 1, 0.36, 1) 120ms
+      both;
+  }
+
+  :where(.classics-world) .hero-gold-glow {
+    animation: hero-gold-glow 4.5s ease-in-out 1.1s infinite;
+  }
+
+  :where(.classics-world) .hero-side-note {
+    animation:
+      hero-side-note-reveal 900ms cubic-bezier(0.22, 1, 0.36, 1) 420ms both,
+      hero-soft-float 4s ease-in-out 1.4s infinite;
+  }
+}
+
+@keyframes hero-reveal {
+  from {
+    opacity: 0;
+    filter: blur(10px);
+    transform: translate3d(0, 28px, 0) scale(0.985);
+  }
+
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes hero-reveal-actions {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes hero-side-note-reveal {
+  from {
+    opacity: 0;
+    filter: blur(8px);
+    transform: translateY(24px) rotate(180deg);
+  }
+
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0) rotate(180deg);
+  }
+}
+
+@keyframes hero-gold-glow {
+  0%,
+  100% {
+    text-shadow: 0 0 0 rgb(246 184 31 / 0);
+  }
+
+  50% {
+    text-shadow: 0 0 24px rgb(246 184 31 / 0.42);
+  }
+}
+
+@keyframes hero-soft-float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(180deg);
+  }
+
+  50% {
+    transform: translateY(-10px) rotate(180deg);
+  }
+}
+
+@keyframes shah-aura {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.65;
+    transform: scale(1.06);
+  }
+}
+
+:where(.classics-world) .shah-aura {
+  animation: shah-aura 4s ease-in-out infinite;
+}
+
+@keyframes character-tab-in {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :where(.classics-world) .hero-reveal,
+:where(.classics-world) .hero-reveal-actions,
+:where(.classics-world) .hero-gold-glow,
+:where(.classics-world) .hero-side-note,
+:where(.classics-world) .shah-aura {
+    animation: none;
+  }
+}
+
+:where(.classics-world) .rich-text-preview h1 {
+  display: block !important;
+  margin-block: 1.5rem 1rem !important;
+  color: var(--foreground) !important;
+  font-size: clamp(2rem, 4vw, 3.25rem) !important;
+  font-weight: 900 !important;
+  line-height: 1.35 !important;
+}
+
+:where(.classics-world) .rich-text-preview h2 {
+  display: block !important;
+  margin-block: 1.35rem 0.85rem !important;
+  color: var(--foreground) !important;
+  font-size: clamp(1.625rem, 3vw, 2.5rem) !important;
+  font-weight: 900 !important;
+  line-height: 1.45 !important;
+}
+
+:where(.classics-world) .rich-text-preview h3 {
+  display: block !important;
+  margin-block: 1.2rem 0.75rem !important;
+  color: var(--decorative) !important;
+  font-size: clamp(1.35rem, 2.3vw, 1.875rem) !important;
+  font-weight: 900 !important;
+  line-height: 1.55 !important;
+}
+
+:where(.classics-world) .rich-text-preview h4 {
+  display: block !important;
+  margin-block: 1rem 0.65rem !important;
+  color: var(--accent) !important;
+  font-size: clamp(1.15rem, 1.8vw, 1.5rem) !important;
+  font-weight: 900 !important;
+  line-height: 1.65 !important;
+}
+
+:where(.classics-world) .rich-text-preview p {
+  margin-block: 1.15rem !important;
+}
+
+:where(.classics-world) .rich-text-preview blockquote {
+  position: relative !important;
+  display: block !important;
+  margin-block: 2rem !important;
+  overflow: hidden !important;
+  border: 1px solid var(--border) !important;
+  border-right: 4px solid var(--accent) !important;
+  border-left: 0 !important;
+  border-radius: 1.5rem !important;
+  background:
+    linear-gradient(135deg, rgb(184 134 11 / 0.1), transparent 55%), var(--card) !important;
+  padding: 1.5rem !important;
+  color: var(--accent-foreground) !important;
+  font-weight: 800 !important;
+  font-style: italic !important;
+  line-height: 2.2 !important;
+  box-shadow: var(--card-shadow) !important;
+}
+
+:where(.classics-world) .rich-text-preview blockquote p {
+  margin-block: 0.45rem !important;
+  text-align: center !important;
+}
+
+:where(.classics-world) .rich-text-preview p:has(mark) {
+  margin-block: 0.2rem !important;
+  text-align: center !important;
+  font-weight: 800 !important;
+}
+
+:where(.classics-world) .rich-text-preview p:has(mark):nth-of-type(even) {
+  margin-block-end: 1.75rem !important;
+}
+
+:where(.classics-world) .rich-text-preview mark {
+  border-radius: 0.35rem !important;
+  box-decoration-break: clone !important;
+  -webkit-box-decoration-break: clone !important;
+  padding-inline: 0.25rem !important;
+  background: rgb(231 187 69 / 0.22) !important;
+  color: inherit !important;
+}
+
+:where(.classics-world) .rich-text-preview strong {
+  color: var(--accent) !important;
+  font-weight: 900 !important;
+}
+
+:where(.classics-world) .rich-text-preview img {
+  margin-block: 1.5rem !important;
+  width: 100% !important;
+  border-radius: 1rem !important;
+  border: 1px solid var(--border) !important;
+  box-shadow: var(--card-shadow) !important;
+}
+@keyframes arrowBounce {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.85;
+  }
+  50% {
+    transform: translateY(4px);
+    opacity: 1;
+  }
+}
+
+.classics-world, .classics-world * { font-family: var(--font-vazir), Vazirmatn, Tahoma, Arial, sans-serif; }

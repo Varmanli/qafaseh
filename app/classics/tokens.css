@@ -1,0 +1,84 @@
+@theme inline {
+
+  --color-shah-black-50: #f6f6f6;
+  --color-shah-black-100: #e7e7e7;
+  --color-shah-black-200: #d1d1d1;
+  --color-shah-black-300: #b0b0b0;
+  --color-shah-black-400: #888888;
+  --color-shah-black-500: #6d6d6d;
+  --color-shah-black-600: #5d5d5d;
+  --color-shah-black-700: #4f4f4f;
+  --color-shah-black-800: #454545;
+  --color-shah-black-900: #1a1a1a;
+  --color-shah-black-950: #0f0f0f;
+
+  --color-shah-cream-50: #fffdf5;
+  --color-shah-cream-100: #fdf6e3;
+  --color-shah-cream-200: #f8e8b9;
+  --color-shah-cream-300: #efd27e;
+  --color-shah-cream-400: #e7bb45;
+  --color-shah-cream-500: #d99f21;
+  --color-shah-cream-600: #b97817;
+  --color-shah-cream-700: #945618;
+  --color-shah-cream-800: #7a441b;
+  --color-shah-cream-900: #683a1c;
+  --color-shah-cream-950: #3c1e0c;
+
+  --color-shah-gold-50: #fff9e6;
+  --color-shah-gold-100: #ffefb3;
+  --color-shah-gold-200: #ffe082;
+  --color-shah-gold-300: #ffcf4a;
+  --color-shah-gold-400: #f6b81f;
+  --color-shah-gold-500: #b8860b;
+  --color-shah-gold-600: #966907;
+  --color-shah-gold-700: #795108;
+  --color-shah-gold-800: #65420c;
+  --color-shah-gold-900: #56370d;
+  --color-shah-gold-950: #321d04;
+
+  --color-shah-lapis-50: #eef6ff;
+  --color-shah-lapis-100: #d9eaff;
+  --color-shah-lapis-200: #bcd9ff;
+  --color-shah-lapis-300: #8ec1ff;
+  --color-shah-lapis-400: #5aa0fb;
+  --color-shah-lapis-500: #347ce9;
+  --color-shah-lapis-600: #235fc7;
+  --color-shah-lapis-700: #1a3e8d;
+  --color-shah-lapis-800: #1a397a;
+  --color-shah-lapis-900: #1c3466;
+  --color-shah-lapis-950: #132142;
+
+  --color-shah-gray-50: #f7f7f7;
+  --color-shah-gray-100: #ededed;
+  --color-shah-gray-200: #dfdfdf;
+  --color-shah-gray-300: #c8c8c8;
+  --color-shah-gray-400: #adadad;
+  --color-shah-gray-500: #888888;
+  --color-shah-gray-600: #666666;
+  --color-shah-gray-700: #4b4b4b;
+  --color-shah-gray-800: #383838;
+  --color-shah-gray-900: #242424;
+  --color-shah-gray-950: #171717;
+
+  --text-hero: clamp(2.75rem, 6vw, 6rem);
+  --text-hero--line-height: 0.95;
+  --text-hero--font-weight: 800;
+  --text-hero-subtitle: clamp(1.125rem, 2vw, 1.5rem);
+  --text-hero-subtitle--line-height: 1.8;
+  --text-display: clamp(2rem, 4vw, 4rem);
+  --text-display--line-height: 1.1;
+  --text-display--font-weight: 800;
+  --text-lead: clamp(1rem, 1.4vw, 1.25rem);
+  --text-lead--line-height: 1.8;
+
+  --spacing-hero: clamp(4rem, 10vw, 9rem);
+  --spacing-section: clamp(3rem, 7vw, 6rem);
+  --spacing-card: clamp(1rem, 2vw, 1.5rem);
+
+  --radius-shah: 0.5rem;
+  --radius-button: 0.5rem;
+
+  --shadow-card: var(--card-shadow);
+  --shadow-button: 0 10px 24px -16px rgb(184 134 11 / 0.65);
+  --shadow-hero: inset 0 -1px 0 rgb(184 134 11 / 0.24);
+}

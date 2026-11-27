@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "./classics/tokens.css";
 @import "tw-animate-css";
 @import "@daypicker/react/style.css";
 

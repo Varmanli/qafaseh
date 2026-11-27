@@ -387,3 +387,6 @@ export async function checkStorageConnectivity(): Promise<{
 
   return { ...base, ok: true, steps, publicUrl: getPublicUrl(key) };
 }
+
+/** Read-only object access for namespaced legacy media. */
+export function readStoredObject(key: string) { assertS3Config(); return getClient().send(new GetObjectCommand({Bucket:bucket!,Key:key})); }

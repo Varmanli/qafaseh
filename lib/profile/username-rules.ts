@@ -16,6 +16,7 @@ export const RESERVED_USERNAMES = new Set([
   "add",
   "edit",
   "admin",
+  "classics",
   "api",
   "settings",
   "profile",

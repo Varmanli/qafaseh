@@ -561,6 +561,20 @@
       "when": 1790899200014,
       "tag": "0079_blog_category_covers",
       "breakpoints": true
+    },
+    {
+      "idx": 80,
+      "version": "7",
+      "when": 1795698118231,
+      "tag": "0080_classics_integration",
+      "breakpoints": true
+    },
+    {
+      "idx": 81,
+      "version": "7",
+      "when": 1795698118232,
+      "tag": "0081_classics_worlds",
+      "breakpoints": true
     }
   ]
 }

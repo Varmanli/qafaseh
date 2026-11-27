@@ -1,0 +1,20 @@
+import fs from "node:fs/promises";
+import path from "node:path";
+import crypto from "node:crypto";
+import {parse} from "dotenv";
+import {S3Client,GetObjectCommand} from "@aws-sdk/client-s3";
+const base=process.cwd();
+const source=JSON.parse(await fs.readFile(".local-upload-metadata/classics-runtime/source-snapshot.json","utf8"));
+const env=parse(await fs.readFile(path.resolve(base,"../shahname/.env")));
+const client=new S3Client({endpoint:env.ARVAN_S3_ENDPOINT,region:env.ARVAN_S3_REGION,credentials:{accessKeyId:env.ARVAN_S3_ACCESS_KEY,secretAccessKey:env.ARVAN_S3_SECRET_KEY},forcePathStyle:true,maxAttempts:2});
+const root=path.resolve(base,"public/uploads/classics/ferdowsi/source");
+const mediaItems=[...source.media];
+const knownKeys=new Set(mediaItems.map(m=>m.key.replace(/^\//,"")));
+for(const key of new Set(JSON.stringify(source).match(/uploads\/[A-Za-z0-9_./-]+\.(?:png|webp|jpe?g|gif|svg|mp3|pdf|zip)/g)??[])){if(!knownKeys.has(key)){mediaItems.push({id:"reference-"+crypto.createHash("sha256").update(key).digest("hex").slice(0,16),key,url:"/"+key,mime_type:null});knownKeys.add(key);}}
+const previous=new Map();
+for(const file of [".local-upload-metadata/classics-runtime/verified-media-baseline.json","qafaseh-classics-implementation/media-manifest.json"]){try{for(const item of JSON.parse(await fs.readFile(file,"utf8")))if(item.status==="VERIFIED")previous.set(item.key,item);}catch{}}
+const manifest=[];
+let next=0;
+async function worker(){while(next<mediaItems.length){const media=mediaItems[next++];const key=media.key.replace(/^\//,"");if(!key.startsWith("uploads/")||key.split("/").includes(".."))throw Error("Unsafe source key");const target=path.resolve(root,key);if(!target.startsWith(root+path.sep))throw Error("Unsafe destination");let item={id:media.id,url:media.url,key,source:"ShahnamehSara S3 (read only)",destination:"/classics/ferdowsi/"+key,status:"BLOCKED",size:null,mimeType:media.mime_type,checksum:null};const cached=previous.get(key);if(cached){try{const bytes=await fs.readFile(target);if(crypto.createHash("sha256").update(bytes).digest("hex")===cached.checksum){manifest.push({...cached,verification:"Source checksum from prior successful copy; local checksum rechecked",entities:Object.entries(source).flatMap(([table,rows])=>rows.filter(row=>JSON.stringify(row).includes(key)).map(row=>({table,id:row.id??row.key})))});continue;}}catch{}}try{let object;try{object=await client.send(new GetObjectCommand({Bucket:env.ARVAN_S3_BUCKET,Key:key}),{abortSignal:AbortSignal.timeout(45000)})}catch(error){if(error.$metadata?.httpStatusCode!==404)throw error;object=await client.send(new GetObjectCommand({Bucket:env.ARVAN_S3_BUCKET,Key:key.replace(/^uploads\//,"uploads/legacy/")}),{abortSignal:AbortSignal.timeout(45000)});item.legacy=true}const bytes=Buffer.from(await object.Body.transformToByteArray());item.checksum=crypto.createHash("sha256").update(bytes).digest("hex");item.size=bytes.length;item.mimeType=object.ContentType??media.mime_type;await fs.mkdir(path.dirname(target),{recursive:true});let existing;try{existing=await fs.readFile(target)}catch{}if(existing&&crypto.createHash("sha256").update(existing).digest("hex")!==item.checksum)throw Error("Destination checksum conflict");if(!existing)await fs.writeFile(target,bytes,{flag:"wx"});const check=crypto.createHash("sha256").update(await fs.readFile(target)).digest("hex");if(check!==item.checksum)throw Error("Copy verification failed");item.status="VERIFIED";}catch(error){item.error=error.name||"Error"}item.entities=Object.entries(source).flatMap(([table,rows])=>rows.filter(row=>JSON.stringify(row).includes(key)).map(row=>({table,id:row.id??row.key})));manifest.push(item);console.log(JSON.stringify({done:manifest.length,total:mediaItems.length,status:item.status}));}}
+await Promise.all([worker(),worker(),worker(),worker()]);
+manifest.sort((a,b)=>a.id.localeCompare(b.id));await fs.writeFile("qafaseh-classics-implementation/media-manifest.json",JSON.stringify(manifest,null,2));client.destroy();if(manifest.some(m=>m.status!=="VERIFIED"))process.exitCode=1;
