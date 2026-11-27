@@ -1,3 +1,3 @@
-# Migration و Restore
+# اعتبارسنجی چرخه Migration و Rollback
 
-node scripts/classics-migration-qa.mjs: PASS؛ دو بار migrator واقعی، 16 جدول، 2 ledger. node scripts/classics-backup.mjs --verify: PASS؛ dump تازه 398006 بایت در DB مستقل restore و شمارش شش جدول دامنه مقایسه شد. این تست معادل rollback کامل برنامه همراه smoke و migration دوباره پس از rollback نیست؛ چرخه کامل هنوز NOT VERIFIED است. دیتابیس ادغام حذف یا overwrite نشد.
+PASS: scripts/classics-migration-qa.mjs اکنون backup پیش از Migration از public schema واقعی، اجرای دو migration، restore در DB مستقل تازه، تأیید نبود classics.characters در حالت قبل، Smoke واقعی Next start روی پورت 3102 با Classics خاموش (صفحه اصلی 200، مسیر Classics 404)، migration مجدد دو بار و Smoke واقعی با Classics روشن (صفحه اصلی و Classics 200) را اجرا می‌کند. 16 جدول و دو ledger entry تأیید شدند. migration-qa.json شامل applicationBeforeAfterSmoke=true است. Runtime اصلی و Production دست‌نخورده‌اند؛ rollback با تغییر مقصد به DB restore‌شده اجرا می‌شود، نه overwrite داده جاری.

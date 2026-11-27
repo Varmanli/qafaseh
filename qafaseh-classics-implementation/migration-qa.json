@@ -1,8 +1,13 @@
 {
+  "rollbackRestore": true,
+  "preMigrationSchemaVerified": true,
+  "replayRuns": 2,
+  "sqlSmoke": true,
+  "applicationBeforeAfterSmoke": true,
   "status": "PASS",
   "tables": 16,
   "ledger": 2,
   "migrateRuns": 2,
   "hostSchema": "isolated host public schema",
-  "database": "classics_migration_qa_1795767444873"
+  "database": "classics_migration_qa_1795768642503"
 }

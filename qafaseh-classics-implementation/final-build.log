@@ -1,19 +1,19 @@
-▲ Next.js 16.4.3 (Turbopack)
+▲ Next.js 16.4.3 (webpack)
 - Environments: .env.local, .env
-✓ Running next.config.ts took 28ms
+✓ Running next.config.ts took 27ms
 
   Creating an optimized production build ...
-✓ Compiled successfully in 13.6s
+✓ Compiled successfully in 82s
   Running TypeScript ...
-  Finished TypeScript in 4.8s ...
+  Finished TypeScript in 9.8s ...
   Collecting page data using 11 workers ...
   Generating static pages using 11 workers (0/111) ...
   Generating static pages using 11 workers (27/111) 
-✓ Finished filesystem cache database compaction in 10.6s
   Generating static pages using 11 workers (55/111) 
   Generating static pages using 11 workers (83/111) 
-✓ Generating static pages using 11 workers (111/111) in 1492ms
+✓ Generating static pages using 11 workers (111/111) in 7.3s
   Finalizing page optimization ...
+  Collecting build traces ...
 
 Route (app)                                                 Revalidate  Expire
 ┌ ƒ /
@@ -325,4 +325,3 @@ Route (app)                                                 Revalidate  Expire
 
 ○  (Static)   prerendered as static content
 ƒ  (Dynamic)  server-rendered on demand
-

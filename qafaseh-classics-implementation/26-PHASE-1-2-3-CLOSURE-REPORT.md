@@ -1,3 +1,5 @@
-# Closure فازها
+# وضعیت Closure با معیار اصلاح‌شده
 
-وضعیت کلی PARTIAL است. Phase 1 پیاده‌سازی و آزموده شده؛ Phase 2 به شش media blocker و تکمیل visual evidence وابسته است؛ Phase 3 پیاده‌سازی و تست‌ها پاس‌اند ولی چرخه کامل rollback هنوز VERIFIED نیست. هر هشت Skip رفع پیش‌نیاز و اجرا شد. Local Development و Integration Testing قابل استفاده‌اند؛ Staging/Production تأیید نشده‌اند. فایل اصلی شش رسانه یا دسترسی شبکه سالم به GetObject مبدأ برای رفع بخش رسانه لازم است. گزارش‌های 17 تا 27 و POSTGRES-RECOVERY شواهد تازه‌اند.
+Phase 1: پیاده‌سازی و آزموده؛ Phase 3: Migration/Restore/Replay و Smoke برنامه PASS؛ Phase 2: Fallback پیاده‌سازی و آزموده، ولی QA بصری تازه به‌علت خرابی ابزار مرورگر BLOCKED است. شش رسانه Known Issue غیرمسدودکننده‌اند. وضعیت کلی PARTIAL به‌علت تکمیل‌نشدن مقایسه بصری؛ هنوز مجاز به اعلام COMPLETED WITH KNOWN ISSUES نیستیم.
+
+459 تست و 77 HTTP پاس، صفر Fail/Skip؛ داده‌های اصلی 197 رکورد با hash برابر. Build/Typecheck موفق؛ Lint چهار هشدار قبلی. مشکل بسته‌بندی runtime خصوصی در tracing شناسایی شد؛ config exclude و پاک‌سازی کنترل‌شده trace/standalone در runner بررسی نهایی build اضافه شد. هیچ انتشار یا Push انجام نشده است.

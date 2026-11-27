@@ -15,3 +15,6 @@ Runtime از DB/Auth/Storage قفسه استفاده می‌کند. Reader، Tre
 
 
 نتیجه دور جدید 2026-11-27: Recovery کامل؛ 458 PASS / 0 FAIL / 0 SKIP و 75 HTTP PASS؛ Build/Typecheck/Lint موفق. شش رسانه همچنان BLOCKED. وضعیت کلی PARTIAL؛ visual evidence جامع و چرخه rollback کامل هنوز تأیید نشده‌اند. گزارش‌های 17 تا 27 مرجع وضعیت تازه هستند.
+
+
+تصمیم جدید مالک محصول: شش رسانه ناموجود Known Issue غیرمسدودکننده‌اند. بازیابی بیشتر متوقف شد؛ DB referenceها حفظ‌اند. Fallback SVG لاجوردی/طلایی با عنوان صریح تصویر در دسترس نیست، در تصاویر و lightbox اعمال شد. تست helper و HTTP fallback پاس‌اند. Regression جدید 459 PASS / 0 FAIL / 0 SKIP؛ HTTP جدید 77 PASS / 0 FAIL.

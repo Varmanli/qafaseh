@@ -104,6 +104,14 @@
     "status": "PASS"
   },
   {
+    "name": "Unavailable portrait uses explicit visual fallback",
+    "status": "PASS"
+  },
+  {
+    "name": "Fallback graphic is a stable local SVG",
+    "status": "PASS"
+  },
+  {
     "name": "Anonymous mutation denied: characters",
     "status": "PASS"
   },

@@ -27,3 +27,6 @@ Extract به مبدأ محلی READ ONLY وصل می‌شود؛ apply فقط DB 
 Rollback برنامه: فرایند Preview را با Ctrl+C متوقف و CLASSICS_ENABLED را در env اختصاصی false کنید. داده دامنه را حذف نکنید. برای بازیابی داده از backup، ابتدا --verify برای restore در DB تازه اجرا و مقصد را دستی پس از مقایسه انتخاب کنید؛ هیچ فرمان drop/recreate روی DB اصلی ارائه یا اجرا نشده است.
 
 ۰۰۸۰ و ۰۰۸۱ additive هستند؛ rollback دیتابیس با restore یا بازگشت کد سازگار است. bootstrap عمومی تاریخچه Q روی DB کاملاً خالی هنوز محدودیت قدیمی 0013 دارد؛ از migration QA که schema واقعی public را clone می‌کند برای تأیید دو migration جدید استفاده شود. مهاجرت‌های جدید در محیط اصلی آزمایش به‌صورت SQL کنترل‌شده اعمال شدند؛ ledger آن bootstrap معادل تاریخچه کامل Production ادعا نمی‌شود.
+
+
+چرخه کامل آزموده‌شده: node scripts/classics-migration-qa.mjs. این ابزار backup قبل، migration، restore به مقصد جدید، smoke برنامه با flag خاموش، replay migration و smoke با flag روشن را انجام می‌دهد. Backup یا دیتابیس جاری حذف نمی‌شود. برای build از npm run build یا runner استفاده شود تا کنترل postbuild حتماً اجرا شود.
