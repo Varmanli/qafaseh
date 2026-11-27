@@ -1,12 +1,7 @@
 import type { Metadata } from "next";
-import { FiGlobe, FiMonitor, FiSettings, FiStar } from "react-icons/fi";
+import { FiMonitor, FiSettings, FiStar } from "react-icons/fi";
 
 import { AdminPageHeader } from "@/components/classics/ferdowsi/admin/admin-page-header";
-import {
-  AdminField,
-  AdminTextarea,
-  AdminTextInput,
-} from "@/components/classics/ferdowsi/admin/admin-form-controls";
 import { HomeFeaturedSettings } from "@/components/classics/ferdowsi/admin/home-featured-settings";
 import { HomeHeroSlidesSettings } from "@/components/classics/ferdowsi/admin/home-hero-slides-settings";
 import { readCharacters } from "@/lib/classics/ferdowsi/character-store";
@@ -30,7 +25,7 @@ export default async function SettingsPage() {
     <div className="grid gap-5">
       <AdminPageHeader
         title="تنظیمات"
-        description="مدیریت تنظیمات عمومی سایت، اطلاعات نمایشی و آیتم‌های ویژه صفحه اصلی."
+        description="مدیریت انتخاب‌های محتوایی، شخصیت‌ها، روایت‌ها و اسلایدهای جهان فردوسی."
       />
 
       <section className="relative overflow-hidden rounded-[1.8rem] border border-shah-gold-500/14 bg-shah-lapis-950 p-5 text-white shadow-xl shadow-shah-lapis-950/20 md:p-6">
@@ -41,15 +36,15 @@ export default async function SettingsPage() {
           <div>
             <div className="inline-flex items-center gap-2 rounded-full border border-white/12 bg-white/8 px-3 py-1.5 text-[11px] font-black uppercase tracking-[0.18em] text-shah-gold-200">
               <FiSettings aria-hidden className="size-3.5" />
-              Site Settings
+              World Content
             </div>
 
             <h2 className="mt-3 text-2xl font-black md:text-3xl">
-              تنظیمات هویت و نمایش سایت
+              تنظیمات محتوایی جهان فردوسی
             </h2>
 
             <p className="mt-2 max-w-2xl text-xs font-bold leading-6 text-white/62 md:text-sm">
-              اطلاعات اصلی سایت و محتوای منتخب صفحه اصلی را از این بخش کنترل کن.
+              محتوای منتخب و نمایش هنری جهان فردوسی را از این بخش کنترل کن.
             </p>
           </div>
 
@@ -61,24 +56,7 @@ export default async function SettingsPage() {
       </section>
 
       <div className="grid gap-5 xl:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] xl:items-start">
-        <SettingsCard
-          icon={<FiGlobe aria-hidden className="size-4" />}
-          title="تنظیمات عمومی"
-          description="نام سایت و توضیح کوتاه که در بخش‌های مختلف سایت نمایش داده می‌شود."
-        >
-          <div className="grid gap-4">
-            <AdminField label="نام سایت">
-              <AdminTextInput defaultValue="شاهنامه" />
-            </AdminField>
-
-            <AdminField label="توضیح کوتاه">
-              <AdminTextarea
-                className="min-h-28 resize-y py-3 text-sm leading-7"
-                defaultValue="پایگاه روایت‌ها و شخصیت‌های شاهنامه"
-              />
-            </AdminField>
-          </div>
-        </SettingsCard>
+        <p className="rounded-2xl border border-shah-gold-500/20 p-5 text-sm leading-7">هویت پلتفرم، پشتیبانی و تنظیمات ظاهری از قفسه دریافت می‌شوند. این بخش فقط انتخاب‌های محتوایی و هنری جهان فردوسی را مدیریت می‌کند.</p>
 
         <SettingsCard
           icon={<FiStar aria-hidden className="size-4" />}

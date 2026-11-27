@@ -1,4 +1,5 @@
 "use client";
+import {useConfirm} from "@/components/common/ConfirmDialog";
 
 import { useMemo, useState } from "react";
 import type { ReactNode } from "react";
@@ -38,6 +39,7 @@ export function ContactMessagesList({
 }: {
   messages: ContactMessage[];
 }) {
+  const confirm=useConfirm();
   const [messages, setMessages] = useState(initialMessages);
   const [query, setQuery] = useState("");
   const [filter, setFilter] = useState<FilterStatus>("all");
@@ -148,7 +150,7 @@ export function ContactMessagesList({
   }
 
   async function deleteMessage(message: ContactMessage) {
-    const confirmed = window.confirm(`پیام «${message.subject}» حذف شود؟`);
+    const confirmed = await confirm({title:`پیام «${message.subject}» حذف شود؟`,description:"این عملیات قابل بازگشت نیست."});
     if (!confirmed) return;
 
     setPendingId(message.id);

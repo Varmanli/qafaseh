@@ -1,4 +1,5 @@
 "use client";
+import {useConfirm} from "@/components/common/ConfirmDialog";
 
 import Image from "@/components/classics/Image";
 import Link from "next/link";
@@ -133,6 +134,7 @@ const toFaNumber = (value: number | string) =>
 export function CharactersList({
   characters: initialCharacters,
 }: CharactersListProps) {
+  const confirm=useConfirm();
   const [characters, setCharacters] = useState(initialCharacters);
   const [query, setQuery] = useState("");
   const [filter, setFilter] = useState<FilterKey>("all");
@@ -179,7 +181,7 @@ export function CharactersList({
   const isFiltering = normalizedQuery !== "" || filter !== "all";
 
   async function handleDelete(character: Character) {
-    const confirmed = window.confirm(`شخصیت «${character.name}» حذف شود؟`);
+    const confirmed = await confirm({title:`شخصیت «${character.name}» حذف شود؟`,description:"این عملیات قابل بازگشت نیست."});
     if (!confirmed) return;
 
     const response = await fetch(`/api/classics/ferdowsi/characters/${character.id}`, {

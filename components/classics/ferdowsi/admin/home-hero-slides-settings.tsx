@@ -1,4 +1,5 @@
 "use client";
+import {useConfirm} from "@/components/common/ConfirmDialog";
 
 import Image from "@/components/classics/Image";
 import { useMemo, useState } from "react";
@@ -135,6 +136,7 @@ function getUploadedImageUrl(payload: unknown) {
 export function HomeHeroSlidesSettings({
   initialSlides,
 }: HomeHeroSlidesSettingsProps) {
+  const confirm=useConfirm();
   const [slides, setSlides] = useState(() => sortSlides(initialSlides));
   const [editingId, setEditingId] = useState<string | null>(null);
   const [form, setForm] = useState<SlideFormState>(() =>
@@ -259,7 +261,7 @@ export function HomeHeroSlidesSettings({
   }
 
   async function handleDelete(slide: HomeHeroSlide) {
-    const confirmed = window.confirm(`اسلاید «${slide.title}» حذف شود؟`);
+    const confirmed = await confirm({title:`اسلاید «${slide.title}» حذف شود؟`,description:"این عملیات قابل بازگشت نیست."});
     if (!confirmed) return;
 
     setStatus("");

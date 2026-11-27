@@ -1,4 +1,5 @@
 "use client";
+import {useConfirm} from "@/components/common/ConfirmDialog";
 
 import Link from "next/link";
 import { useState } from "react";
@@ -25,11 +26,12 @@ export function LineagesList({
 }: {
   lineages: LineageWithCount[];
 }) {
+  const confirm=useConfirm();
   const [lineages, setLineages] = useState(initialLineages);
   const [status, setStatus] = useState("");
 
   async function removeLineage(lineage: LineageWithCount) {
-    const confirmed = window.confirm(`تبارنامه «${lineage.title}» حذف شود؟`);
+    const confirmed = await confirm({title:`تبارنامه «${lineage.title}» حذف شود؟`,description:"این عملیات قابل بازگشت نیست."});
     if (!confirmed) return;
 
     const response = await fetch(`/api/classics/ferdowsi/lineages/${lineage.id}`, {

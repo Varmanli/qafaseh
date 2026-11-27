@@ -1,3 +1,5 @@
+"use client";
+import {useClassicsPlatform} from "@/components/classics/PlatformContext";
 import Link from "next/link";
 
 const footerLinks = [
@@ -8,6 +10,7 @@ const footerLinks = [
 ];
 
 export function Footer() {
+  const {footerLinks}=useClassicsPlatform();
   return (
     <footer className="relative border-t border-zinc-200 bg-white px-8 py-16 dark:border-white/5 dark:bg-shah-black-950">
       <div className="mx-auto flex max-w-7xl flex-col items-center gap-12">
@@ -20,8 +23,7 @@ export function Footer() {
             شاهـ<span className="text-shah-gold-500">نامه</span>
           </h2>
           <p className="mt-6 max-w-md text-sm leading-7 text-zinc-500 dark:text-zinc-400">
-            پایگاهی برای مرور شخصیت‌ها، روایت‌ها و جهان حماسی شاهنامه؛ جایی که
-            اساطیر دگر بار جان می‌گیرند.
+            شاهنامه‌سرا، جهان فردوسی در قفسه کهن؛ بخشی از پلتفرم فرهنگی قفسه.
           </p>
         </div>
 
@@ -38,6 +40,7 @@ export function Footer() {
           ))}
         </nav>
 
+        <nav aria-label="خدمات مرکزی قفسه" className="flex flex-wrap justify-center gap-5 text-sm"><Link href="/">بازگشت به قفسه</Link><Link href="/classics">قفسه کهن</Link>{footerLinks.filter(item=>['/terms','/privacy','/contact'].includes(item.href)).map(item=><Link key={item.href} href={item.href}>{item.href==='/contact'?'پشتیبانی قفسه':item.label}</Link>)}</nav>
         {/* خط تزیینی جداکننده */}
         <div className="flex items-center gap-4 w-full max-w-xs opacity-20">
           <div className="h-px flex-1 bg-linear-to-r from-transparent to-shah-gold-500"></div>
@@ -48,7 +51,7 @@ export function Footer() {
         {/* بخش نهایی - کپی‌رایت */}
         <div className="flex flex-col items-center gap-4 text-center">
           <p className="text-[10px] font-bold text-zinc-400 dark:text-zinc-500 uppercase tracking-widest">
-            © ۱۴۰۵ شاهنامه • طراحی برای جاودانگی
+            © قفسه • شاهنامه‌سرا، جهان فردوسی در قفسه کهن
           </p>
         </div>
       </div>

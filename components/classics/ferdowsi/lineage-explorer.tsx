@@ -1,4 +1,5 @@
 "use client";
+import toast from "react-hot-toast";
 
 import Image from "@/components/classics/Image";
 import Link from "next/link";
@@ -396,7 +397,7 @@ export function LineageExplorer({
       pdf.save(`${filename}.pdf`);
     } catch (error) {
       console.error("Lineage export failed", error);
-      window.alert("خروجی گرفتن از تبارنامه انجام نشد. لطفا دوباره تلاش کنید.");
+      toast.error("خروجی گرفتن از تبارنامه انجام نشد. لطفا دوباره تلاش کنید.");
     } finally {
       setIsExporting(false);
     }

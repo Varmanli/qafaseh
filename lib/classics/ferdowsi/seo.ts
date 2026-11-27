@@ -1,7 +1,7 @@
 /**
  * مرکز تنظیمات SEO سایت شاهنامه‌سرا.
  *
- * آدرس پایه برای محیط تولید از `NEXT_PUBLIC_SITE_URL` خوانده می‌شود و در محیط
+ * آدرس پایه از تنظیمات مرکزی SEO قفسه خوانده می‌شود و در محیط
  * توسعه روی localhost بازمی‌گردد. تمام متادیتاها، sitemap و robots از همین
  * مقدار استفاده می‌کنند تا canonical و Open Graph درست ساخته شوند.
  */
@@ -11,12 +11,12 @@ import type { Metadata } from "next";
 import { getSiteOrigin } from "@/lib/seo/site";
 export const SITE_URL = getSiteOrigin();
 
-export const SITE_NAME = "شاهنامه‌سرا";
+export const SITE_NAME = "شاهنامه‌سرا · قفسه کهن";
 
-export const SITE_TITLE = "شاهنامه‌سرا | روایت‌های ماندگار ایران‌زمین";
+export const SITE_TITLE = "شاهنامه‌سرا، جهان فردوسی در قفسه کهن";
 
 export const SITE_DESCRIPTION =
-  "شاهنامه‌سرا؛ آرشیو حماسهٔ ایران: روایت‌ها شخصیت‌ها و تبارنامهٔ شاهنامه فردوسی با روایتی مدرن، تصویرسازی سینمایی و تجربه‌ای تعاملی از اسطوره‌های ایران‌زمین.";
+  "شاهنامه‌سرا، جهان فردوسی در قفسه کهن و بخشی از قفسه؛ آرشیو حماسهٔ ایران: روایت‌ها شخصیت‌ها و تبارنامهٔ شاهنامه فردوسی با روایتی مدرن، تصویرسازی سینمایی و تجربه‌ای تعاملی از اسطوره‌های ایران‌زمین.";
 
 /** تصویر پیش‌فرض Open Graph برای صفحاتی که تصویر اختصاصی ندارند. */
 export const DEFAULT_OG_IMAGE = "/classics/ferdowsi-assets/images/ferdosi-v2.webp";

@@ -1,4 +1,5 @@
 "use client";
+import {useConfirm} from "@/components/common/ConfirmDialog";
 
 import Image from "@/components/classics/Image";
 import Link from "next/link";
@@ -80,6 +81,7 @@ function hasText(value?: string) {
 }
 
 export function StoriesList({ stories: initialStories }: StoriesListProps) {
+  const confirm=useConfirm();
   const [stories, setStories] = useState(initialStories);
   const [query, setQuery] = useState("");
   const [filter, setFilter] = useState<StoryFilter>("all");
@@ -175,7 +177,7 @@ export function StoriesList({ stories: initialStories }: StoriesListProps) {
   }
 
   async function handleDelete(story: Story) {
-    const confirmed = window.confirm(`داستان «${story.title}» حذف شود؟`);
+    const confirmed = await confirm({title:`داستان «${story.title}» حذف شود؟`,description:"این عملیات قابل بازگشت نیست."});
     if (!confirmed) return;
 
     const response = await fetch(`/api/classics/ferdowsi/stories/${story.id}`, {
