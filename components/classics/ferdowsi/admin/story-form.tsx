@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import Image from "@/components/classics/Image";
 import { useRouter } from "next/navigation";
 import { useMemo, useRef, useState } from "react";
 import type { FormEvent, ReactNode } from "react";

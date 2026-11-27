@@ -1,5 +1,6 @@
 "use client";
 
+import {resolveClassicsImage} from "@/lib/classics/ferdowsi/image-fallback";
 import Lightbox from "yet-another-react-lightbox";
 import Fullscreen from "yet-another-react-lightbox/plugins/fullscreen";
 import Zoom from "yet-another-react-lightbox/plugins/zoom";
@@ -22,7 +23,7 @@ export function LightboxViewer({
       open={open}
       close={close}
       index={index}
-      slides={slides}
+      slides={slides.map(slide=>({...slide,src:resolveClassicsImage(slide.src)}))}
       plugins={[Fullscreen, Zoom]}
       carousel={{ finite: true }}
       controller={{ closeOnBackdropClick: true }}

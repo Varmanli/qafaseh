@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import Image from "next/image";
+import Image from "@/components/classics/Image";
 import { FiMenu, FiSearch, FiX, FiChevronLeft } from "react-icons/fi";
 import { ThemeToggle } from "@/components/classics/ferdowsi/theme-toggle";
 

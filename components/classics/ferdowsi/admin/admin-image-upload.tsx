@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/components/classics/Image";
 import { DragEvent, useRef, useState } from "react";
 import { FiImage, FiRefreshCw, FiTrash2, FiUploadCloud } from "react-icons/fi";
 

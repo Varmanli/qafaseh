@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import Image from "@/components/classics/Image";
 import Link from "next/link";
 import { FocusEvent, MouseEvent, ReactNode, useMemo, useState } from "react";
 import parse, {

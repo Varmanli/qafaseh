@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/components/classics/Image";
 
 import { StoryRichText } from "@/components/classics/ferdowsi/story-rich-text";
 import { shouldUseUnoptimizedImage } from "@/lib/classics/ferdowsi/images";

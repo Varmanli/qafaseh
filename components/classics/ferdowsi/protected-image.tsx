@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import Image from "@/components/classics/Image";
 import type { ComponentProps } from "react";
 
 type ProtectedImageProps = ComponentProps<typeof Image>;

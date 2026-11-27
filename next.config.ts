@@ -68,6 +68,10 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   output: "standalone",
+  // Local migration databases, backups and reference clones are never runtime assets.
+  outputFileTracingExcludes: {
+    "/*": ["./.local-upload-metadata/**/*", "./qafaseh-classics-implementation/**/*", "./qafaseh-classics-audit/**/*", "./artifacts/**/*"],
+  },
   cacheMaxMemorySize: 16 * 1024 * 1024,
   outputFileTracingIncludes: {
     "/*": ["./node_modules/@img/sharp-*/lib/**/*"],

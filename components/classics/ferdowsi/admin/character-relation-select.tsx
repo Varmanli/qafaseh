@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import Image from "@/components/classics/Image";
 import { useMemo, useState } from "react";
 import { FiCheck, FiSearch, FiX } from "react-icons/fi";
 

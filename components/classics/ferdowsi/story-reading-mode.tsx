@@ -1,7 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import Image from "next/image";
+import Image from "@/components/classics/Image";
 import { useEffect, useRef, useState } from "react";
 
 import { useSiteChrome } from "@/components/classics/ferdowsi/site-chrome-context";

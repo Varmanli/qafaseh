@@ -1,7 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import Image from "next/image";
+import Image from "@/components/classics/Image";
 import { useState } from "react";
 
 import { shouldUseUnoptimizedImage } from "@/lib/classics/ferdowsi/images";

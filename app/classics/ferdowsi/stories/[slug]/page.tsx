@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import Image from "@/components/classics/Image";
 import { headers } from "next/headers";
 import { after } from "next/server";
 import Link from "next/link";

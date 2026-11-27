@@ -12,6 +12,8 @@ async function check(name,fn){try{await fn();results.push({name,status:"PASS"})}
 try{
  const routes=["/classics","/classics/ferdowsi",...['about','stories','characters','lineage','search','contact'].map(x=>'/classics/ferdowsi/'+x),...source.stories.map(x=>'/classics/ferdowsi/stories/'+encodeURIComponent(x.slug)),...source.characters.map(x=>'/classics/ferdowsi/characters/'+encodeURIComponent(x.slug))];
  for(const route of routes)await check("Render "+route,async()=>{const r=await fetch(base+route);assert.equal(r.status,200);const html=await r.text();assert.ok(html.includes('<html'));assert.ok(!html.includes('NEXT_REDIRECT;replace;/admin/login'));if(route.includes('/ferdowsi')){assert.ok(!/href="\/(?:characters|stories|lineage)(?:[/?"])/.test(html),'legacy unprefixed href');}});
+ await check('Unavailable portrait uses explicit visual fallback',async()=>{const r=await fetch(base+'/classics/ferdowsi/characters/'+encodeURIComponent('کیومرث'));assert.equal(r.status,200);const html=await r.text();assert.ok(html.includes('image-unavailable.svg'));assert.ok(html.includes('تصویر در دسترس نیست'));});
+ await check('Fallback graphic is a stable local SVG',async()=>{const r=await fetch(base+'/classics/ferdowsi-assets/image-unavailable.svg');assert.equal(r.status,200);assert.ok((await r.text()).includes('تصویر در دسترس نیست'));});
  const adminId=crypto.randomUUID(),userId=crypto.randomUUID();
  await pool.query('INSERT INTO "User" (id,name,username,role) VALUES ($1,$2,$3,$4),($5,$6,$7,$8)',[adminId,'Classics QA admin','classics-qa-'+adminId.slice(0,8),'ADMIN',userId,'Classics QA user','classics-qa-'+userId.slice(0,8),'USER']);
  const token=id=>jwt.sign({id,sessionVersion:0},env.JWT_SECRET,{algorithm:'HS256',expiresIn:3600});

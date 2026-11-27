@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/components/classics/Image";
 import Link from "next/link";
 
 import { shouldUseUnoptimizedImage } from "@/lib/classics/ferdowsi/images";

@@ -14,6 +14,7 @@ const commands={
 for(const name of process.argv.slice(2).length?process.argv.slice(2):Object.keys(commands)){
  if(!commands[name])throw Error("Unknown check");
  const result=spawnSync(process.execPath,commands[name],{env,encoding:"utf8",maxBuffer:30000000});
+ if(name==='build'&&result.status===0){const cleanup=spawnSync(process.execPath,['scripts/prune-local-build-artifacts.mjs'],{encoding:'utf8'});if(cleanup.status!==0)throw Error('Build privacy verification failed: '+cleanup.stderr);}
  fs.writeFileSync(`qafaseh-classics-implementation/final-${name}.log`,(result.stdout??"")+(result.stderr??""));
  console.log(JSON.stringify({check:name,status:result.status,tail:((result.stdout??"")+(result.stderr??"")).slice(-700)}));
  if(result.status!==0){process.exitCode=result.status??1;break;}
