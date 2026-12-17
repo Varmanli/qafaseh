@@ -29,7 +29,7 @@ export default async function ReadingListsHub() {
 
   return (
     <PublicShell>
-      <main
+      <div
         dir="rtl"
         className="mx-auto w-full max-w-7xl space-y-9 px-4 py-6 sm:space-y-12 sm:px-6 sm:py-9"
       >
@@ -187,7 +187,7 @@ export default async function ReadingListsHub() {
             کشف کتاب <ArrowLeft aria-hidden="true" className="size-4" />
           </Link>
         </aside>
-      </main>
+      </div>
     </PublicShell>
   );
 }

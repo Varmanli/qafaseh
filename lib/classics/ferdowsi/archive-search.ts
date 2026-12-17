@@ -4,7 +4,7 @@ import type { Story } from "@/types/classics/ferdowsi/story";
 
 export type ArchiveKind = "characters" | "stories";
 export type CharacterSort = "featured" | "newest" | "alphabetic";
-export type StorySort = "newest" | "popular" | "reading-time";
+export type StorySort = "order" | "newest" | "popular" | "reading-time";
 
 export type CharacterArchiveQuery = {
   cursor?: string;
@@ -380,7 +380,7 @@ export function searchCharactersArchive(
     page: paginated.page,
     pageSize,
     relatedResults: rows.slice(0, 4).map(({ character }) => ({
-      href: `/classics/ferdowsi/characters/${character.slug}`,
+      href: `/classics/works/shahnameh/characters/${character.slug}`,
       id: character.id,
       label: character.name,
     })),
@@ -432,6 +432,7 @@ export function searchStoriesArchive(
 
   rows = rows.sort((a, b) => {
     if (queryTerms.length && b.score !== a.score) return b.score - a.score;
+    if (query.sort === "order") return a.story.order - b.story.order || a.story.title.localeCompare(b.story.title, "fa");
     if (query.sort === "reading-time") return storyReadingTime(a.story) - storyReadingTime(b.story);
     if (query.sort === "popular") return b.story.characters.length - a.story.characters.length || a.story.order - b.story.order;
     return new Date(b.story.createdAt).getTime() - new Date(a.story.createdAt).getTime();
@@ -457,7 +458,7 @@ export function searchStoriesArchive(
     page: paginated.page,
     pageSize,
     relatedResults: rows.slice(0, 4).map(({ story }) => ({
-      href: `/classics/ferdowsi/stories/${story.slug}`,
+      href: `/classics/works/shahnameh/stories/${story.slug}`,
       id: story.id,
       label: story.title,
     })),

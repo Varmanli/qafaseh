@@ -11,6 +11,7 @@ import { StoryEndingNavigation } from "@/components/classics/ferdowsi/story-endi
 import { shouldUseUnoptimizedImage } from "@/lib/classics/ferdowsi/images";
 import type { StoryCharacterLinkData } from "@/lib/classics/ferdowsi/story-character-links";
 import type { Story } from "@/types/classics/ferdowsi/story";
+import { FiMaximize2 } from "react-icons/fi";
 
 type StoryReadingModeProps = {
   characters?: StoryCharacterLinkData[];
@@ -24,6 +25,11 @@ const LazyStoryRichText = dynamic(
     import("@/components/classics/ferdowsi/story-rich-text").then(
       (module) => module.StoryRichText,
     ),
+  { ssr: false },
+);
+
+const LazyLightboxViewer = dynamic(
+  () => import("@/components/classics/ferdowsi/lightbox-viewer").then((module) => module.LightboxViewer),
   { ssr: false },
 );
 
@@ -41,6 +47,7 @@ export function StoryReadingMode({
   story,
 }: StoryReadingModeProps) {
   const [isOpen, setIsOpen] = useState(false);
+  const [activeImage, setActiveImage] = useState<{ src: string; alt: string } | null>(null);
   const closeButtonRef = useRef<HTMLButtonElement>(null);
   const { setImmersiveMode } = useSiteChrome();
 
@@ -343,18 +350,23 @@ export function StoryReadingMode({
                     className="character-story text-lg md:text-xl leading-[2.9] text-shah-black-800 dark:text-shah-cream-100/88"
                   />
 
-                  {section.image ? (
-                    <div className="relative mt-8 aspect-video overflow-hidden rounded-2xl border border-shah-gold-500/20 bg-muted shadow-card">
-                      <Image
-                        src={section.image}
-                        alt={section.title}
-                        fill
-                        sizes="(min-width: 1024px) 800px, 100vw"
-                        className="object-cover"
-                        unoptimized={shouldUseUnoptimizedImage(section.image)}
-                      />
-                    </div>
-                  ) : null}
+                  {(() => {
+                    const images = [
+                      ...(section.image ? [{ src: section.image, title: section.imageTitle || "", caption: section.imageCaption }] : []),
+                      ...(["original", "narrative", "summary"] as const).flatMap((kind) => {
+                        const image = section.readingImages?.[kind];
+                        if (!image?.src) return [];
+                        return [{ ...image, title: image.title || "" }];
+                      }),
+                    ];
+                    return images.length ? <div className="mt-8 grid gap-5 sm:grid-cols-2">{images.map((image, imageIndex) => <figure key={`${image.src}-${imageIndex}`}>
+                      <div className="relative aspect-video overflow-hidden rounded-xl bg-muted">
+                        <Image src={image.src} alt={image.caption || image.title || section.title} fill sizes="(min-width: 1024px) 400px, 100vw" className="object-cover" unoptimized={shouldUseUnoptimizedImage(image.src)} />
+                        {image.caption ? <figcaption className="absolute bottom-3 right-3 max-w-[85%] rounded-lg bg-black/60 px-3 py-1.5 text-xs font-bold leading-6 text-white backdrop-blur-sm">{image.caption}</figcaption> : null}
+                        <button type="button" onClick={() => setActiveImage({ src: image.src, alt: image.caption || image.title || section.title })} aria-label={`${image.title || section.title}، نمایش تمام‌صفحه`} className="absolute left-2 top-2 grid size-8 place-items-center rounded-lg bg-black/55 text-white backdrop-blur transition hover:bg-shah-gold-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"><FiMaximize2 aria-hidden className="size-3.5" /></button>
+                      </div>{image.title ? <p className="pt-2 text-sm font-black text-shah-gold-800 dark:text-shah-gold-200">{image.title}</p> : null}
+                    </figure>)}</div> : null;
+                  })()}
                 </section>
               ))}
             </div>
@@ -365,6 +377,7 @@ export function StoryReadingMode({
           </main>
         </div>
       ) : null}
+      {activeImage ? <LazyLightboxViewer open close={() => setActiveImage(null)} slides={[activeImage]} /> : null}
     </>
   );
 }

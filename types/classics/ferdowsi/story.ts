@@ -3,6 +3,9 @@ export type StorySection = {
   title: string;
   content: string;
   image?: string;
+  imageTitle?: string;
+  imageCaption?: string;
+  readingImages?: Partial<Record<"original" | "narrative" | "summary", { src: string; title?: string; caption?: string }>>;
 };
 
 export type StoryCharacterReference = {

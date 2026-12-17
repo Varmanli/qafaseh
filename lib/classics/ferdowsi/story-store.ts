@@ -41,6 +41,9 @@ function normalizeStoryChildren(
       ...(section.image
         ? { image: normalizeStoredAssetUrl(section.image) ?? undefined }
         : {}),
+      ...(section.imageTitle ? { imageTitle: section.imageTitle } : {}),
+      ...(section.imageCaption ? { imageCaption: section.imageCaption } : {}),
+      ...(section.readingImages ? { readingImages: section.readingImages } : {}),
     })),
     characters: characters.map((character) => ({
       name: character.name,
@@ -63,6 +66,9 @@ function normalizeStoryInputChildren(input: StoryInput): StoryChildren {
       ...(section.image
         ? { image: normalizeStoredAssetUrl(section.image) ?? undefined }
         : {}),
+      ...(section.imageTitle ? { imageTitle: section.imageTitle } : {}),
+      ...(section.imageCaption ? { imageCaption: section.imageCaption } : {}),
+      ...(section.readingImages ? { readingImages: section.readingImages } : {}),
     })),
     characters: input.characters.map((character) => ({
       name: character.name,
@@ -117,6 +123,9 @@ async function replaceStoryChildren(storyId: string, input: StoryInput, tx: Stor
         title: section.title,
         content: normalizeHtmlAssetUrls(section.content),
         image: normalizeStoredAssetUrl(section.image),
+        imageTitle: section.imageTitle || null,
+        imageCaption: section.imageCaption || null,
+        readingImages: section.readingImages || null,
         order: index,
       })),
     );

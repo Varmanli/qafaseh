@@ -538,32 +538,119 @@ async function loadPublicBlogPostBySlug(slug: string): Promise<PublicBlogPost | 
   });
 }
 
-/** Deterministic Phase 1 related-content query; never returns the current post. */
-export async function getRelatedPublishedBlogPosts(post: Pick<PublicBlogPost, "id" | "categorySlug">, limit = 3) {
-  if (!post.categorySlug) return [];
+/**
+ * Entity-aware related articles query: prioritizes shared books, shared authors
+ * (e.g. connecting book summaries with author biographies across categories),
+ * shared genres, and same category with circular neighbor ordering so older
+ * articles receive balanced internal links instead of being orphaned.
+ */
+async function loadRelatedPublishedBlogPosts(
+  postId: string,
+  categorySlug: string | null,
+  publishedAtIso: string | null,
+  limit = 4,
+): Promise<PublicBlogPostPreview[]> {
+  const publishedAtDate = publishedAtIso ? new Date(publishedAtIso) : null;
+
+  const scoreExpr = sql<number>`(
+    (case when exists (
+      select 1 from "BlogPostBook" a
+      join "BlogPostBook" b on b.book_id = a.book_id
+      where a.post_id = ${postId} and b.post_id = ${BlogPost.id}
+    ) then 10 else 0 end)
+    + (case when exists (
+      select 1 from "BlogPostAuthor" a
+      join "BlogPostAuthor" b on b.author_id = a.author_id
+      where a.post_id = ${postId} and b.post_id = ${BlogPost.id}
+    ) then 8 else 0 end)
+    + (case when exists (
+      select 1 from "BlogPostGenre" a
+      join "BlogPostGenre" b on b.genre_id = a.genre_id
+      where a.post_id = ${postId} and b.post_id = ${BlogPost.id}
+    ) then 4 else 0 end)
+    + ${categorySlug ? sql`(case when ${BlogCategory.slug} = ${categorySlug} then 2 else 0 end)` : sql`0`}
+  )`;
+
+  const isOlderNeighborExpr = publishedAtDate
+    ? sql<number>`(case when ${BlogPost.publishedAt} < ${publishedAtDate} then 1 else 0 end)`
+    : sql<number>`0`;
+
   const rows = await db
     .select({
-      id: BlogPost.id, slug: BlogPost.slug, title: BlogPost.title, excerpt: BlogPost.excerpt,
-      bannerImage: BlogPost.bannerImage, publishedAt: BlogPost.publishedAt, readingTime: BlogPost.readingTime,
-      authorName: User.name, categoryName: BlogCategory.name, categorySlug: BlogCategory.slug,
+      id: BlogPost.id,
+      slug: BlogPost.slug,
+      title: BlogPost.title,
+      excerpt: BlogPost.excerpt,
+      bannerImage: BlogPost.bannerImage,
+      publishedAt: BlogPost.publishedAt,
+      readingTime: BlogPost.readingTime,
+      authorName: User.name,
+      categoryName: BlogCategory.name,
+      categorySlug: BlogCategory.slug,
     })
     .from(BlogPost)
     .leftJoin(User, eq(BlogPost.createdById, User.id))
     .leftJoin(BlogCategory, eq(BlogPost.categoryId, BlogCategory.id))
-    .where(and(eq(BlogPost.status, "PUBLISHED"), eq(BlogCategory.slug, post.categorySlug), sql`${BlogPost.id} <> ${post.id}`, sql`${BlogPost.publishedAt} is not null`))
-    .orderBy(desc(BlogPost.publishedAt), desc(BlogPost.createdAt))
+    .where(
+      and(
+        eq(BlogPost.status, "PUBLISHED"),
+        sql`${BlogPost.id} <> ${postId}`,
+        sql`${BlogPost.publishedAt} is not null`,
+      ),
+    )
+    .orderBy(
+      desc(scoreExpr),
+      desc(isOlderNeighborExpr),
+      desc(BlogPost.publishedAt),
+      desc(BlogPost.createdAt),
+    )
     .limit(limit);
-  return rows.filter((row): row is PublicBlogPostPreview => Boolean(row.publishedAt)).map(normalizeBlogBanner);
+
+  return rows
+    .filter((row): row is PublicBlogPostPreview => Boolean(row.publishedAt))
+    .map(normalizeBlogBanner);
 }
 
-export async function getMagazineRelatedEntities(post: Pick<PublicBlogPost, "id" | "content">): Promise<MagazineRelatedEntities> {
+const cachedRelatedPublishedBlogPosts = cachePublicData(
+  loadRelatedPublishedBlogPosts,
+  "lib/blog/service.ts:getRelatedPublishedBlogPosts",
+  300,
+);
+
+export async function getRelatedPublishedBlogPosts(
+  post: Pick<PublicBlogPost, "id" | "categorySlug"> & { publishedAt?: Date | null },
+  limit = 4,
+): Promise<PublicBlogPostPreview[]> {
+  const rows = await cachedRelatedPublishedBlogPosts(
+    post.id,
+    post.categorySlug ?? null,
+    post.publishedAt ? post.publishedAt.toISOString() : null,
+    limit,
+  );
+  return rows.map((row) => ({ ...row, publishedAt: new Date(row.publishedAt) }));
+}
+
+async function loadMagazineRelatedEntities(
+  postId: string,
+  embedBookIds: string[],
+): Promise<MagazineRelatedEntities> {
   const [manualBooks, authors, genres] = await Promise.all([
-    db.select({ id: BlogPostBook.bookId }).from(BlogPostBook).where(eq(BlogPostBook.postId, post.id)),
-    db.select({ id: ReferenceItem.id, name: ReferenceItem.name, slug: ReferenceItem.slug, coverImage: ReferenceItem.coverImage }).from(BlogPostAuthor).innerJoin(ReferenceItem, eq(BlogPostAuthor.authorId, ReferenceItem.id)).where(and(eq(BlogPostAuthor.postId, post.id), arrayContains(ReferenceItem.roles, ["AUTHOR"]), isNull(ReferenceItem.canonicalReferenceId), eq(ReferenceItem.status, "APPROVED"), isNotNull(ReferenceItem.slug))),
-    db.select({ id: ReferenceItem.id, name: ReferenceItem.name, slug: ReferenceItem.slug }).from(BlogPostGenre).innerJoin(ReferenceItem, eq(BlogPostGenre.genreId, ReferenceItem.id)).where(and(eq(BlogPostGenre.postId, post.id), eq(ReferenceItem.type, "GENRE"), eq(ReferenceItem.status, "APPROVED"), isNotNull(ReferenceItem.slug))),
+    db.select({ id: BlogPostBook.bookId }).from(BlogPostBook).where(eq(BlogPostBook.postId, postId)),
+    db.select({ id: ReferenceItem.id, name: ReferenceItem.name, slug: ReferenceItem.slug, coverImage: ReferenceItem.coverImage }).from(BlogPostAuthor).innerJoin(ReferenceItem, eq(BlogPostAuthor.authorId, ReferenceItem.id)).where(and(eq(BlogPostAuthor.postId, postId), arrayContains(ReferenceItem.roles, ["AUTHOR"]), isNull(ReferenceItem.canonicalReferenceId), eq(ReferenceItem.status, "APPROVED"), isNotNull(ReferenceItem.slug))),
+    db.select({ id: ReferenceItem.id, name: ReferenceItem.name, slug: ReferenceItem.slug }).from(BlogPostGenre).innerJoin(ReferenceItem, eq(BlogPostGenre.genreId, ReferenceItem.id)).where(and(eq(BlogPostGenre.postId, postId), eq(ReferenceItem.type, "GENRE"), eq(ReferenceItem.status, "APPROVED"), isNotNull(ReferenceItem.slug))),
   ]);
-  const booksById = await resolveBlogBookEmbeds([...manualBooks.map((row) => row.id), ...extractBlogBookEmbedIds(post.content)]);
+  const booksById = await resolveBlogBookEmbeds([...manualBooks.map((row) => row.id), ...embedBookIds]);
   return { books: [...booksById.values()], authors: authors.map((row) => ({ ...row, slug: row.slug! })), genres: genres.map((row) => ({ ...row, slug: row.slug! })) };
+}
+
+const cachedMagazineRelatedEntities = cachePublicData(
+  loadMagazineRelatedEntities,
+  "lib/blog/service.ts:getMagazineRelatedEntities",
+  300,
+);
+
+export async function getMagazineRelatedEntities(post: Pick<PublicBlogPost, "id" | "content">): Promise<MagazineRelatedEntities> {
+  return cachedMagazineRelatedEntities(post.id, extractBlogBookEmbedIds(post.content));
 }
 
 async function listPublishedMagazineArticlesByRelation(where: ReturnType<typeof and> | undefined, limit: number) {
@@ -571,17 +658,97 @@ async function listPublishedMagazineArticlesByRelation(where: ReturnType<typeof 
   return rows.filter((row): row is PublicBlogPostPreview => Boolean(row.publishedAt)).map(normalizeBlogBanner);
 }
 
-export function getMagazineArticlesForBook(bookId: string, limit = 4) {
-  // Embed references are computed from canonical article content, so legacy embeds work immediately.
-  return listPublishedMagazineArticlesByRelation(or(sql`exists (select 1 from "BlogPostBook" edge where edge.post_id = ${BlogPost.id} and edge.book_id = ${bookId})`, sql`${BlogPost.content} ilike ${`%data-blog-book-id="${bookId}"%`}`), limit);
+const cachedMagazineArticlesForBook = cachePublicData(
+  (bookId: string, limit: number) =>
+    listPublishedMagazineArticlesByRelation(
+      or(
+        sql`exists (select 1 from "BlogPostBook" edge where edge.post_id = ${BlogPost.id} and edge.book_id = ${bookId})`,
+        sql`${BlogPost.content} ilike ${`%data-blog-book-id="${bookId}"%`}`,
+      ),
+      limit,
+    ),
+  "lib/blog/service.ts:getMagazineArticlesForBook",
+  300,
+);
+
+export async function getMagazineArticlesForBook(bookId: string, limit = 4) {
+  const rows = await cachedMagazineArticlesForBook(bookId, limit);
+  return rows.map((row) => ({ ...row, publishedAt: new Date(row.publishedAt) }));
 }
 
-export function getMagazineArticlesForAuthor(authorId: string, limit = 4) {
-  return listPublishedMagazineArticlesByRelation(sql`exists (select 1 from "BlogPostAuthor" edge where edge.post_id = ${BlogPost.id} and edge.author_id = ${authorId})`, limit);
+const cachedMagazineArticlesForAuthor = cachePublicData(
+  (authorId: string, limit: number) =>
+    listPublishedMagazineArticlesByRelation(
+      sql`exists (select 1 from "BlogPostAuthor" edge where edge.post_id = ${BlogPost.id} and edge.author_id = ${authorId})`,
+      limit,
+    ),
+  "lib/blog/service.ts:getMagazineArticlesForAuthor",
+  300,
+);
+
+export async function getMagazineArticlesForAuthor(authorId: string, limit = 6) {
+  const rows = await cachedMagazineArticlesForAuthor(authorId, limit);
+  return rows.map((row) => ({ ...row, publishedAt: new Date(row.publishedAt) }));
 }
 
-export function getMagazineArticlesForGenre(genreId: string, limit = 4) {
-  return listPublishedMagazineArticlesByRelation(sql`exists (select 1 from "BlogPostGenre" edge where edge.post_id = ${BlogPost.id} and edge.genre_id = ${genreId})`, limit);
+const cachedMagazineArticlesForGenre = cachePublicData(
+  (genreId: string, limit: number) =>
+    listPublishedMagazineArticlesByRelation(
+      sql`exists (select 1 from "BlogPostGenre" edge where edge.post_id = ${BlogPost.id} and edge.genre_id = ${genreId})`,
+      limit,
+    ),
+  "lib/blog/service.ts:getMagazineArticlesForGenre",
+  300,
+);
+
+export async function getMagazineArticlesForGenre(genreId: string, limit = 6) {
+  const rows = await cachedMagazineArticlesForGenre(genreId, limit);
+  return rows.map((row) => ({ ...row, publishedAt: new Date(row.publishedAt) }));
+}
+
+const cachedMagazineArticlesForCountry = cachePublicData(
+  (countryId: string, countryName: string, countrySlug: string, limit: number) =>
+    listPublishedMagazineArticlesByRelation(
+      or(
+        sql`exists (
+          select 1 from "BlogPostAuthor" edge
+          join "ReferenceItem" ref on ref.id = edge.author_id
+          where edge.post_id = ${BlogPost.id}
+            and ref.country_id = ${countryId}
+        )`,
+        sql`exists (
+          select 1 from "BlogPostBook" edge
+          join "CatalogBook" cb on cb.id = edge.book_id
+          where edge.post_id = ${BlogPost.id}
+            and cb.country = ${countryName}
+        )`,
+        and(
+          eq(BlogCategory.slug, "اطلس-ادبیات"),
+          or(
+            sql`${BlogPost.slug} = ${countrySlug}`,
+            sql`${BlogPost.slug} like ${`${countrySlug}-%`}`,
+          ),
+        ),
+      ),
+      limit,
+    ),
+  "lib/blog/service.ts:getMagazineArticlesForCountry",
+  300,
+);
+
+export async function getMagazineArticlesForCountry(
+  countryId: string,
+  countryName: string,
+  countrySlug: string,
+  limit = 6,
+) {
+  const rows = await cachedMagazineArticlesForCountry(
+    countryId,
+    countryName,
+    countrySlug,
+    limit,
+  );
+  return rows.map((row) => ({ ...row, publishedAt: new Date(row.publishedAt) }));
 }
 
 // ---------------- دسته‌بندی‌های بلاگ ----------------

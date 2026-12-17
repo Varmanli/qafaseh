@@ -1,6 +1,13 @@
+import type { Metadata } from "next";
 import StaticContentPage from "@/components/layout/StaticContentPage";
 
 export const dynamic = "force-dynamic";
+
+export const metadata: Metadata = {
+  title: "اکسپلور و کشف کتاب | قفسه",
+  description: "کشف کتاب‌ها، مسیرهای خواندن و نقل‌قول‌های عمومی در قفسه.",
+  alternates: { canonical: "/explore" },
+};
 
 export default function ExplorePage() {
   return (

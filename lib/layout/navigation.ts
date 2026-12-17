@@ -11,6 +11,7 @@ export const DEFAULT_HEADER_MENU: NavLinkItem[] = [
   { label: "کتاب‌ها", href: "/books" },
   { label: "کشف کتاب", href: "/discover" },
   { label: "مسیرهای مطالعه", href: "/lists" },
+  { label: "قفسه کهن", href: "/classics" },
   { label: "مجله قفسه", href: "/blog" },
 ];
 
@@ -18,6 +19,7 @@ export const DEFAULT_FOOTER_MENU: NavLinkItem[] = [
   { label: "صفحه اصلی", href: "/" },
   { label: "کتاب‌ها", href: "/books" },
   { label: "نویسنده‌ها", href: "/authors" },
+  { label: "قفسه کهن", href: "/classics" },
   { label: "مجله قفسه", href: "/blog" },
   { label: "درباره قفسه", href: "/about" },
   { label: "تماس با ما", href: "/contact" },

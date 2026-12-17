@@ -1,0 +1,382 @@
+/* ==========================================================================
+   Ghafaseh Classical Literature (قفسه کهن) — Refined Editorial Design System
+   Scoped to .classical-root so main Ghafaseh and /classics/ferdowsi remain
+   completely unaffected.
+   ========================================================================== */
+
+.classical-root {
+  /* Typography & geometry */
+  --kohan-font: var(--font-classics, "Vazir", Tahoma, Arial, sans-serif);
+  --kohan-radius-xs: 0.25rem;
+  --kohan-radius-sm: 0.5rem;
+  --kohan-radius-md: 0.75rem;
+  --kohan-radius-lg: 1rem;
+
+  /* Editorial spacing scale */
+  --kohan-section-y: clamp(3.5rem, 6.5vw, 5.75rem);
+  --kohan-container-max: 84rem;
+
+  /* Default category accent (burgundy & muted antique gold) */
+  --kohan-cat-accent: #8a2937;
+  --kohan-cat-secondary: #a2792c;
+  --kohan-cat-soft: rgba(138, 41, 55, 0.08);
+  --kohan-cat-border: rgba(138, 41, 55, 0.26);
+
+  /* Light theme — refined gallery limestone, ivory paper & charcoal ink */
+  --kohan-bg: #f5f3ed;
+  --kohan-bg-elevated: #faf9f5;
+  --kohan-surface: #ffffff;
+  --kohan-surface-muted: #ebe7de;
+  --kohan-surface-subtle: #f1eee7;
+
+  --kohan-ink: #16181d;
+  --kohan-ink-secondary: #434650;
+  --kohan-ink-muted: #676a75;
+
+  --kohan-border: rgba(22, 24, 29, 0.1);
+  --kohan-border-strong: rgba(22, 24, 29, 0.2);
+  --kohan-border-ornament: rgba(150, 109, 38, 0.34);
+
+  --kohan-gold: #946b24;
+  --kohan-gold-soft: rgba(148, 107, 36, 0.1);
+  --kohan-ring: #946b24;
+
+  /* Status tokens (light) */
+  --kohan-status-available-bg: rgba(24, 106, 77, 0.11);
+  --kohan-status-available-fg: #145840;
+  --kohan-status-available-border: rgba(24, 106, 77, 0.28);
+
+  --kohan-status-progress-bg: rgba(148, 107, 36, 0.12);
+  --kohan-status-progress-fg: #755110;
+  --kohan-status-progress-border: rgba(148, 107, 36, 0.32);
+
+  --kohan-status-upcoming-bg: rgba(67, 70, 80, 0.08);
+  --kohan-status-upcoming-fg: #434650;
+  --kohan-status-upcoming-border: rgba(67, 70, 80, 0.2);
+
+  --kohan-status-planned-bg: rgba(67, 70, 80, 0.05);
+  --kohan-status-planned-fg: #676a75;
+  --kohan-status-planned-border: rgba(67, 70, 80, 0.15);
+
+  background-color: var(--kohan-bg);
+  color: var(--kohan-ink);
+  font-family: var(--kohan-font);
+  color-scheme: light;
+}
+
+.classical-root[data-theme="dark"] {
+  /* Dark theme — deep obsidian charcoal, layered graphite & warm ivory */
+  --kohan-bg: #0e1013;
+  --kohan-bg-elevated: #14171c;
+  --kohan-surface: #191d23;
+  --kohan-surface-muted: #222730;
+  --kohan-surface-subtle: #12151a;
+
+  --kohan-ink: #f3efe6;
+  --kohan-ink-secondary: #c5c1b8;
+  --kohan-ink-muted: #8f929b;
+
+  --kohan-border: rgba(243, 239, 230, 0.1);
+  --kohan-border-strong: rgba(243, 239, 230, 0.2);
+  --kohan-border-ornament: rgba(207, 166, 87, 0.32);
+
+  --kohan-gold: #cfa657;
+  --kohan-gold-soft: rgba(207, 166, 87, 0.13);
+  --kohan-ring: #cfa657;
+
+  /* Status tokens (dark) */
+  --kohan-status-available-bg: rgba(66, 168, 128, 0.16);
+  --kohan-status-available-fg: #8fd8ba;
+  --kohan-status-available-border: rgba(66, 168, 128, 0.34);
+
+  --kohan-status-progress-bg: rgba(207, 166, 87, 0.15);
+  --kohan-status-progress-fg: #e5c47c;
+  --kohan-status-progress-border: rgba(207, 166, 87, 0.34);
+
+  --kohan-status-upcoming-bg: rgba(243, 239, 230, 0.08);
+  --kohan-status-upcoming-fg: #c5c1b8;
+  --kohan-status-upcoming-border: rgba(243, 239, 230, 0.18);
+
+  --kohan-status-planned-bg: rgba(243, 239, 230, 0.05);
+  --kohan-status-planned-fg: #8f929b;
+  --kohan-status-planned-border: rgba(243, 239, 230, 0.13);
+
+  color-scheme: dark;
+}
+
+/* ==========================================================================
+   Category Accent Tokens (Light & Dark)
+   ========================================================================== */
+
+/* 1. حماسه و اسطوره — burgundy & antique gold */
+.classical-root [data-category="epic-mythology"],
+.classical-root[data-category="epic-mythology"] {
+  --kohan-cat-accent: #822432;
+  --kohan-cat-secondary: #a67a29;
+  --kohan-cat-soft: rgba(130, 36, 50, 0.09);
+  --kohan-cat-border: rgba(130, 36, 50, 0.28);
+}
+.classical-root[data-theme="dark"] [data-category="epic-mythology"],
+.classical-root[data-theme="dark"][data-category="epic-mythology"] {
+  --kohan-cat-accent: #db717f;
+  --kohan-cat-secondary: #deb45d;
+  --kohan-cat-soft: rgba(219, 113, 127, 0.14);
+  --kohan-cat-border: rgba(219, 113, 127, 0.32);
+}
+
+/* 2. عرفان و معنویت — turquoise & deep lapis */
+.classical-root [data-category="mysticism"],
+.classical-root[data-category="mysticism"] {
+  --kohan-cat-accent: #167075;
+  --kohan-cat-secondary: #1e3d66;
+  --kohan-cat-soft: rgba(22, 112, 117, 0.09);
+  --kohan-cat-border: rgba(22, 112, 117, 0.28);
+}
+.classical-root[data-theme="dark"] [data-category="mysticism"],
+.classical-root[data-theme="dark"][data-category="mysticism"] {
+  --kohan-cat-accent: #56bfc3;
+  --kohan-cat-secondary: #82addf;
+  --kohan-cat-soft: rgba(86, 191, 195, 0.14);
+  --kohan-cat-border: rgba(86, 191, 195, 0.32);
+}
+
+/* 3. حکمت و اخلاق — olive green & warm ochre */
+.classical-root [data-category="wisdom-ethics"],
+.classical-root[data-category="wisdom-ethics"] {
+  --kohan-cat-accent: #4b6537;
+  --kohan-cat-secondary: #987b3f;
+  --kohan-cat-soft: rgba(75, 101, 55, 0.09);
+  --kohan-cat-border: rgba(75, 101, 55, 0.28);
+}
+.classical-root[data-theme="dark"] [data-category="wisdom-ethics"],
+.classical-root[data-theme="dark"][data-category="wisdom-ethics"] {
+  --kohan-cat-accent: #98ba7a;
+  --kohan-cat-secondary: #cfb577;
+  --kohan-cat-soft: rgba(152, 186, 122, 0.14);
+  --kohan-cat-border: rgba(152, 186, 122, 0.32);
+}
+
+/* 4. عشق و عاشقانه‌ها — muted rose & plum */
+.classical-root [data-category="romance"],
+.classical-root[data-category="romance"] {
+  --kohan-cat-accent: #95435d;
+  --kohan-cat-secondary: #633c6b;
+  --kohan-cat-soft: rgba(149, 67, 93, 0.09);
+  --kohan-cat-border: rgba(149, 67, 93, 0.28);
+}
+.classical-root[data-theme="dark"] [data-category="romance"],
+.classical-root[data-theme="dark"][data-category="romance"] {
+  --kohan-cat-accent: #dc87a1;
+  --kohan-cat-secondary: #ba8ec4;
+  --kohan-cat-soft: rgba(220, 135, 161, 0.14);
+  --kohan-cat-border: rgba(220, 135, 161, 0.32);
+}
+
+/* 5. شعر و غزل — indigo & violet */
+.classical-root [data-category="poetry"],
+.classical-root[data-category="poetry"] {
+  --kohan-cat-accent: #3b4687;
+  --kohan-cat-secondary: #6f4c93;
+  --kohan-cat-soft: rgba(59, 70, 135, 0.09);
+  --kohan-cat-border: rgba(59, 70, 135, 0.28);
+}
+.classical-root[data-theme="dark"] [data-category="poetry"],
+.classical-root[data-theme="dark"][data-category="poetry"] {
+  --kohan-cat-accent: #939fe6;
+  --kohan-cat-secondary: #bc98e0;
+  --kohan-cat-soft: rgba(147, 159, 230, 0.14);
+  --kohan-cat-border: rgba(147, 159, 230, 0.32);
+}
+
+/* 6. تاریخ و سفرنامه — bronze & warm earth */
+.classical-root [data-category="history-travel"],
+.classical-root[data-category="history-travel"] {
+  --kohan-cat-accent: #885428;
+  --kohan-cat-secondary: #a6643d;
+  --kohan-cat-soft: rgba(136, 84, 40, 0.09);
+  --kohan-cat-border: rgba(136, 84, 40, 0.28);
+}
+.classical-root[data-theme="dark"] [data-category="history-travel"],
+.classical-root[data-theme="dark"][data-category="history-travel"] {
+  --kohan-cat-accent: #d8a06d;
+  --kohan-cat-secondary: #dd9f78;
+  --kohan-cat-soft: rgba(216, 160, 109, 0.14);
+  --kohan-cat-border: rgba(216, 160, 109, 0.32);
+}
+
+/* 7. قصه و افسانه — deep blue & amber */
+.classical-root [data-category="tales-legends"],
+.classical-root[data-category="tales-legends"] {
+  --kohan-cat-accent: #224a7a;
+  --kohan-cat-secondary: #b8741d;
+  --kohan-cat-soft: rgba(34, 74, 122, 0.09);
+  --kohan-cat-border: rgba(34, 74, 122, 0.28);
+}
+.classical-root[data-theme="dark"] [data-category="tales-legends"],
+.classical-root[data-theme="dark"][data-category="tales-legends"] {
+  --kohan-cat-accent: #7eabe0;
+  --kohan-cat-secondary: #e5ab56;
+  --kohan-cat-soft: rgba(126, 171, 224, 0.14);
+  --kohan-cat-border: rgba(126, 171, 224, 0.32);
+}
+
+/* 8. اندیشه و سیاست — slate & muted gold */
+.classical-root [data-category="philosophy-politics"],
+.classical-root[data-category="philosophy-politics"] {
+  --kohan-cat-accent: #43556a;
+  --kohan-cat-secondary: #9c7f3d;
+  --kohan-cat-soft: rgba(67, 85, 106, 0.09);
+  --kohan-cat-border: rgba(67, 85, 106, 0.28);
+}
+.classical-root[data-theme="dark"] [data-category="philosophy-politics"],
+.classical-root[data-theme="dark"][data-category="philosophy-politics"] {
+  --kohan-cat-accent: #9db4cc;
+  --kohan-cat-secondary: #d4b872;
+  --kohan-cat-soft: rgba(157, 180, 204, 0.14);
+  --kohan-cat-border: rgba(157, 180, 204, 0.32);
+}
+
+/* ==========================================================================
+   Editorial Surfaces, Containers & Typography Helpers
+   ========================================================================== */
+
+.classical-root ::selection {
+  background-color: var(--kohan-gold-soft);
+  color: var(--kohan-ink);
+}
+
+.classical-root :where(a, button, input, select):focus-visible {
+  outline: 2px solid var(--kohan-ring);
+  outline-offset: 2px;
+}
+
+.kohan-container {
+  width: 100%;
+  max-width: var(--kohan-container-max);
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+@media (min-width: 640px) {
+  .kohan-container {
+    padding-inline: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .kohan-container {
+    padding-inline: 2.25rem;
+  }
+}
+
+.kohan-section {
+  padding-block: var(--kohan-section-y);
+}
+
+.kohan-surface {
+  background-color: var(--kohan-surface);
+  border: 1px solid var(--kohan-border);
+}
+
+.kohan-surface-interactive {
+  background-color: var(--kohan-surface);
+  border: 1px solid var(--kohan-border);
+  transition:
+    border-color 200ms ease,
+    background-color 200ms ease;
+}
+
+.kohan-surface-interactive:hover {
+  border-color: var(--kohan-cat-border);
+}
+
+.kohan-editorial-scrim {
+  background: linear-gradient(
+    to top,
+    rgba(11, 13, 16, 0.92) 0%,
+    rgba(11, 13, 16, 0.52) 48%,
+    rgba(11, 13, 16, 0.12) 100%
+  );
+}
+
+.kohan-hero-scrim {
+  background: linear-gradient(
+    to left,
+    rgba(11, 13, 16, 0.92) 0%,
+    rgba(11, 13, 16, 0.72) 42%,
+    rgba(11, 13, 16, 0.28) 76%,
+    rgba(11, 13, 16, 0.14) 100%
+  );
+}
+
+@media (max-width: 1023px) {
+  .kohan-hero-scrim {
+    background: linear-gradient(
+      to top,
+      rgba(11, 13, 16, 0.94) 0%,
+      rgba(11, 13, 16, 0.72) 55%,
+      rgba(11, 13, 16, 0.25) 100%
+    );
+  }
+}
+
+.kohan-scroll-x {
+  scrollbar-width: none;
+}
+.kohan-scroll-x::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .classical-root *,
+  .classical-root *::before,
+  .classical-root *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Original literary text: source pairing survives mobile wrapping. */
+.reading-layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:2rem;align-items:start;margin-top:2rem}
+.original-contents ul{padding-inline-start:1rem}.original-contents li{margin-block:.7rem}.original-contents a[aria-current=page]{color:var(--kohan-gold);font-weight:800}
+.reading-toc{max-height:75vh;overflow:auto;border:1px solid var(--kohan-border);padding:1rem}.reading-toc summary,.reading-settings summary{cursor:pointer;padding:.5rem}
+.original-reader{background:var(--kohan-surface);color:var(--kohan-ink);padding:clamp(12px,3vw,40px);border:1px solid var(--kohan-border)}
+.original-reader[data-reading-theme=paper]{background:#f4ecd9;color:#352b20}.original-reader[data-reading-theme=light]{background:#fff;color:#222}.original-reader[data-reading-theme=dark]{background:#191b20;color:#eee8dc}
+.reading-controls{display:flex;flex-wrap:wrap;gap:1rem;padding-block:1rem;font-size:14px}.reading-controls label{display:flex;align-items:center;gap:.5rem}.reading-controls select{background:inherit;color:inherit;border:1px solid currentColor;padding:.4rem}
+.reading-text{margin:2rem auto;overflow-wrap:anywhere}.original-block{position:relative;padding-block:1rem;scroll-margin-top:6rem;border-bottom:1px solid color-mix(in srgb,currentColor 10%,transparent)}.original-block:target{background:color-mix(in srgb,#cfa657 20%,transparent)}
+.hemistich-pair{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;text-align:center;white-space:pre-wrap}.original-block p{white-space:pre-wrap}.verse-number{display:block;font-size:11px;line-height:1.5;opacity:.65}.original-reader[data-numbers=false] .verse-number{position:absolute;width:1px;height:1px;overflow:hidden}.original-reader[data-numbers=false] .verse-number:focus{position:static;width:auto;height:auto}
+.reading-pagination{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;padding-block:1.5rem}.reading-pagination a{text-decoration:underline}.reading-source{border-top:1px solid var(--kohan-border);padding-top:2rem;font-size:13px;line-height:2.2;overflow-wrap:anywhere}
+@media(max-width:1100px){.reading-layout{grid-template-columns:1fr}.reading-toc{max-height:45vh}.hemistich-pair{gap:1rem}}
+@media(max-width:640px){.hemistich-pair{grid-template-columns:1fr;gap:.25rem}.reading-text{margin-block:1rem}.reading-controls{flex-direction:column}}
+.mobile-reading-contents{display:none}.mobile-reading-contents dialog{inset:0 auto 0 0;margin:0;height:100dvh;max-height:100dvh;width:min(90vw,400px);background:var(--kohan-surface);color:var(--kohan-ink);padding:1rem;border:1px solid var(--kohan-border)}.mobile-reading-contents dialog::backdrop{background:#0008}
+@media(max-width:1100px){.mobile-reading-contents{display:block;margin-block:1rem}.desktop-reading-contents{display:none}}
+
+@media (max-width: 639px) {
+  .classical-header-actions { gap: 6px; }
+  .classical-header-actions > div > div > [role="menu"] {
+    position: fixed;
+    top: 68px;
+    left: 12px;
+    max-height: calc(100dvh - 84px);
+    overflow-y: auto;
+  }
+}
+
+.classical-bottom-nav { display: none; }
+@media (max-width: 1279px) {
+  .classical-root { padding-bottom: calc(100px + env(safe-area-inset-bottom, 0px)); }
+  .classical-bottom-nav { display: block; position: fixed; inset-inline: 0; bottom: 0; z-index: 50; padding: 0 12px max(12px, env(safe-area-inset-bottom)); }
+  .classical-bottom-nav > div { display: flex; max-width: 448px; margin-inline: auto; padding: 6px; border: 1px solid var(--kohan-border); border-radius: 27px; background: color-mix(in srgb, var(--kohan-bg) 88%, transparent); backdrop-filter: blur(24px); box-shadow: 0 -8px 40px #0000000d, 0 12px 40px #0000001a; }
+  .classical-bottom-nav a { position: relative; display: flex; flex: 1; min-width: 0; min-height: 66px; flex-direction: column; align-items: center; justify-content: center; gap: 4px; border-radius: 20px; color: var(--kohan-ink-muted); font-size: 10px; line-height: 1.5; white-space: nowrap; transition: color .2s, background .2s; }
+  .classical-bottom-icon { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 12px; }
+  .classical-bottom-nav a[aria-current="page"] { color: var(--kohan-gold); background: var(--kohan-gold-soft); font-weight: 700; }
+  .classical-bottom-nav a[aria-current="page"]::before { content: ""; position: absolute; top: 0; width: 28px; height: 3px; border-radius: 3px; background: var(--kohan-gold); }
+  .classical-bottom-nav a[aria-current="page"] .classical-bottom-icon { background: var(--kohan-gold-soft); }
+  .classical-bottom-nav a:hover { color: var(--kohan-gold); }
+}
+
+/* Poetry follows the classics site font unless the reader chooses an override. */
+.classical-root{--poem-font:var(--font-classics,"Vazir",Tahoma,sans-serif)}
+.classical-root :is(.hemistich-pair,.original-block.hemistich>p,.original-result-text.is-verse,.original-result-text.is-hemistich,.classics-poetry,.story-article-quote){font-family:var(--reader-poem-font,var(--poem-font))}

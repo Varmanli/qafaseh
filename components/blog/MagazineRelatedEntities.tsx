@@ -54,7 +54,7 @@ export default function MagazineRelatedEntities({
                 >
                   <BookCoverImage
                     src={book.coverImage}
-                    alt=""
+                    alt={`جلد کتاب ${book.title}`}
                     fill
                     sizes="64px"
                     className="object-cover"
@@ -91,7 +91,7 @@ export default function MagazineRelatedEntities({
           {entities.authors.map((author) => (
             <Link
               key={author.id}
-              href={`/authors/${author.slug}`}
+              href={`/authors/${encodeURIComponent(author.slug)}`}
               className="
             rounded-full
             border
@@ -111,7 +111,7 @@ export default function MagazineRelatedEntities({
           {entities.genres.map((genre) => (
             <Link
               key={genre.id}
-              href={`/genres/${genre.slug}`}
+              href={`/genres/${encodeURIComponent(genre.slug)}`}
               className="
             rounded-full
             bg-primary/10

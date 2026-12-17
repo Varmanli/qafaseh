@@ -49,7 +49,7 @@ export function StoryEndingNavigation({
         </div>
 
         <Link
-          href="/classics/ferdowsi/stories"
+          href="/classics/works/shahnameh/stories"
           className={`inline-flex h-12 shrink-0 items-center justify-center rounded-2xl border px-5 text-sm font-black transition-all duration-300 hover:-translate-y-0.5 hover:bg-shah-gold-500 hover:text-white hover:shadow-[0_14px_35px_rgba(212,175,55,0.20)] ${
             isDark
               ? "border-shah-gold-500/25 text-shah-gold-100 hover:text-black"
@@ -92,7 +92,7 @@ function StoryNavCard({
 }) {
   return (
     <Link
-      href={`/classics/ferdowsi/stories/${encodeURIComponent(story.slug)}`}
+      href={`/classics/works/shahnameh/stories/${encodeURIComponent(story.slug)}`}
       className={`group rounded-3xl border p-5 transition hover:-translate-y-1 hover:border-shah-gold-500/40 ${
         dark
           ? "border-white/10 bg-black/18"

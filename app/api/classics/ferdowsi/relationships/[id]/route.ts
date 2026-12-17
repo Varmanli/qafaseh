@@ -1,3 +1,4 @@
+import { publicClassicsError } from "@/lib/classics/request";
 import { readJsonBody, RequestError } from "@/lib/classics/request";
 import { requireAdminRequest } from "@/lib/classics/ferdowsi/admin-auth";
 import { readCharacters } from "@/lib/classics/ferdowsi/character-store";
@@ -107,7 +108,7 @@ export async function PUT(request: Request, context: RouteContext) {
     return Response.json(
       {
         message:
-          error instanceof Error ? error.message : "خطای ناشناخته رخ داد.",
+          publicClassicsError(error),
       },
       { status: error instanceof RequestError ? error.status : 500 },
     );
@@ -130,7 +131,7 @@ export async function DELETE(request: Request, context: RouteContext) {
     return Response.json(
       {
         message:
-          error instanceof Error ? error.message : "خطای ناشناخته رخ داد.",
+          publicClassicsError(error),
       },
       { status: error instanceof RequestError ? error.status : 500 },
     );

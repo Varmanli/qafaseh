@@ -172,7 +172,7 @@ function parseStoryHtml(html: string): ReactNode {
 
         return (
           <Link
-            href={`/classics/ferdowsi/characters/${encodeURIComponent(slug)}`}
+            href={`/classics/works/shahnameh/characters/${encodeURIComponent(slug)}`}
             data-story-character={slug}
             className={className}
           >

@@ -19,7 +19,7 @@ export function CharactersSection({
     : false;
 
   return (
-    <section className="relative mx-auto w-full max-w-7xl px-6 py-20">
+    <section className="relative mx-auto w-full max-w-7xl overflow-x-clip px-6 py-20">
       {/* هدر بازطراحی شده: تمیز، لوکس و متین */}
       <header className="relative mb-20 flex flex-col items-center text-center">
         {/* متن بالای هدر - بسیار ریز و با فاصله حروف زیاد */}

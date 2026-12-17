@@ -1,0 +1,56 @@
+.book-profile-page{max-width:1344px;margin-inline:auto;padding:24px 28px 56px;--kohan-cat-accent:var(--kohan-gold);--kohan-cat-border:var(--kohan-border);--kohan-cat-soft:var(--kohan-gold-soft)}
+.book-profile-hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:center;gap:64px;padding:38px 0 52px}
+.book-profile-copy h1{font-size:clamp(34px,4vw,56px);font-weight:900;line-height:1.6;margin-top:12px;text-wrap:balance}
+.book-profile-subtitle{color:var(--kohan-gold);margin-top:8px;font-size:15px}
+.book-profile-byline{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:16px;font-size:13px;color:var(--kohan-ink-muted)}
+.book-profile-byline a{font-weight:700;color:var(--kohan-ink)}
+.book-profile-description{max-width:620px;font-size:15px;line-height:2.4;color:var(--kohan-ink-secondary);margin-top:22px}
+.book-profile-categories,.book-profile-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.book-profile-categories a{border:1px solid var(--kohan-border);border-radius:24px;padding:6px 14px;font-size:11px;color:var(--kohan-gold)}
+.book-profile-actions .home-button{min-height:46px;font-size:13px;padding:12px 20px;gap:10px;border-radius:15px}
+.book-profile-art{position:relative;display:grid;place-items:center;isolation:isolate;padding:28px 24px}
+.book-profile-art-panel{position:absolute;inset:18% 0 5%;background:var(--home-card);border-radius:36px 36px 120px 36px;z-index:-1}
+.book-profile-art-panel:after{content:'';position:absolute;inset:18px;border:1px solid var(--kohan-border);border-radius:24px 24px 104px 24px}
+.book-profile-cover{width:270px;max-width:100%;transform:rotate(-4deg);filter:drop-shadow(0 18px 16px #0002)}
+.book-profile-page .kohan-section{padding-block:36px;background:transparent;scroll-margin-top:24px}
+.book-profile-page .kohan-container{max-width:none;padding-inline:0}
+.book-profile-page .kohan-section>div>header{margin-bottom:24px}
+.book-profile-page .kohan-section h2{font-size:clamp(22px,2.2vw,29px);line-height:1.8}
+.book-profile-page aside,.book-profile-page #work-editions .grid>div,.book-profile-page #work-toc .divide-y{border:0;border-radius:22px;background:var(--home-card);overflow:hidden}
+.book-profile-page #work-toc .divide-y>div{padding:24px}
+.book-profile-page #work-toc span.border{border-radius:12px}
+.book-profile-page .book-profile-navigation{background:transparent;border-block:1px solid var(--kohan-border);padding-block:8px}
+.book-profile-navigation a{border:0;border-radius:12px}
+.book-profile-navigation a:hover{background:var(--home-card)}
+.book-profile-reading{margin-top:28px;border:0!important;border-radius:22px;background:var(--home-card)!important;padding:26px!important}
+.book-profile-reading nav a{display:inline-flex;align-items:center;min-height:44px;color:var(--kohan-gold);font-size:13px;border-bottom:1px solid var(--kohan-border)}
+.book-profile-reading p{color:var(--kohan-ink-secondary);font-size:13px;line-height:2.2}
+.book-profile-related.home-book-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:36px;padding:12px 0 24px}
+.book-profile-author{border-top:1px solid var(--kohan-border);padding-top:32px;margin-top:16px;display:grid;grid-template-columns:1fr 360px;gap:48px;align-items:center}
+.book-profile-author h2{font-size:26px;font-weight:800;margin-top:8px}
+.book-profile-author>div>p:last-child{font-size:14px;line-height:2.3;color:var(--kohan-ink-secondary);margin-top:12px}
+.book-profile-page a:focus-visible{outline:2px solid var(--kohan-gold);outline-offset:5px}
+@media(max-width:900px){.book-profile-hero{gap:28px}.book-profile-author{grid-template-columns:1fr 300px;gap:24px}}
+@media(max-width:700px){.book-profile-page{padding:18px 18px 36px}.book-profile-hero{grid-template-columns:1fr;gap:20px;padding:24px 0 28px}.book-profile-description{font-size:14px;margin-top:16px}.book-profile-art{padding:18px 24px 26px;max-width:340px;width:100%;margin-inline:auto}.book-profile-cover{width:210px}.book-profile-art-panel{inset:16% 0 4%}.book-profile-related.home-book-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}.book-profile-author{grid-template-columns:1fr;gap:20px}.book-profile-author .home-author{max-width:400px}.book-profile-reading{padding:22px!important}.book-profile-page .kohan-section{padding-block:28px}.book-profile-byline{font-size:12px}.book-profile-actions{gap:8px}}
+
+/* Editorial hierarchy for the book introduction. */
+.book-profile-copy{max-width:620px}
+.book-profile-copy .home-eyebrow{font-size:12px;gap:12px;letter-spacing:0;line-height:2;color:var(--kohan-ink-muted)}
+.book-profile-copy .home-eyebrow:before{width:28px;background:var(--kohan-gold)}
+.book-profile-copy h1{font-size:clamp(36px,3.8vw,54px);line-height:1.55;margin-top:18px;font-weight:850}
+.book-profile-subtitle{font-size:16px;line-height:2;margin-top:6px;color:var(--kohan-ink-secondary);font-weight:400;text-wrap:pretty}
+.book-profile-byline{align-items:center;gap:10px;margin-top:20px;font-size:16px}
+.book-profile-byline-label{font-size:12px;color:var(--kohan-ink-muted)}
+.book-profile-byline a{display:inline-flex;align-items:center;gap:12px;font-weight:600}
+.book-profile-byline a svg{color:var(--kohan-gold);transition:transform .2s}
+.book-profile-byline a:hover svg{transform:translateX(-3px)}
+.book-profile-description{max-width:52ch;margin-top:26px;font-size:16px;line-height:2.25;text-wrap:pretty}
+.book-profile-facts{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:22px;color:var(--kohan-ink-muted);font-size:12px}
+.book-profile-facts>span{display:inline-flex;align-items:center;gap:8px}
+.book-profile-facts>span+span{border-inline-start:1px solid var(--kohan-border);padding-inline-start:18px}
+.book-profile-facts svg{color:var(--kohan-gold)}
+.book-profile-categories{margin-top:16px;gap:8px}
+.book-profile-categories a{font-size:11px;padding:4px 12px;line-height:1.9;background:var(--kohan-gold-soft);border-color:transparent}
+.book-profile-categories a:hover{border-color:var(--kohan-gold)}
+.book-profile-actions{margin-top:28px;padding-top:24px;border-top:1px solid var(--kohan-border);gap:12px}
+@media(max-width:700px){.book-profile-copy h1{font-size:36px;margin-top:12px}.book-profile-subtitle{font-size:14px}.book-profile-byline{font-size:15px;margin-top:16px}.book-profile-description{font-size:14px;line-height:2.2;margin-top:20px}.book-profile-actions{margin-top:22px;padding-top:20px}.book-profile-facts{margin-top:18px;font-size:11px}}

@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
 import { Globe, Instagram, Linkedin, Lock, Send, Twitter } from "lucide-react";
@@ -12,6 +13,7 @@ import {
   isReservedUsername,
   normalizeUsername,
 } from "@/lib/profile/username-rules";
+import { buildPageMetadata } from "@/lib/seo/metadata";
 import { toAbsoluteUrl } from "@/lib/seo/site";
 
 import PublicShell from "@/components/PublicShell";
@@ -38,14 +40,45 @@ type SocialProfile = {
   telegram: string | null;
 };
 
+export async function generateMetadata({
+  params,
+}: RootProfilePageProps): Promise<Metadata> {
+  const { username } = await params;
+  const normalized = normalizeUsername(decodeURIComponent(username));
+  if (!normalized || isReservedUsername(normalized)) {
+    return { title: "پروفایل یافت نشد | قفسه", robots: { index: false, follow: false } };
+  }
+  const result = await getPublicProfile(normalized);
+  if (!result.found) {
+    return { title: "پروفایل یافت نشد | قفسه", robots: { index: false, follow: false } };
+  }
+  if (result.isPrivate) {
+    return {
+      title: `پروفایل خصوصی | قفسه`,
+      alternates: { canonical: `/${encodeURIComponent(normalized)}` },
+      robots: { index: false, follow: false },
+    };
+  }
+  const { profile } = result;
+  const resolvedUsername = profile.username ?? normalized;
+  const displayName = profile.displayName?.trim() || `@${resolvedUsername}`;
+  return buildPageMetadata({
+    title: `${displayName} در قفسه`,
+    description: profile.bio?.trim() || `صفحه پروفایل و کتابخانه عمومی ${displayName} در قفسه.`,
+    path: `/${encodeURIComponent(resolvedUsername)}`,
+    image: profile.image,
+    type: "profile",
+  });
+}
+
 function Shell({ children }: { children: ReactNode }) {
   return (
     <PublicShell>
-      <main className="relative mx-auto w-full max-w-7xl px-3 py-5 sm:px-6 sm:py-8 lg:px-8 lg:py-10">
+      <div className="relative mx-auto w-full max-w-7xl px-3 py-5 sm:px-6 sm:py-8 lg:px-8 lg:py-10">
         <div className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-64 bg-[radial-gradient(circle_at_top,rgba(128,167,150,0.1),transparent_52%)]" />
 
         {children}
-      </main>
+      </div>
     </PublicShell>
   );
 }

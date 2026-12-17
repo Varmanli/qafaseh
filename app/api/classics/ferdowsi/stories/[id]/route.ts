@@ -1,3 +1,4 @@
+import { publicClassicsError } from "@/lib/classics/request";
 import { readFormDataBody, RequestError } from "@/lib/classics/request";
 import {
   createStorySlug,
@@ -134,7 +135,7 @@ export async function PUT(request: Request, context: RouteContext) {
     return Response.json({ story });
   } catch (error) {
     return Response.json(
-      { message: error instanceof Error ? error.message : "خطای ناشناخته رخ داد." },
+      { message: publicClassicsError(error) },
       { status: error instanceof RequestError ? error.status : 500 },
     );
   }
@@ -155,7 +156,7 @@ export async function DELETE(request: Request, context: RouteContext) {
     return Response.json({ ok: true });
   } catch (error) {
     return Response.json(
-      { message: error instanceof Error ? error.message : "خطای ناشناخته رخ داد." },
+      { message: publicClassicsError(error) },
       { status: error instanceof RequestError ? error.status : 500 },
     );
   }

@@ -37,7 +37,7 @@ export default async function PublishersPage({
 
   return (
     <PublicShell>
-      <main className="mx-auto max-w-7xl px-4 py-6 sm:px-6 sm:py-8">
+      <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6 sm:py-8">
         <ReferenceArchivePage
           initialQuery={q}
           result={result}
@@ -45,7 +45,7 @@ export default async function PublishersPage({
           searchPlaceholder="جستجو در ناشرها..."
           emptyTitle="ناشری پیدا نشد"
         />
-      </main>
+      </div>
     </PublicShell>
   );
 }

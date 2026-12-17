@@ -1,0 +1,570 @@
+.golestan-sample-page {
+  padding-block: 28px 88px;
+}
+
+.golestan-sample-heading,
+.golestan-sample-story-heading {
+  max-width: 850px;
+  margin: 34px auto 42px;
+  text-align: center;
+}
+
+.golestan-sample-heading h1,
+.golestan-sample-story-heading h1 {
+  margin: 8px 0 12px;
+  color: var(--kohan-ink);
+  font-size: clamp(30px, 5vw, 52px);
+  font-weight: 900;
+  line-height: 1.35;
+}
+
+.golestan-sample-heading > p:not(.home-eyebrow),
+.golestan-sample-story-heading > p:not(.home-eyebrow) {
+  margin: 0 auto;
+  max-width: 700px;
+  color: var(--kohan-ink-secondary);
+  font-size: 15px;
+  line-height: 2.1;
+}
+
+.golestan-sample-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 18px;
+  border: 1px solid var(--kohan-border);
+  border-radius: 999px;
+  padding: 8px 13px;
+  color: var(--kohan-ink-muted);
+  background: var(--kohan-surface);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.golestan-sample-story-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.golestan-sample-card {
+  overflow: hidden;
+  border: 1px solid var(--kohan-border);
+  background: var(--kohan-surface);
+  transition: border-color 180ms ease, transform 180ms ease;
+}
+
+.golestan-sample-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--kohan-gold);
+}
+
+.golestan-sample-card a {
+  display: block;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+
+.golestan-sample-card-image {
+  position: relative;
+  aspect-ratio: 2 / 1;
+  overflow: hidden;
+  background: var(--kohan-bg-elevated);
+}
+
+.golestan-sample-card-image img {
+  object-fit: cover;
+  transition: transform 400ms ease;
+}
+
+.golestan-sample-card:hover .golestan-sample-card-image img {
+  transform: scale(1.025);
+}
+
+.golestan-sample-card-copy {
+  padding: 20px 22px 22px;
+}
+
+.golestan-sample-card-copy > span,
+.golestan-sample-copy header > span,
+.golestan-sample-summary > span,
+.golestan-sample-glossary header > span {
+  color: var(--kohan-gold);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.golestan-sample-card-copy h2 {
+  margin: 5px 0 8px;
+  color: var(--kohan-ink);
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.golestan-sample-card-copy p {
+  min-height: 72px;
+  margin: 0;
+  color: var(--kohan-ink-secondary);
+  font-size: 13px;
+  line-height: 2;
+}
+
+.golestan-sample-card-copy strong {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 16px;
+  color: var(--kohan-cat-accent);
+  font-size: 13px;
+}
+
+.golestan-sample-source {
+  display: flex;
+  gap: 14px;
+  margin-top: 34px;
+  border: 1px solid var(--kohan-border);
+  padding: 18px 20px;
+  color: var(--kohan-gold);
+  background: var(--kohan-bg-elevated);
+}
+
+.golestan-sample-source strong {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--kohan-ink);
+  font-size: 13px;
+}
+
+.golestan-sample-source p {
+  margin: 0;
+  color: var(--kohan-ink-secondary);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.golestan-sample-story-heading {
+  margin-bottom: 28px;
+}
+
+.golestan-sample-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 18px;
+  color: var(--kohan-cat-accent);
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.golestan-sample-reader {
+  max-width: 1080px;
+  margin-inline: auto;
+  border: 1px solid var(--kohan-border);
+  background: var(--kohan-bg-elevated);
+}
+
+.golestan-sample-tablist {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  border-bottom: 1px solid var(--kohan-border);
+  padding: 8px;
+}
+
+.golestan-sample-tablist button {
+  display: inline-flex;
+  flex: 1 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  padding: 12px 15px;
+  color: var(--kohan-ink-secondary);
+  background: transparent;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.golestan-sample-tablist button[aria-selected="true"] {
+  border-color: var(--kohan-border);
+  color: var(--kohan-cat-accent);
+  background: var(--kohan-surface);
+}
+
+.golestan-sample-panel {
+  padding: clamp(14px, 3vw, 32px);
+  outline: none;
+}
+
+.golestan-sample-panel:focus-visible {
+  outline: 2px solid var(--kohan-gold);
+  outline-offset: -3px;
+}
+
+.golestan-sample-figure {
+  margin: 0 0 26px;
+}
+
+.golestan-sample-image-button {
+  position: relative;
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  border: 0;
+  padding: 0;
+  aspect-ratio: 2 / 1;
+  background: #211f1a;
+  cursor: zoom-in;
+}
+
+.golestan-sample-image-button img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.golestan-sample-image-button > span {
+  position: absolute;
+  inset-inline-start: 12px;
+  bottom: 12px;
+  border: 1px solid rgb(255 255 255 / 34%);
+  border-radius: 3px;
+  padding: 7px 10px;
+  color: white;
+  background: rgb(20 18 15 / 68%);
+  font-size: 11px;
+}
+
+.golestan-sample-figure figcaption {
+  border-inline-start: 2px solid var(--kohan-gold);
+  padding: 8px 12px 0;
+  color: var(--kohan-ink-muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.golestan-sample-lightbox {
+  position: fixed;
+  width: min(96vw, 1920px);
+  max-width: none;
+  max-height: none;
+  height: min(94dvh, 1080px);
+  overflow: visible;
+  border: 0;
+  padding: 0;
+  color: #fff;
+  background: #151515;
+}
+
+.golestan-sample-lightbox::backdrop {
+  background: rgb(0 0 0 / 88%);
+}
+
+.golestan-sample-lightbox-image {
+  position: absolute;
+  inset: 0 0 38px;
+}
+
+.golestan-sample-lightbox-image img {
+  object-fit: contain;
+}
+
+.golestan-sample-lightbox > p {
+  position: absolute;
+  inset-inline: 12px;
+  bottom: 0;
+  margin: 0;
+  color: #eee;
+  text-align: center;
+  font-size: 12px;
+}
+
+.golestan-sample-lightbox-close {
+  position: absolute;
+  z-index: 2;
+  top: 10px;
+  inset-inline-end: 10px;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgb(255 255 255 / 35%);
+  border-radius: 50%;
+  color: white;
+  background: rgb(0 0 0 / 55%);
+  cursor: pointer;
+}
+
+.golestan-sample-copy,
+.golestan-sample-glossary {
+  max-width: 850px;
+  margin: 0 auto;
+  color: var(--kohan-ink-secondary);
+}
+
+.golestan-sample-copy header,
+.golestan-sample-glossary header {
+  margin-bottom: 18px;
+}
+
+.golestan-sample-copy h2,
+.golestan-sample-summary h2,
+.golestan-sample-glossary h2 {
+  margin: 4px 0 0;
+  color: var(--kohan-ink);
+  font-size: clamp(21px, 3vw, 30px);
+  font-weight: 900;
+}
+
+.golestan-sample-copy > p {
+  margin: 0 0 17px;
+  font-size: 16px;
+  line-height: 2.25;
+  white-space: pre-wrap;
+}
+
+.golestan-sample-summary {
+  max-width: 780px;
+  margin: 0 auto;
+  border-inline-start: 3px solid var(--kohan-gold);
+  padding: 8px 22px 12px;
+}
+
+.golestan-sample-summary > p {
+  margin: 12px 0 0;
+  color: var(--kohan-ink-secondary);
+  font-size: 17px;
+  line-height: 2.2;
+}
+
+.golestan-sample-glossary dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 20px;
+  margin: 0;
+}
+
+.golestan-sample-glossary dl > div {
+  border-bottom: 1px solid var(--kohan-border);
+  padding: 12px 0;
+}
+
+.golestan-sample-glossary dt {
+  color: var(--kohan-ink);
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.golestan-sample-glossary dd {
+  margin: 4px 0 0;
+  color: var(--kohan-ink-secondary);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.golestan-sample-glossary section {
+  margin-top: 28px;
+  border-top: 1px solid var(--kohan-border);
+  padding-top: 18px;
+}
+
+.golestan-sample-glossary h3 {
+  margin: 0 0 12px;
+  color: var(--kohan-ink);
+  font-size: 16px;
+  font-weight: 900;
+}
+
+.golestan-sample-glossary ul {
+  margin: 0;
+  padding-inline-start: 20px;
+  color: var(--kohan-ink-secondary);
+  font-size: 13px;
+  line-height: 2;
+}
+
+.golestan-sample-glossary li + li {
+  margin-top: 8px;
+}
+
+.golestan-sample-arabic-entry {
+  margin-top: 12px;
+  border-inline-start: 2px solid var(--kohan-border-ornament);
+  padding: 8px 12px;
+  background: var(--kohan-surface);
+}
+
+.golestan-sample-arabic-entry p {
+  margin: 0 0 6px;
+  color: var(--kohan-ink);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.golestan-sample-arabic-entry span,
+.golestan-sample-arabic-note p {
+  color: var(--kohan-ink-secondary);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.golestan-sample-arabic-note {
+  margin: 12px 0 18px;
+  border-inline-start: 2px solid var(--kohan-gold);
+  padding: 8px 12px;
+  background: var(--kohan-bg-elevated);
+}
+
+.golestan-sample-arabic-note strong {
+  color: var(--kohan-gold);
+  font-size: 11px;
+}
+
+.golestan-sample-arabic-note p {
+  margin: 4px 0 0;
+}
+
+.golestan-sample-source-note {
+  margin: 20px 0 0;
+  color: var(--kohan-ink-muted);
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.golestan-sample-story-nav {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 14px;
+  max-width: 1080px;
+  margin: 22px auto;
+}
+
+.golestan-sample-story-nav > a {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid var(--kohan-border);
+  padding: 14px;
+  color: var(--kohan-ink);
+  background: var(--kohan-surface);
+  text-decoration: none;
+}
+
+.golestan-sample-story-nav > a:last-child {
+  justify-content: flex-end;
+  text-align: left;
+}
+
+.golestan-sample-story-nav small,
+.golestan-sample-story-nav strong {
+  display: block;
+}
+
+.golestan-sample-story-nav small {
+  color: var(--kohan-ink-muted);
+  font-size: 10px;
+}
+
+.golestan-sample-story-nav strong {
+  margin-top: 3px;
+  font-size: 13px;
+}
+
+.golestan-sample-source-details {
+  max-width: 1080px;
+  margin: 26px auto 0;
+  border-top: 1px solid var(--kohan-border);
+  padding-top: 14px;
+  color: var(--kohan-ink-secondary);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.golestan-sample-source-details summary {
+  color: var(--kohan-ink);
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.golestan-sample-source-details a {
+  color: var(--kohan-cat-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.golestan-sample-revision {
+  color: var(--kohan-ink-muted);
+  font-size: 10px;
+}
+
+@media (max-width: 700px) {
+  .golestan-sample-story-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .golestan-sample-heading,
+  .golestan-sample-story-heading {
+    margin-top: 24px;
+    margin-bottom: 28px;
+  }
+
+  .golestan-sample-card-copy {
+    padding: 16px;
+  }
+
+  .golestan-sample-card-copy p {
+    min-height: 0;
+  }
+
+  .golestan-sample-tablist {
+    gap: 0;
+    padding: 5px;
+  }
+
+  .golestan-sample-tablist button {
+    gap: 6px;
+    padding: 11px 12px;
+    font-size: 12px;
+  }
+
+  .golestan-sample-panel {
+    padding: 12px;
+  }
+
+  .golestan-sample-copy > p,
+  .golestan-sample-summary > p {
+    font-size: 15px;
+  }
+
+  .golestan-sample-glossary dl {
+    grid-template-columns: 1fr;
+  }
+
+  .golestan-sample-story-nav {
+    gap: 8px;
+  }
+
+  .golestan-sample-story-nav > a {
+    gap: 7px;
+    padding: 10px 8px;
+  }
+
+  .golestan-sample-story-nav strong {
+    font-size: 11px;
+  }
+}
+.golestan-sample-chapter-title {
+  margin: 3rem 0 1.25rem;
+  padding-bottom: .75rem;
+  border-bottom: 1px solid var(--border, #bba78d);
+  font-size: clamp(1.3rem, 2.5vw, 2rem);
+}

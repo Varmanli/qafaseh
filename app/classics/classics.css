@@ -72,7 +72,7 @@
   .classics-world {
     background: var(--background);
     color: var(--foreground);
-    font-family: var(--font-vazir), Vazirmatn, Tahoma, Arial, sans-serif;
+    font-family: var(--font-classics, "Vazir", Tahoma, Arial, sans-serif);
   }
 
   :where(.classics-world) ::selection {
@@ -578,6 +578,6 @@
   }
 }
 
-.classics-world, .classics-world * { font-family: var(--font-vazir), Vazirmatn, Tahoma, Arial, sans-serif; }
+.classics-world, .classics-world * { font-family: var(--font-classics, "Vazir", Tahoma, Arial, sans-serif); }
 
-.classics-platform-ui, .classics-platform-ui * { font-family: Vazir, Tahoma, sans-serif; }
+.classics-platform-ui, .classics-platform-ui * { font-family: var(--font-classics, "Vazir", Tahoma, sans-serif); }

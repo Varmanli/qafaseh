@@ -4,9 +4,11 @@ set -euo pipefail
 SITE_DIR="/opt/sites/qafaseman"
 APP_DIR="$SITE_DIR/.next/standalone"
 ARCHIVE="$SITE_DIR/standalone.tar.gz"
+RUNTIME_ENV="$SITE_DIR/shared/.env.local"
 PM2=(sudo -u deployer -H env PORT=3001 HOSTNAME=0.0.0.0 pm2)
 
 test -f "$ARCHIVE"
+test -f "$RUNTIME_ENV"
 mkdir -p "$SITE_DIR/.next"
 STAGING_DIR=$(mktemp -d "$SITE_DIR/.next/standalone.new.XXXXXX")
 BACKUP_DIR=$(mktemp -d "$SITE_DIR/.next/standalone.old.XXXXXX")
@@ -33,9 +35,6 @@ cleanup() {
         fi
     fi
     rm -rf -- "$STAGING_DIR"
-    if [ "$status" -eq 0 ]; then
-        rm -rf -- "$BACKUP_DIR"
-    fi
     exit "$status"
 }
 trap cleanup EXIT
@@ -45,6 +44,9 @@ test -f "$STAGING_DIR/server.js"
 test -d "$STAGING_DIR/.next/server/chunks/ssr"
 test -d "$STAGING_DIR/.next/static"
 chown -R deployer:deployer "$STAGING_DIR"
+install -m 0600 -o deployer -g deployer "$RUNTIME_ENV" "$STAGING_DIR/.env.local"
+# Validate the deployed user's runtime before stopping the working release.
+sudo -u deployer -H node --env-file="$STAGING_DIR/.env.local" "$STAGING_DIR/scripts/validate-runtime-env.mjs"
 
 if "${PM2[@]}" describe qafaseman >/dev/null 2>&1; then
     HAD_PROCESS=true
@@ -76,3 +78,6 @@ done
 "${PM2[@]}" save
 rm -f -- "$ARCHIVE"
 echo "qafaseman deployment completed"
+if [ "$MOVED_OLD" = true ]; then
+    printf 'Previous application release retained at %s\n' "$BACKUP_DIR"
+fi

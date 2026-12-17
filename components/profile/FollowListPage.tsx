@@ -26,7 +26,7 @@ export default async function FollowListPage({ username, kind, page, query = "" 
 
   return (
     <PublicShell user={viewer}>
-      <main className="mx-auto min-h-[70dvh] w-full max-w-2xl px-4 pb-20 pt-6 sm:px-8 sm:pt-9">
+      <div className="mx-auto min-h-[70dvh] w-full max-w-2xl px-4 pb-20 pt-6 sm:px-8 sm:pt-9">
         <header className="relative flex min-h-11 items-center justify-center border-b border-border/50 pb-4">
           <h1 className="text-lg font-black text-foreground sm:text-xl">{title}</h1>
           <Link
@@ -102,7 +102,7 @@ export default async function FollowListPage({ username, kind, page, query = "" 
             ) : null}
           </nav>
         ) : null}
-      </main>
+      </div>
     </PublicShell>
   );
 }

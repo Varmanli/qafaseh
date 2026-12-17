@@ -180,7 +180,7 @@ export async function importNormalizedBooks(
           ? reusableBook.id
           : await (async () => {
               const id = crypto.randomUUID();
-              const slug = await generateUniqueCatalogBookSlug(previewBook.title, id);
+              const slug = await generateUniqueCatalogBookSlug(previewBook.title, id, undefined, tx);
               const [created] = await tx
                 .insert(CatalogBook)
                 .values({

@@ -8,7 +8,7 @@ const eslintConfig = [
     ignores: [
       "node_modules/**",
       ".next/**",
-      ".local-upload-metadata/classics-runtime/**",
+      ".local-upload-metadata/**",
       "out/**",
       "build/**",
       "next-env.d.ts",

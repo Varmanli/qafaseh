@@ -48,7 +48,7 @@ export async function POST(request: Request) {
       { status: 201 },
     );
   } catch (error) {
-    console.error("File upload failed", error);
+    console.error("[classics] file upload failed");
 
     return jsonError("خطا در آپلود فایل", 500);
   }

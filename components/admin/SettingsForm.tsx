@@ -12,6 +12,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
+import { SITE_FONT_OPTIONS, siteFontStack } from "@/lib/settings/fonts";
 import { cn } from "@/lib/utils";
 import {
   SETTINGS_THEMES,
@@ -75,6 +76,8 @@ export default function SettingsForm({
         return;
       }
 
+      document.documentElement.style.setProperty("--font-site", siteFontStack(data.settings.fontFamily));
+      document.documentElement.style.setProperty("--font-classics", siteFontStack(data.settings.classicsFontFamily));
       setSettings(data.settings);
       setSaved(data.settings);
       router.refresh();
@@ -275,16 +278,17 @@ export default function SettingsForm({
                   />
                 </div>
               </div>
-              <TextField
-                label="فونت"
-                value={settings.fontFamily}
-                onChange={(v) => set("fontFamily", v)}
-                dir="ltr"
-                placeholder="Vazirmatn"
-                hint="اختیاری — برای توسعه‌ی آینده."
-              />
+
             </div>
           </div>
+        </AdminFormSection>
+
+        <AdminFormSection title="فونت‌ها">
+          <div className="grid gap-5 sm:grid-cols-2">
+            <FontPicker label="فونت قفسهٔ اصلی" value={settings.fontFamily} onChange={value => set("fontFamily", value)} />
+            <FontPicker label="فونت قفسهٔ کهن" value={settings.classicsFontFamily} onChange={value => set("classicsFontFamily", value)} />
+          </div>
+          <p className="mt-3 text-xs text-muted-foreground">انتخاب هر بخش مستقل است و پس از ذخیره در تمام صفحات همان بخش اعمال می‌شود.</p>
         </AdminFormSection>
 
         {/* ---------------- شبکه‌های اجتماعی ---------------- */}
@@ -487,4 +491,19 @@ function Toggle({
       </span>
     </button>
   );
+}
+
+function FontPicker({ label, value, onChange }: { label: string; value: string; onChange: (value: string) => void }) {
+  const id = React.useId();
+  return <div>
+    <Label htmlFor={id} className="mb-2 block">{label}</Label>
+    <select id={id} value={SITE_FONT_OPTIONS.some(option => option.value === value) ? value : ""} onChange={event => onChange(event.target.value)} className="h-11 w-full rounded-xl border border-border bg-background px-3 text-sm text-foreground">
+      <option value="">پیش‌فرض (وزیر)</option>
+      {SITE_FONT_OPTIONS.map(font => <option key={font.value} value={font.value}>{font.label}</option>)}
+    </select>
+    <div className="mt-3 rounded-xl border border-border bg-muted/20 p-4" style={{fontFamily: siteFontStack(value)}}>
+      <p className="text-xl font-bold">کتاب‌ها، پنجره‌ای به جهان</p>
+      <p className="mt-2 text-sm leading-7">این یک نمونهٔ متن فارسی برای انتخاب فونت است. ۱۲۳۴۵۶۷۸۹۰</p>
+    </div>
+  </div>;
 }

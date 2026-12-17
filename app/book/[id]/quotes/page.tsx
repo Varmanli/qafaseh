@@ -1,10 +1,12 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { ArrowRight } from "lucide-react";
 
 import { getCurrentUser } from "@/lib/auth/session";
 import { isAdmin } from "@/lib/auth/roles";
-import { getBookQuotesPage } from "@/lib/book/detail-service";
+import { getBookMetadata, getBookQuotesPage } from "@/lib/book/detail-service";
+import { buildPageMetadata } from "@/lib/seo/metadata";
 import PublicShell from "@/components/PublicShell";
 import BookCoverImage from "@/components/books/BookCoverImage";
 import BookQuotesSection from "@/components/books/BookQuotesSection";
@@ -12,6 +14,28 @@ import BookQuotesSection from "@/components/books/BookQuotesSection";
 export const dynamic = "force-dynamic";
 
 const PLACEHOLDER = "/placeholder-cover.svg";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}): Promise<Metadata> {
+  const { id } = await params;
+  const book = await getBookMetadata(decodeURIComponent(id));
+  if (!book) {
+    return {
+      title: "تکه‌های کتاب | قفسه",
+      robots: { index: false, follow: false },
+    };
+  }
+  return buildPageMetadata({
+    title: `تکه‌ها و نقل‌قول‌های کتاب ${book.title}`,
+    description: `گزیده نقل‌قول‌ها و تکه‌های برگزیده خوانندگان از کتاب ${book.title} اثر ${book.author} در قفسه.`,
+    path: `/book/${encodeURIComponent(book.slug)}/quotes`,
+    image: book.displayCoverImage,
+    type: "book",
+  });
+}
 
 export default async function BookQuotesPage({
   params,
@@ -44,7 +68,7 @@ export default async function BookQuotesPage({
 
   return (
     <PublicShell>
-      <main className="relative mx-auto w-full max-w-7xl px-3 py-5 sm:px-6 sm:py-8 lg:px-8 lg:py-10" dir="rtl">
+      <div className="relative mx-auto w-full max-w-7xl px-3 py-5 sm:px-6 sm:py-8 lg:px-8 lg:py-10" dir="rtl">
         <div className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-64 bg-[radial-gradient(circle_at_top,rgba(128,167,150,0.1),transparent_52%)]" />
 
         <div className="space-y-6">
@@ -110,7 +134,7 @@ export default async function BookQuotesPage({
             />
           </div>
         </div>
-      </main>
+      </div>
     </PublicShell>
   );
 }

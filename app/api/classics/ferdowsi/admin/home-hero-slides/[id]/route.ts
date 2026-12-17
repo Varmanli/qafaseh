@@ -1,3 +1,4 @@
+import { publicClassicsError } from "@/lib/classics/request";
 import { readJsonBody, RequestError } from "@/lib/classics/request";
 import {
   deleteHomeHeroSlide,
@@ -96,7 +97,7 @@ export async function PUT(
     return Response.json({ slide });
   } catch (error) {
     return Response.json(
-      { message: error instanceof Error ? error.message : "خطای ناشناخته رخ داد." },
+      { message: publicClassicsError(error) },
       { status: error instanceof RequestError ? error.status : 500 },
     );
   }
@@ -120,7 +121,7 @@ export async function DELETE(
     return Response.json({ success: true });
   } catch (error) {
     return Response.json(
-      { message: error instanceof Error ? error.message : "خطای ناشناخته رخ داد." },
+      { message: publicClassicsError(error) },
       { status: error instanceof RequestError ? error.status : 500 },
     );
   }

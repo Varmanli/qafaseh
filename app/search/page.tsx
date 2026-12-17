@@ -10,6 +10,15 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "جست‌وجوی سراسری | قفسه",
   description: "جست‌وجو در کتاب‌ها، پدیدآورها، ناشرها، مجله و کاربران قفسه.",
+  alternates: { canonical: "/search" },
+  robots: {
+    index: false,
+    follow: true,
+    googleBot: {
+      index: false,
+      follow: true,
+    },
+  },
 };
 
 export default async function SearchPage({
@@ -35,7 +44,8 @@ export default async function SearchPage({
 
   return (
     <PublicShell>
-      <main className="mx-auto min-h-[55dvh] w-full max-w-5xl px-4 py-6 pb-36 sm:px-6 sm:py-10 lg:pb-12">
+      <div className="mx-auto min-h-[55dvh] w-full max-w-5xl px-4 py-6 pb-36 sm:px-6 sm:py-10 lg:pb-12">
+        <h1 className="sr-only">جست‌وجوی سراسری در قفسه</h1>
         {process.env.CLASSICS_ENABLED === "true" ? <Link className="mb-4 block text-primary underline" href={`/classics/ferdowsi/search?q=${encodeURIComponent(query)}`}>جست‌وجو در شاهنامه‌سرا — قفسه کهن</Link> : null}
         <SearchComponent
           variant="page"
@@ -46,7 +56,7 @@ export default async function SearchPage({
           placeholder="نام کتاب، پدیدآور، ناشر، مطلب مجله یا کاربر..."
           className="mx-auto max-w-4xl"
         />
-      </main>
+      </div>
     </PublicShell>
   );
 }

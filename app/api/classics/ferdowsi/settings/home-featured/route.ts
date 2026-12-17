@@ -1,3 +1,4 @@
+import { publicClassicsError } from "@/lib/classics/request";
 import { readJsonBody, RequestError } from "@/lib/classics/request";
 import { readSiteSettings, writeSiteSettings } from "@/lib/classics/ferdowsi/site-settings-store";
 import { requireAdminRequest } from "@/lib/classics/ferdowsi/admin-auth";
@@ -32,7 +33,7 @@ export async function PUT(request: Request) {
     return Response.json({ settings });
   } catch (error) {
     return Response.json(
-      { message: error instanceof Error ? error.message : "خطای ناشناخته رخ داد." },
+      { message: publicClassicsError(error) },
       { status: error instanceof RequestError ? error.status : 500 },
     );
   }

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
-import { ChevronRight } from "lucide-react";
+import { ChevronLeft } from "lucide-react";
 
 import BookArchiveFilters from "@/components/books/BookArchiveFilters";
 import RelatedMagazineArticles from "@/components/blog/RelatedMagazineArticles";
@@ -10,6 +10,7 @@ import AuthorAvatar from "@/components/reference/AuthorAvatar";
 
 import {
   getMagazineArticlesForAuthor,
+  getMagazineArticlesForCountry,
   getMagazineArticlesForGenre,
 } from "@/lib/blog/service";
 import {
@@ -22,6 +23,14 @@ import {
   ROUTE_BY_TYPE,
 } from "@/lib/reference/public-service";
 import { buildPageMetadata } from "@/lib/seo/metadata";
+import { toAbsoluteUrl } from "@/lib/seo/site";
+import {
+  buildBreadcrumbJsonLd,
+  buildCollectionPageJsonLd,
+  buildPersonJsonLd,
+  buildPublisherOrganizationJsonLd,
+  serializeJsonLd,
+} from "@/lib/seo/structured-data";
 import { detectTextDirection } from "@/lib/text-direction";
 import {
   REFERENCE_TYPE_LABELS,
@@ -79,16 +88,19 @@ const ARCHIVE_CONFIG_BY_TYPE: Partial<
 
 async function getRelatedMagazinePosts(
   type: ReferenceTypeValue,
-  entityId: string,
-  roles: ReferenceTypeValue[],
+  entity: { id: string; name: string; slug: string; roles: ReferenceTypeValue[] },
 ) {
   try {
-    if (type === "AUTHOR" || roles.includes("AUTHOR")) {
-      return await getMagazineArticlesForAuthor(entityId);
+    if (type === "AUTHOR" || entity.roles.includes("AUTHOR")) {
+      return await getMagazineArticlesForAuthor(entity.id);
     }
 
     if (type === "GENRE") {
-      return await getMagazineArticlesForGenre(entityId);
+      return await getMagazineArticlesForGenre(entity.id);
+    }
+
+    if (type === "COUNTRY") {
+      return await getMagazineArticlesForCountry(entity.id, entity.name, entity.slug);
     }
 
     return [];
@@ -96,6 +108,31 @@ async function getRelatedMagazinePosts(
     // Magazine content must never block the public reference profile.
     return [];
   }
+}
+
+const REFERENCE_HUB_META: Record<
+  ReferenceTypeValue,
+  { label: string; href: string | null }
+> = {
+  AUTHOR: { label: "نویسندگان", href: "/authors" },
+  TRANSLATOR: { label: "مترجمان", href: "/translators" },
+  PUBLISHER: { label: "ناشران", href: "/publishers" },
+  GENRE: { label: "ژانرها", href: "/genres" },
+  COUNTRY: { label: "کشورها", href: null },
+};
+
+function sanitizeImportedStoreDescription(value: string | null | undefined): string | null {
+  const trimmed = value?.trim();
+  if (!trimmed) return null;
+  if (/^معرفی\s+و\s+خرید\s+کتاب/i.test(trimmed)) return null;
+  return trimmed;
+}
+
+function sanitizeImportedStoreTitle(value: string | null | undefined): string | null {
+  const trimmed = value?.trim();
+  if (!trimmed) return null;
+  if (/ایران[\u200c\s]?کتاب/i.test(trimmed)) return null;
+  return trimmed;
 }
 
 /**
@@ -151,13 +188,50 @@ export default async function ReferencePublicView({
       ? getBookArchivePageData(searchParams ?? {}, archiveScope)
       : Promise.resolve(null),
 
-    getRelatedMagazinePosts(type, entity.id, entity.roles),
+    getRelatedMagazinePosts(type, entity),
   ]);
 
   const description = entity.description?.trim();
+  const hubMeta = REFERENCE_HUB_META[type];
+  const canonicalUrl = toAbsoluteUrl(
+    `/${ROUTE_BY_TYPE[entity.type]}/${encodeURIComponent(entity.slug)}`,
+  );
 
-  const authorArchiveHref =
-    type === "AUTHOR" ? (authorArchiveReturnPath ?? "/authors") : null;
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd([
+    { name: "قفسه", url: toAbsoluteUrl("/") },
+    ...(hubMeta.href
+      ? [{ name: hubMeta.label, url: toAbsoluteUrl(hubMeta.href) }]
+      : []),
+    { name: entity.name, url: canonicalUrl },
+  ]);
+
+  const entityJsonLd =
+    type === "AUTHOR" || type === "TRANSLATOR"
+      ? buildPersonJsonLd({
+          name: entity.name,
+          alternateName: entity.originalName,
+          description: description || entity.shortDescription,
+          image: entity.coverImage,
+          url: canonicalUrl,
+          sameAs: entity.website,
+          nationality: entity.countryName,
+          jobTitle: type === "AUTHOR" ? "نویسنده" : "مترجم",
+        })
+      : type === "PUBLISHER"
+        ? buildPublisherOrganizationJsonLd({
+            name: entity.name,
+            alternateName: entity.originalName,
+            description: description || entity.shortDescription,
+            image: entity.coverImage,
+            url: canonicalUrl,
+            sameAs: entity.website,
+          })
+        : buildCollectionPageJsonLd({
+            name: `کتاب‌های ${entity.name}`,
+            description: description || entity.shortDescription,
+            url: canonicalUrl,
+            numberOfItems: scopedArchiveData?.archive.totalCount,
+          });
 
   const hasMetaInformation = Boolean(
     entity.countryName ||
@@ -166,7 +240,42 @@ export default async function ReferencePublicView({
 
   return (
     <PublicShell>
-      <main className="mx-auto w-full max-w-7xl px-4 pb-16 pt-5 sm:px-6 sm:pt-7">
+      <div className="mx-auto w-full max-w-7xl px-4 pb-16 pt-5 sm:px-6 sm:pt-7">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: serializeJsonLd(breadcrumbJsonLd),
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: serializeJsonLd(entityJsonLd),
+          }}
+        />
+        <nav
+          aria-label="مسیر صفحه"
+          className="mb-4 flex flex-wrap items-center gap-1.5 text-[11px] font-medium text-muted-foreground sm:text-xs"
+        >
+          <Link href="/" className="transition-colors hover:text-foreground">
+            قفسه
+          </Link>
+          {hubMeta.href ? (
+            <>
+              <ChevronLeft aria-hidden="true" className="h-3 w-3 opacity-40" />
+              <Link
+                href={hubMeta.href}
+                className="transition-colors hover:text-foreground"
+              >
+                {hubMeta.label}
+              </Link>
+            </>
+          ) : null}
+          <ChevronLeft aria-hidden="true" className="h-3 w-3 opacity-40" />
+          <span aria-current="page" className="font-bold text-foreground">
+            {entity.name}
+          </span>
+        </nav>
         {/* Reference hero */}
         <section className="relative overflow-hidden rounded-[2rem] border border-border/70 bg-card/60 shadow-[0_28px_100px_-72px_rgba(0,0,0,0.75)] backdrop-blur-md">
           {/* Ambient background */}
@@ -287,13 +396,19 @@ export default async function ReferencePublicView({
           title={
             type === "GENRE"
               ? `مطالب مجله درباره ${entity.name}`
-              : "از مجله قفسه"
+              : type === "COUNTRY"
+                ? `ادبیات ${entity.name} در مجله قفسه`
+                : "از مجله قفسه"
           }
           description={
-            type === "AUTHOR" ? `مطالب مرتبط با ${entity.name}` : undefined
+            type === "AUTHOR"
+              ? `زندگینامه، خلاصه کتاب‌ها و مطالب مرتبط با ${entity.name}`
+              : type === "COUNTRY"
+                ? `اطلس ادبیات، نویسندگان و خلاصه آثار مرتبط با ${entity.name}`
+                : undefined
           }
         />
-      </main>
+      </div>
     </PublicShell>
   );
 }
@@ -309,20 +424,32 @@ export async function buildReferenceMetadata(
   if (!entity) {
     return {
       title: `${label} یافت نشد | قفسه`,
+      robots: { index: false, follow: false },
     };
   }
 
   const image = entity.bannerImage || entity.coverImage;
+  const cleanSeoTitle = sanitizeImportedStoreTitle(entity.seoTitle);
+  const cleanSeoDescription = sanitizeImportedStoreDescription(entity.seoDescription);
+  const cleanShortDescription = sanitizeImportedStoreDescription(entity.shortDescription);
+  const cleanDescription = sanitizeImportedStoreDescription(entity.description);
+
+  const fallbackDescription =
+    type === "AUTHOR"
+      ? `معرفی ${entity.name}، فهرست آثار، کتاب‌های برگزیده و مطالب تحلیلی مرتبط در قفسه.`
+      : type === "COUNTRY"
+        ? `آشنایی با ادبیات و کتاب‌های ${entity.name}، نویسندگان شاخص و مطالب اطلس ادبیات در قفسه.`
+        : `صفحه ${label} ${entity.name} و کتاب‌های مرتبط در قفسه.`;
 
   return buildPageMetadata({
-    title: entity.seoTitle || `کتاب‌های ${entity.name}`,
+    title: cleanSeoTitle || `کتاب‌های ${entity.name}`,
     description:
-      entity.seoDescription ||
-      entity.shortDescription ||
-      entity.description?.slice(0, 160) ||
-      `صفحه‌ی ${label} ${entity.name} و کتاب‌های مرتبط در قفسه.`,
+      cleanSeoDescription ||
+      cleanShortDescription ||
+      cleanDescription?.slice(0, 160) ||
+      fallbackDescription,
     path: `/${ROUTE_BY_TYPE[entity.type]}/${encodeURIComponent(entity.slug)}`,
     image,
-    type: "profile",
+    type: type === "AUTHOR" || type === "TRANSLATOR" ? "profile" : "website",
   });
 }

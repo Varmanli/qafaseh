@@ -49,3 +49,18 @@ next-env.d.ts
 
 # Local security verification logs (cleanup is subject to host policy)
 /security-*.tmp
+
+# Release data and generated media are staged outside Git.
+/artifacts/
+/qafaseh-classics-audit/
+/qafaseh-classics-implementation/*.json
+/qafaseh-classics-implementation/*.log
+/artwork-preview-contact.png
+/public/classics/artwork/
+/public/classics/shahnameh-hero/
+/backups/
+/migration-manifest.json
+/.runtime/
+/standalone.tar.gz
+*.dump
+*.dump.gz

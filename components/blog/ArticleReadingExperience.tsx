@@ -184,9 +184,12 @@ export default function ArticleReadingExperience({
     () =>
       tocHeadings.map((heading) => (
         <li key={heading.id}>
-          <button
-            type="button"
-            onClick={() => scrollToHeading(heading.id)}
+          <a
+            href={`#${heading.id}`}
+            onClick={(event) => {
+              event.preventDefault();
+              scrollToHeading(heading.id);
+            }}
             className={cn(
               `
                 group
@@ -225,7 +228,7 @@ export default function ArticleReadingExperience({
             )}
 
             <span>{heading.text}</span>
-          </button>
+          </a>
         </li>
       )),
     [tocHeadings, activeId],

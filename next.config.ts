@@ -69,6 +69,7 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   output: "standalone",
+  distDir: process.env.NEXT_DIST_DIR || ".next",
   compiler: {
     // Instrumentation traces must be pruned before Next copies the standalone bundle.
     runAfterProductionCompile: async ({projectDir}) => {
@@ -77,7 +78,7 @@ const nextConfig: NextConfig = {
   },
   // Include non-route entries such as instrumentation: runtime data is never a build asset.
   outputFileTracingExcludes: {
-    "**/*": ["./.local-upload-metadata/**/*", "./qafaseh-classics-implementation/**/*", "./qafaseh-classics-audit/**/*", "./artifacts/**/*"],
+    "**/*": ["./.local-upload-metadata/**/*", "./qafaseh-classics-implementation/**/*", "./qafaseh-classics-audit/**/*", "./artifacts/**/*", "./public/uploads/**/*"],
   },
   cacheMaxMemorySize: 16 * 1024 * 1024,
   outputFileTracingIncludes: {
@@ -85,6 +86,17 @@ const nextConfig: NextConfig = {
   },
   poweredByHeader: false,
   transpilePackages: ["@ghafaseh/iranketab-extractor"],
+
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.qafasehman.ir" }],
+        destination: "https://qafasehman.ir/:path*",
+        permanent: true,
+      },
+    ];
+  },
 
   async headers() {
     return [

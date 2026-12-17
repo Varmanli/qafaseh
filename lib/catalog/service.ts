@@ -263,6 +263,8 @@ export async function createManualBook(userId: string, input: ManualBookInput) {
       const slug = await generateUniqueCatalogBookSlug(
         input.title,
         nextCatalogBookId,
+        undefined,
+        tx,
       );
       // کتاب کانونیِ تازه به‌صورت در انتظار تأیید ساخته می‌شود
       const [created] = await tx

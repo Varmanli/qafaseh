@@ -1,0 +1,762 @@
+/* ==========================================================================
+   ShahnamehSaraa — Stylized Persian Miniature Diorama UI Overlay
+   Bright, airy, warm-ivory editorial styling that complements the 3D world
+   without dark heavy cards blocking the scenery.
+   Palette: Turquoise #278D91, Cypress #285548, Ivory Stone #E8CDA5,
+            Gold #D9A441, Crimson #A53432, Sky #83BED4, Foliage #73974A
+   ========================================================================== */
+
+.work-shell-shahnameh {
+  overflow-x: clip;
+}
+
+.shah-cinematic-runway {
+  position: relative;
+  width: 100vw;
+  margin-inline: calc(50% - 50vw);
+  margin-top: -24px;
+  margin-bottom: 36px;
+  height: 480vh;
+  background: #83bed4;
+  color: #1f2e2c;
+  isolation: isolate;
+}
+
+.shah-cinematic-sticky {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 320px;
+  overflow: hidden;
+  background: linear-gradient(180deg, #5ea5c4 0%, #83bed4 55%, #d9f0f4 100%);
+}
+
+.shah-hero-canvas-host {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.shah-hero-canvas-host canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Bright sunlit sky placeholder before first WebGL frame */
+.shah-hero-poster {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background:
+    radial-gradient(
+      ellipse 60% 42% at 52% 45%,
+      rgba(255, 243, 209, 0.72),
+      transparent 68%
+    ),
+    linear-gradient(180deg, #4e9bbc 0%, #83bed4 52%, #d9f0f4 100%);
+  transition: opacity 0.55s ease;
+  pointer-events: none;
+}
+
+.shah-hero-poster.is-hidden {
+  opacity: 0;
+}
+
+.shah-hero-bottom-fade {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: 44px;
+  z-index: 4;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    var(--kohan-bg, #f7f3ea) 100%
+  );
+}
+
+/* Compact Top Bar */
+.shah-hero-topbar {
+  position: absolute;
+  top: 14px;
+  inset-inline: clamp(14px, 3vw, 38px);
+  z-index: 14;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.shah-stepper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 5px 7px 9px;
+  border-radius: 14px;
+  border: 1px solid rgba(217, 164, 65, 0.42);
+  background: rgba(252, 248, 240, 0.84);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 26px rgba(31, 46, 44, 0.14);
+}
+
+.shah-step-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 9px;
+  border: 0;
+  background: transparent;
+  color: #465d58;
+  font-size: 11.5px;
+  font-weight: 650;
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.shah-step-pill:hover {
+  color: #182a27;
+  background: rgba(39, 141, 145, 0.1);
+}
+
+.shah-step-pill.is-visited {
+  color: #285548;
+}
+
+.shah-step-pill.is-current {
+  color: #fffdf7;
+  background: #278d91;
+}
+
+.shah-step-num {
+  display: inline-grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: rgba(217, 164, 65, 0.22);
+  color: #8c6216;
+  font-size: 10px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.shah-step-pill.is-current .shah-step-num {
+  background: #f3c866;
+  color: #1d2a28;
+}
+
+.shah-progress-track {
+  position: absolute;
+  inset-inline: 10px;
+  bottom: 4px;
+  height: 2px;
+  border-radius: 2px;
+  background: rgba(39, 141, 145, 0.18);
+  overflow: hidden;
+}
+
+.shah-progress-fill {
+  width: 100%;
+  height: 100%;
+  transform-origin: right center;
+  background: linear-gradient(90deg, #d9a441, #278d91);
+}
+
+.shah-topbar-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.shah-top-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(39, 141, 145, 0.35);
+  background: rgba(252, 248, 240, 0.88);
+  backdrop-filter: blur(12px);
+  color: #1f3c3a;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: 0 8px 20px rgba(31, 46, 44, 0.12);
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.shah-top-btn:hover {
+  border-color: #278d91;
+  background: #ffffff;
+  transform: translateY(-1px);
+}
+
+.shah-top-btn-soft {
+  border-color: rgba(217, 164, 65, 0.45);
+  color: #7c5613;
+}
+
+.shah-top-btn:focus-visible,
+.shah-scroll-cue:focus-visible,
+.shah-step-pill:focus-visible,
+.shah-btn-primary:focus-visible,
+.shah-btn-secondary:focus-visible,
+.shah-btn-ghost:focus-visible {
+  outline: 2px solid #278d91;
+  outline-offset: 2px;
+}
+
+/* Shared Narrative Scene Layers */
+.shah-scene-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 8;
+  display: flex;
+  flex-direction: column;
+  will-change: opacity, transform;
+}
+
+.shah-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11.5px;
+  font-weight: 750;
+  color: #1f7478;
+  letter-spacing: 0.01em;
+}
+
+/* STATION 1: Floating poetic opening couplet in the bright sky */
+.shah-scene-1 {
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+  padding: clamp(72px, 9vh, 100px) clamp(16px, 4vw, 44px) 58px;
+}
+
+.shah-opening-banner {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 14px 26px 16px;
+  border-radius: 20px;
+  border: 1px solid rgba(217, 164, 65, 0.42);
+  background: rgba(253, 250, 243, 0.78);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 14px 36px rgba(34, 60, 68, 0.14);
+}
+
+.shah-opening-couplet {
+  margin: 6px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px 20px;
+  font-size: clamp(20px, 2.75vw, 36px);
+  font-weight: 850;
+  line-height: 1.55;
+  color: #1c312e;
+}
+
+.shah-couplet-sep {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 1px;
+  transform: rotate(45deg);
+  background: #d9a441;
+}
+
+.shah-scroll-cue {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: rgba(252, 248, 240, 0.86);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(217, 164, 65, 0.45);
+  color: #1f3936;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 10px 26px rgba(31, 46, 44, 0.15);
+}
+
+.shah-scroll-line {
+  width: 2px;
+  height: 16px;
+  border-radius: 2px;
+  background: linear-gradient(180deg, #278d91 0%, transparent 100%);
+  animation: shah-pulse-down 2s ease-in-out infinite;
+}
+
+@keyframes shah-pulse-down {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.95;
+  }
+  50% {
+    transform: translateY(4px);
+    opacity: 0.35;
+  }
+}
+
+/* STATIONS 2–5: Compact Corner Floating Labels (85%+ of 3D miniature world unobstructed!) */
+.shah-scene-caption-wrap {
+  align-items: flex-start;
+  justify-content: flex-end;
+  text-align: start;
+  padding: 78px clamp(18px, 3.6vw, 48px) 58px;
+}
+
+.shah-caption-card,
+.shah-finale-card {
+  max-width: 375px;
+  padding: 16px 20px 18px;
+  border-radius: 18px;
+  border: 1px solid rgba(217, 164, 65, 0.46);
+  background: rgba(253, 249, 241, 0.85);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 16px 38px rgba(28, 48, 52, 0.16);
+}
+
+.shah-caption-heroic {
+  border-color: rgba(165, 52, 50, 0.42);
+}
+
+.shah-caption-historical {
+  border-color: rgba(39, 141, 145, 0.45);
+}
+
+.shah-finale-card {
+  max-width: 440px;
+  padding: 20px 24px 22px;
+}
+
+.shah-era-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: rgba(39, 141, 145, 0.12);
+  color: #1f7478;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.shah-caption-heroic .shah-era-badge {
+  background: rgba(165, 52, 50, 0.12);
+  color: #9e2d2b;
+}
+
+.shah-caption-title {
+  margin-top: 7px;
+  font-size: clamp(22px, 2.2vw, 29px);
+  font-weight: 900;
+  line-height: 1.35;
+  color: #1a2d2b;
+}
+
+.shah-caption-text {
+  margin-top: 6px;
+  font-size: 13px;
+  line-height: 1.95;
+  color: #3f524e;
+}
+
+.shah-motif-pills {
+  margin-top: 11px;
+  padding: 9px 0 0;
+  list-style: none;
+  border-top: 1px solid rgba(31, 46, 44, 0.1);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.shah-motif-pills li {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(232, 205, 165, 0.42);
+  color: #4b3a1f;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.shah-caption-heroic .shah-motif-pills li {
+  background: rgba(165, 52, 50, 0.11);
+  color: #7d2322;
+}
+
+.shah-caption-historical .shah-motif-pills li {
+  background: rgba(39, 141, 145, 0.13);
+  color: #1c6265;
+}
+
+/* Station 5 Finale */
+.shah-finale-title {
+  margin-top: 6px;
+  font-size: clamp(30px, 3.4vw, 44px);
+  font-weight: 900;
+  line-height: 1.3;
+  color: #1a3a3a;
+}
+
+.shah-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.shah-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 8px 18px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #278d91 0%, #1d6d71 100%);
+  border: 1px solid rgba(217, 164, 65, 0.55);
+  color: #fffdf7;
+  font-size: 13px;
+  font-weight: 750;
+  box-shadow: 0 10px 22px -10px rgba(39, 141, 145, 0.85);
+  transition:
+    transform 0.2s ease,
+    filter 0.2s ease;
+}
+
+.shah-btn-primary:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.06);
+}
+
+.shah-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 42px;
+  padding: 8px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(39, 141, 145, 0.34);
+  background: rgba(255, 255, 255, 0.72);
+  color: #1f3c3a;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.shah-btn-secondary:hover {
+  border-color: #278d91;
+  background: #ffffff;
+}
+
+.shah-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 38px;
+  padding: 6px 10px;
+  border: 0;
+  background: transparent;
+  color: #8a5f14;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.shah-btn-ghost:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Reduced-Motion / No-WebGL Fallback (Pure CSS, Zero External Images) */
+.shah-hero-fallback {
+  position: relative;
+  border-radius: 22px;
+  overflow: hidden;
+  margin-bottom: 28px;
+  border: 1px solid rgba(217, 164, 65, 0.45);
+  background: linear-gradient(135deg, #e7f4f6 0%, #f7efe0 58%, #efe0c5 100%);
+  color: #1c312e;
+}
+
+.shah-hero-fallback-inner {
+  padding: clamp(24px, 4vw, 44px);
+  max-width: 720px;
+}
+
+.shah-fallback-verse {
+  margin: 12px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  padding-inline-start: 14px;
+  border-inline-start: 3px solid #278d91;
+  font-size: clamp(16px, 1.8vw, 22px);
+  font-weight: 800;
+  line-height: 1.9;
+  color: #1a3a3a;
+}
+
+.shah-fallback-desc {
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 2;
+  color: #3f524e;
+}
+
+#shahnameh-reading-start {
+  scroll-margin-top: 24px;
+}
+
+/* Responsive */
+@media (max-width: 1080px) {
+  .shah-scene-caption-wrap,
+  .shah-scene-1 {
+    padding-bottom: 108px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .shah-step-label {
+    display: none;
+  }
+  .shah-step-pill.is-current .shah-step-label {
+    display: inline;
+  }
+}
+
+@media (max-width: 640px) {
+  .shah-cinematic-runway {
+    height: 380vh;
+    margin-top: -16px;
+  }
+
+  .shah-hero-topbar {
+    top: 10px;
+  }
+
+  .shah-top-btn-soft span {
+    display: none;
+  }
+
+  .shah-scene-1 {
+    padding-top: 72px;
+    padding-bottom: 50px;
+  }
+
+  .shah-opening-banner {
+    padding: 10px 16px 12px;
+  }
+
+  .shah-opening-couplet {
+    flex-direction: column;
+    gap: 2px;
+    font-size: 19px;
+  }
+
+  .shah-couplet-sep {
+    display: none;
+  }
+
+  .shah-scene-caption-wrap {
+    align-items: center;
+    padding: 72px 14px 48px;
+  }
+
+  .shah-caption-card,
+  .shah-finale-card {
+    width: 100%;
+    max-width: 440px;
+    padding: 14px 16px;
+  }
+}
+
+/* Lettering stays on the vignette, away from the centre of the frame. */
+.shah-hero-bottom-fade {
+  inset: 0;
+  height: auto;
+  background:
+    linear-gradient(
+      180deg,
+      #080c18b8,
+      transparent 34%,
+      transparent 62%,
+      #070b13c7
+    ),
+    radial-gradient(ellipse at center, transparent 52%, #1a0c1652);
+}
+.shah-cinematic-sticky
+  :is(.shah-stepper, .shah-top-btn, .shah-quality, .shah-scroll-cue) {
+  background: #10182187;
+  border: 1px solid #f6d69e47;
+  color: #fff3dc;
+  backdrop-filter: blur(9px);
+}
+.shah-quality {
+  font: inherit;
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.shah-quality option {
+  background: #19252b;
+}
+.shah-step-pill,
+.shah-step-pill.is-visited,
+.shah-step-pill:hover {
+  color: #fff1d6;
+}
+.shah-step-pill.is-current,
+.shah-cinematic-sticky .shah-btn-primary {
+  background: #f2cc87;
+  color: #251c15;
+}
+.shah-progress-fill {
+  background: #e3bc72;
+}
+.shah-cinematic-sticky
+  :is(.shah-opening-banner, .shah-caption-card, .shah-finale-card) {
+  padding: 0;
+  border: none;
+  box-shadow: none;
+  background: none;
+  backdrop-filter: none;
+  text-shadow:
+    0 2px 12px #080808,
+    0 1px 3px #0008;
+}
+.shah-cinematic-sticky
+  :is(
+    .shah-opening-couplet,
+    .shah-caption-title,
+    .shah-finale-title,
+    .shah-caption-text,
+    .shah-btn-secondary,
+    .shah-btn-ghost
+  ) {
+  color: #fff7e6;
+}
+.shah-cinematic-sticky :is(.shah-eyebrow, .shah-era-badge) {
+  color: #ffda93;
+  background: none;
+  padding: 0;
+}
+.shah-cinematic-sticky .shah-opening-couplet {
+  font-size: clamp(20px, 2.15vw, 33px);
+  font-weight: 650;
+}
+.shah-caption-card {
+  max-width: 320px;
+}
+.shah-cinematic-sticky .shah-caption-text {
+  font-size: 12px;
+}
+.shah-motif-pills,
+.shah-finale-card .shah-caption-text,
+.shah-finale-card .shah-btn-ghost {
+  display: none;
+}
+.shah-finale-card .shah-btn-secondary {
+  background: #112133a8;
+  border-color: #fff4;
+}
+.shah-finale-card .shah-finale-title {
+  font-size: 32px;
+}
+.shah-scene-caption-wrap {
+  padding-bottom: 5vh;
+}
+@media (max-width: 760px) {
+  .shah-hero-topbar {
+    inset-inline: 8px;
+    gap: 4px;
+  }
+  .shah-step-pill {
+    padding-inline: 4px;
+  }
+  .shah-step-pill.is-current .shah-step-label,
+  .shah-top-btn-soft {
+    display: none;
+  }
+  .shah-topbar-actions {
+    gap: 4px;
+  }
+  .shah-topbar-actions :is(button, select) {
+    padding: 6px;
+    font-size: 11px;
+  }
+  .shah-scene-caption-wrap {
+    text-align: center;
+    padding-bottom: 7vh;
+  }
+  .shah-finale-card .shah-hero-actions {
+    justify-content: center;
+  }
+}
+@media (max-height: 530px) {
+  .shah-scene-1 {
+    padding: 55px 12px 12px;
+  }
+  .shah-scene-1 .shah-eyebrow,
+  .shah-caption-text,
+  .shah-scroll-line {
+    display: none;
+  }
+  .shah-finale-card .shah-finale-title {
+    font-size: 23px;
+  }
+}
+
+.shah-step-pill:not(.is-current) .shah-step-num {
+  color: #ffe4b0;
+}
+@media (max-width: 1080px) {
+  .shah-cinematic-sticky :is(.shah-scene-1, .shah-scene-caption-wrap) {
+    padding-bottom: calc(112px + env(safe-area-inset-bottom));
+  }
+}
+@media (max-width: 380px) {
+  .shah-stepper {
+    gap: 0;
+    padding-inline: 2px;
+  }
+  .shah-step-pill {
+    padding-inline: 2px;
+  }
+  .shah-finale-card .shah-hero-actions {
+    gap: 4px;
+  }
+  .shah-finale-card :is(.shah-btn-primary, .shah-btn-secondary) {
+    padding-inline: 8px;
+  }
+}

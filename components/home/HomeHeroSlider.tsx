@@ -139,6 +139,7 @@ export default function HomeHeroSlider({
               <HeroSlide
                 slide={slide}
                 priority={index === 0}
+                isPrimarySlide={index === 0}
                 active={selectedIndex === index}
               />
             </div>
@@ -160,10 +161,12 @@ export default function HomeHeroSlider({
 function HeroSlide({
   slide,
   priority,
+  isPrimarySlide,
   active,
 }: {
   slide: HeroSlideView;
   priority: boolean;
+  isPrimarySlide: boolean;
   active: boolean;
 }) {
   return (
@@ -267,26 +270,49 @@ function HeroSlide({
           </div>
         ) : null}
 
-        <h1
-          className="
-            mt-3
-            max-w-2xl
-            text-[1.8rem]
-            font-black
-            leading-[1.35]
-            tracking-[-0.035em]
-            text-foreground
+        {isPrimarySlide ? (
+          <h1
+            className="
+              mt-3
+              max-w-2xl
+              text-[1.8rem]
+              font-black
+              leading-[1.35]
+              tracking-[-0.035em]
+              text-foreground
 
-            sm:mt-4
-            sm:text-[2.4rem]
-            sm:leading-[1.3]
+              sm:mt-4
+              sm:text-[2.4rem]
+              sm:leading-[1.3]
 
-            lg:text-[3.15rem]
-            lg:leading-[1.22]
-          "
-        >
-          {slide.title}
-        </h1>
+              lg:text-[3.15rem]
+              lg:leading-[1.22]
+            "
+          >
+            {slide.title}
+          </h1>
+        ) : (
+          <h2
+            className="
+              mt-3
+              max-w-2xl
+              text-[1.8rem]
+              font-black
+              leading-[1.35]
+              tracking-[-0.035em]
+              text-foreground
+
+              sm:mt-4
+              sm:text-[2.4rem]
+              sm:leading-[1.3]
+
+              lg:text-[3.15rem]
+              lg:leading-[1.22]
+            "
+          >
+            {slide.title}
+          </h2>
+        )}
 
         {slide.description ? (
           <p

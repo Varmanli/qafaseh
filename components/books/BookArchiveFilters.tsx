@@ -948,7 +948,8 @@ export default function BookArchiveFilters({
       {/* Books                                                              */}
       {/* ------------------------------------------------------------------ */}
 
-      <main
+      <section
+        aria-label="فهرست کتاب‌ها"
         className={`
           min-w-0
 
@@ -1001,7 +1002,7 @@ export default function BookArchiveFilters({
             />
           </>
         )}
-      </main>
+      </section>
     </div>
   );
 }

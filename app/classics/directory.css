@@ -1,0 +1,839 @@
+/* Only the two directory routes opt into these layout rules. Homepage CSS is reused unchanged. */
+.classical-directory .directory-container {
+  max-width: 1344px;
+  padding: 0 28px 56px;
+  margin: auto;
+}
+
+/* Compact, content-first editorial header (no bulky hero or dashboard counters) */
+.classical-directory .directory-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px 24px;
+  padding-block: 24px 18px;
+}
+
+.classical-directory .directory-breadcrumbs {
+  order: 2;
+}
+
+.classical-directory .directory-title {
+  order: 1;
+  font-size: clamp(26px, 2.5vw, 34px);
+  font-weight: 900;
+  line-height: 1.5;
+  letter-spacing: -0.6px;
+  color: var(--kohan-ink);
+}
+
+/* Refined Search & Filter Section */
+.classical-directory .directory-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 16px 18px;
+  margin-bottom: 32px;
+  border-radius: 18px;
+  background: var(--home-card);
+  border: 1px solid var(--kohan-border);
+}
+
+.classical-directory .directory-search-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.classical-directory .directory-search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+  height: 48px;
+  border-radius: 13px;
+  background: var(--kohan-bg);
+  border: 1px solid var(--kohan-border);
+  transition: border-color 0.18s ease;
+}
+
+.classical-directory .directory-search-box:focus-within {
+  border-color: var(--kohan-gold);
+}
+
+.classical-directory .directory-search-icon {
+  position: absolute;
+  right: 14px;
+  color: var(--kohan-gold);
+  pointer-events: none;
+}
+
+.classical-directory .directory-search-box input {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  padding: 0 42px 0 8px;
+  color: var(--kohan-ink);
+  font-size: 13.5px;
+}
+
+.classical-directory .directory-search-box input:focus {
+  outline: none;
+}
+
+.classical-directory .directory-search-box input::placeholder {
+  color: var(--kohan-ink-muted);
+}
+
+.classical-directory .directory-clear-q {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  color: var(--kohan-ink-muted);
+  transition: color 0.16s ease, background-color 0.16s ease;
+}
+
+.classical-directory .directory-clear-q:hover {
+  color: var(--kohan-ink);
+  background: var(--kohan-surface-muted);
+}
+
+.classical-directory .directory-search-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  height: 38px;
+  margin-inline-end: 5px;
+  padding: 0 16px;
+  flex-shrink: 0;
+  border: 0;
+  border-radius: 10px;
+  background: var(--home-teal);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.18s ease;
+}
+
+.classical-directory .directory-search-btn:hover {
+  background: #176667;
+}
+
+/* Works inline selects */
+.classical-directory .directory-selects {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.classical-directory .directory-selects select {
+  height: 48px;
+  min-width: 134px;
+  padding-inline: 12px 26px;
+  border-radius: 13px;
+  border: 1px solid var(--kohan-border);
+  background: var(--kohan-bg);
+  color: var(--kohan-ink);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.18s ease;
+}
+
+.classical-directory .directory-selects select:hover {
+  border-color: var(--kohan-border-strong);
+}
+
+.classical-directory .directory-apply-btn {
+  height: 48px;
+  padding: 0 14px;
+  border-radius: 13px;
+  border: 1px solid var(--kohan-border-strong);
+  background: transparent;
+  color: var(--kohan-ink);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+
+.classical-directory .directory-apply-btn:hover {
+  background: var(--kohan-bg);
+  border-color: var(--kohan-gold);
+}
+
+/* Authors segmented sort pills */
+.classical-directory .directory-sort-pills {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: 13px;
+  background: var(--kohan-bg);
+  border: 1px solid var(--kohan-border);
+}
+
+.classical-directory .directory-sort-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 38px;
+  padding: 0 13px;
+  border-radius: 9px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--kohan-ink-secondary);
+  white-space: nowrap;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+.classical-directory .directory-sort-pill:hover {
+  color: var(--kohan-ink);
+}
+
+.classical-directory .directory-sort-pill.is-active {
+  background: var(--home-teal);
+  color: #fff;
+}
+
+/* 1-click literary world chips */
+.classical-directory .directory-chips-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--kohan-border);
+}
+
+.classical-directory .directory-chips {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding-block: 2px;
+}
+
+.classical-directory .directory-chips::-webkit-scrollbar {
+  display: none;
+}
+
+.classical-directory .directory-chip {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  min-height: 34px;
+  padding: 0 13px;
+  border-radius: 999px;
+  border: 1px solid var(--kohan-border);
+  background: var(--kohan-bg);
+  color: var(--kohan-ink-secondary);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: border-color 0.16s ease, color 0.16s ease, background-color 0.16s ease;
+}
+
+.classical-directory .directory-chip:hover {
+  border-color: var(--kohan-gold);
+  color: var(--kohan-ink);
+}
+
+.classical-directory .directory-chip.is-active {
+  border-color: var(--home-teal);
+  background: var(--home-teal);
+  color: #fff;
+}
+
+.classical-directory .directory-reset {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  min-height: 34px;
+  padding: 0 11px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--kohan-gold);
+  white-space: nowrap;
+  transition: background-color 0.16s ease;
+}
+
+.classical-directory .directory-reset:hover {
+  background: var(--kohan-gold-soft);
+}
+
+/* Authors Grid */
+.classical-directory .directory-authors-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.classical-directory .directory-authors-grid .home-author {
+  min-height: 164px;
+  border: 1px solid transparent;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.classical-directory .directory-authors-grid .home-author:hover {
+  transform: translateY(-2px);
+  border-color: var(--kohan-border);
+}
+
+.classical-directory .directory-authors-grid h2 {
+  font-size: 23px;
+  line-height: 1.65;
+  font-weight: 900;
+}
+
+.classical-directory .directory-authors-grid .home-author-copy {
+  padding-inline-start: 17px;
+  width: 51%;
+}
+
+.classical-directory .directory-authors-grid .home-author-portrait {
+  width: 54%;
+}
+
+.classical-directory .directory-authors-grid .home-author p {
+  font-size: 12px;
+}
+
+.classical-directory .directory-authors-grid .home-author:hover h2 {
+  color: var(--kohan-gold);
+}
+
+.classical-directory .directory-stone-mark {
+  position: absolute;
+  bottom: 0;
+  left: 12%;
+  width: 78%;
+  height: 84%;
+  background: #d3cdbf;
+  color: #54594f;
+  border-radius: 50px 50px 0 0;
+  box-shadow: inset 5px 0 #b5b1a4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.classical-directory .directory-stone-mark > svg {
+  width: 38px;
+  height: 38px;
+}
+
+.classical-directory .directory-stone-mark > span {
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* Works Bookshelf Grid */
+.classical-directory .directory-works-grid {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 38px 26px;
+  padding-block: 6px 12px;
+}
+
+.classical-directory .directory-works-grid .home-book {
+  padding-inline: 6px;
+  border-radius: 6px;
+  transition: transform 0.2s ease;
+}
+
+.classical-directory .directory-works-grid .home-book:hover {
+  transform: translateY(-4px);
+}
+
+.classical-directory .directory-works-grid .home-cover {
+  width: 100%;
+  max-width: 176px;
+  padding: 24px 14px;
+}
+
+.classical-directory .directory-works-grid .home-cover > span {
+  font-size: 21px;
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+}
+
+.classical-directory .directory-works-grid .home-cover > em {
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.classical-directory .directory-works-grid .home-cover > small {
+  font-size: 9px;
+  bottom: 20px;
+}
+
+.classical-directory .directory-works-grid .home-book:hover .home-cover::before {
+  opacity: 0.48;
+}
+
+/* Refined Numbered Pagination */
+.classical-directory .directory-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 40px;
+  padding-top: 28px;
+  border-top: 1px solid var(--kohan-border);
+}
+
+.classical-directory .directory-page-nav {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: 12px;
+  border: 1px solid var(--kohan-border);
+  background: var(--kohan-bg);
+  color: var(--kohan-ink);
+  font-size: 13px;
+  font-weight: 600;
+  transition: border-color 0.16s ease, background-color 0.16s ease, color 0.16s ease;
+}
+
+.classical-directory .directory-page-nav:hover:not(.is-disabled) {
+  border-color: var(--kohan-gold);
+  background: var(--home-card);
+  color: var(--kohan-gold);
+}
+
+.classical-directory .directory-page-nav.is-disabled {
+  color: var(--kohan-ink-muted);
+  border-color: transparent;
+  background: transparent;
+  opacity: 0.55;
+  cursor: default;
+}
+
+.classical-directory .directory-page-numbers {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.classical-directory .directory-page-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  height: 40px;
+  padding-inline: 10px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  color: var(--kohan-ink-secondary);
+  font-size: 13.5px;
+  font-weight: 700;
+  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+
+.classical-directory .directory-page-num:hover:not(.is-active) {
+  background: var(--home-card);
+  border-color: var(--kohan-border);
+  color: var(--kohan-ink);
+}
+
+.classical-directory .directory-page-num.is-active {
+  background: var(--home-teal);
+  color: #fff;
+}
+
+.classical-directory .directory-page-ellipsis {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 40px;
+  color: var(--kohan-ink-muted);
+  font-size: 14px;
+}
+
+/* Empty state */
+.classical-directory .directory-empty {
+  padding-block: 48px;
+  border: 0;
+  background: transparent;
+}
+
+.classical-directory .directory-empty > div:first-child {
+  display: none;
+}
+
+.classical-directory .directory-empty h3 {
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.classical-directory .directory-empty a {
+  border-radius: 12px;
+}
+
+.classical-directory :is(input, select, button, a):focus-visible {
+  outline: 2px solid var(--kohan-ring);
+  outline-offset: 3px;
+}
+
+@media (max-width: 1100px) {
+  .classical-directory .directory-search-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .classical-directory .directory-selects {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+  }
+
+  .classical-directory .directory-sort-pills {
+    width: fit-content;
+  }
+
+  .classical-directory .directory-authors-grid {
+    gap: 16px;
+  }
+
+  .classical-directory .directory-authors-grid h2 {
+    font-size: 20px;
+  }
+
+  .classical-directory .directory-authors-grid .home-author-copy {
+    padding-inline-start: 12px;
+  }
+
+  .classical-directory .directory-works-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 30px 20px;
+  }
+}
+
+@media (max-width: 900px) {
+  .classical-directory .directory-authors-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .classical-directory .directory-authors-grid h2 {
+    font-size: 24px;
+  }
+
+  .classical-directory .directory-authors-grid .home-author-copy {
+    width: 49%;
+    padding-inline-start: 20px;
+  }
+
+  .classical-directory .directory-works-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 32px 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  .classical-directory .directory-container {
+    padding: 0 18px 36px;
+  }
+
+  .classical-directory .directory-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    padding-block: 18px 14px;
+  }
+
+  .classical-directory .directory-breadcrumbs {
+    order: 1;
+  }
+
+  .classical-directory .directory-title {
+    order: 2;
+    font-size: 26px;
+  }
+
+  .classical-directory .directory-controls {
+    padding: 12px;
+    border-radius: 15px;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+
+  .classical-directory .directory-search-box {
+    height: 44px;
+    border-radius: 11px;
+  }
+
+  .classical-directory .directory-search-box input {
+    font-size: 12.5px;
+    padding-inline-start: 36px;
+  }
+
+  .classical-directory .directory-search-icon {
+    right: 11px;
+    width: 16px;
+  }
+
+  .classical-directory .directory-search-btn {
+    height: 34px;
+    padding: 0 12px;
+    font-size: 12px;
+    border-radius: 9px;
+  }
+
+  .classical-directory .directory-selects {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .classical-directory .directory-selects select {
+    height: 42px;
+    min-width: 0;
+    font-size: 12px;
+    border-radius: 10px;
+    padding-inline: 8px 20px;
+  }
+
+  .classical-directory .directory-apply-btn {
+    grid-column: 1 / -1;
+    height: 40px;
+    border-radius: 10px;
+    font-size: 12px;
+  }
+
+  .classical-directory .directory-sort-pills {
+    width: 100%;
+    height: 42px;
+    border-radius: 11px;
+  }
+
+  .classical-directory .directory-sort-pill {
+    flex: 1;
+    height: 32px;
+    font-size: 12px;
+  }
+
+  .classical-directory .directory-chips-row {
+    padding-top: 10px;
+  }
+
+  .classical-directory .directory-chip {
+    min-height: 32px;
+    padding: 0 11px;
+    font-size: 11.5px;
+  }
+
+  .classical-directory .directory-authors-grid {
+    gap: 12px;
+  }
+
+  .classical-directory .directory-authors-grid .home-author {
+    min-height: 142px;
+  }
+
+  .classical-directory .directory-authors-grid .home-author-copy {
+    width: 55%;
+    padding-inline-start: 10px;
+  }
+
+  .classical-directory .directory-authors-grid h2 {
+    font-size: 18px;
+  }
+
+  .classical-directory .directory-authors-grid .home-author p {
+    font-size: 11px;
+  }
+
+  .classical-directory .directory-authors-grid .home-author-portrait {
+    width: 52%;
+  }
+
+  .classical-directory .directory-stone-mark {
+    height: 78%;
+    width: 76%;
+    left: 8%;
+    border-radius: 30px 30px 0 0;
+  }
+
+  .classical-directory .directory-stone-mark > svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .classical-directory .directory-stone-mark > span {
+    font-size: 9px;
+  }
+
+  .classical-directory .directory-works-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 18px;
+  }
+
+  .classical-directory .directory-works-grid .home-cover {
+    max-width: 148px;
+    padding: 20px 12px;
+  }
+
+  .classical-directory .directory-works-grid .home-cover > span {
+    font-size: 19px;
+  }
+
+  .classical-directory .directory-works-grid .home-cover > i {
+    margin-block: 12px;
+  }
+
+  .classical-directory .directory-works-grid .home-cover > small {
+    bottom: 18px;
+  }
+
+  .classical-directory .directory-pagination {
+    gap: 6px;
+    margin-top: 28px;
+    padding-top: 20px;
+  }
+
+  .classical-directory .directory-page-nav {
+    min-height: 36px;
+    padding: 0 10px;
+    font-size: 12px;
+  }
+
+  .classical-directory .directory-page-num {
+    min-width: 36px;
+    height: 36px;
+    font-size: 12.5px;
+  }
+}
+
+@media (max-width: 374px) {
+  .classical-directory .directory-authors-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .classical-directory .directory-authors-grid .home-author {
+    min-height: 150px;
+  }
+
+  .classical-directory .directory-authors-grid h2 {
+    font-size: 24px;
+  }
+
+  .classical-directory .directory-authors-grid .home-author-copy {
+    width: 52%;
+    padding-inline-start: 20px;
+  }
+
+  .classical-directory .directory-authors-grid .home-author p {
+    font-size: 13px;
+  }
+
+  .classical-directory .directory-authors-grid .home-author-portrait {
+    width: 50%;
+  }
+
+  .classical-directory .directory-works-grid {
+    gap: 26px 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .classical-directory .directory-authors-grid .home-author,
+  .classical-directory .directory-works-grid .home-book {
+    transition: none;
+  }
+  .classical-directory .directory-authors-grid .home-author:hover,
+  .classical-directory .directory-works-grid .home-book:hover {
+    transform: none;
+  }
+}
+
+/* Higher specificity keeps the approved editorial palette independent of route CSS loading order. */
+.classical-root.classical-directory {
+  --kohan-bg: #f7f3ea;
+  --kohan-bg-elevated: #f7f3ea;
+  --kohan-surface: #f7f3ea;
+  --kohan-surface-muted: #eee7dc;
+  --kohan-ink: #202522;
+  --kohan-ink-secondary: #6f6a60;
+  --kohan-ink-muted: #746c60;
+  --kohan-border: #d8d1c5;
+  --kohan-border-strong: #aaa193;
+  --kohan-gold: #104f50;
+  --kohan-gold-soft: #104f5010;
+  --kohan-ring: #104f50;
+}
+
+.classical-root.classical-directory[data-theme="dark"] {
+  --kohan-bg: #171d1b;
+  --kohan-bg-elevated: #171d1b;
+  --kohan-surface: #202825;
+  --kohan-surface-muted: #28312b;
+  --kohan-ink: #f4efe5;
+  --kohan-ink-secondary: #c5bfb2;
+  --kohan-ink-muted: #b0a99c;
+  --kohan-border: #3e4943;
+  --kohan-border-strong: #6f7b72;
+  --kohan-gold: #8bc5bf;
+  --kohan-gold-soft: #8bc5bf12;
+  --kohan-ring: #8bc5bf;
+}
+
+/* Minimal author search with on-demand filter and sort panels. */
+.classical-directory .directory-container .directory-header { justify-content: flex-start; padding-block: 18px 14px; }
+.authors-toolbar { position: relative; margin-bottom: 28px; }
+.authors-search-row { display: flex; gap: 10px; align-items: center; }
+.authors-search-input { display: flex; align-items: center; flex: 1; min-width: 0; height: 48px; border: 1px solid var(--kohan-border); border-radius: 14px; background: var(--home-card); }
+.authors-search-input:focus-within { border-color: var(--kohan-gold); }
+.authors-search-input input { width: 100%; min-width: 0; height: 100%; padding: 0 16px; background: transparent; border: 0; color: var(--kohan-ink); font-size: 13px; }
+.classical-directory .authors-search-input input:focus-visible { outline: none; }
+.authors-search-input input::placeholder { color: var(--kohan-ink-muted); }
+.authors-search-input button { display: grid; place-items: center; flex-shrink: 0; width: 44px; height: 40px; margin-inline-end: 4px; border-radius: 10px; color: var(--kohan-gold); }
+.authors-tool-button { display: inline-flex; position: relative; align-items: center; justify-content: center; flex-shrink: 0; gap: 9px; height: 48px; padding: 0 16px; border: 1px solid var(--kohan-border); border-radius: 14px; color: var(--kohan-ink-secondary); font-size: 12px; background: transparent; }
+.authors-tool-button:hover, .authors-tool-button[aria-expanded="true"], .authors-tool-button[data-active="true"] { color: var(--kohan-gold); background: var(--kohan-gold-soft); border-color: var(--kohan-gold); }
+.authors-tool-button i { width: 5px; height: 5px; border-radius: 50%; background: currentColor; }
+.authors-tool-panel { position: absolute; inset-inline-end: 0; top: 58px; z-index: 30; width: min(320px, 100%); max-height: min(440px, 65dvh); overflow-y: auto; padding: 10px; border: 1px solid var(--kohan-border); border-radius: 16px; background: var(--kohan-bg); box-shadow: 0 12px 40px #0003; }
+.authors-tool-panel[hidden] { display: none; }
+.authors-tool-panel legend { padding: 6px 10px 10px; font-size: 11px; color: var(--kohan-ink-muted); }
+.authors-tool-panel label { display: flex; align-items: center; gap: 8px; min-height: 42px; padding: 8px 10px; border-radius: 9px; font-size: 12px; cursor: pointer; }
+.authors-tool-panel label:hover, .authors-tool-panel label:has(input:checked) { background: var(--kohan-gold-soft); color: var(--kohan-gold); }
+.authors-tool-panel label:focus-within { outline: 2px solid var(--kohan-ring); }
+.authors-tool-panel label span { flex: 1; }
+.authors-tool-panel input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.authors-tool-panel label svg { visibility: hidden; }
+.authors-tool-panel label:has(input:checked) svg { visibility: visible; }
+.authors-sort-panel { width: min(230px, 100%); }
+.authors-active-filters { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; padding-top: 12px; font-size: 11px; color: var(--kohan-ink-muted); }
+.authors-active-filters > span { padding: 4px 10px; border-radius: 8px; background: var(--kohan-gold-soft); color: var(--kohan-gold); }
+.authors-active-filters a { display: inline-flex; align-items: center; gap: 4px; }
+@media (max-width: 640px) {
+  .authors-search-row { gap: 7px; }
+  .authors-tool-button { width: 44px; height: 44px; padding: 0; border-radius: 12px; }
+  .authors-tool-button span { display: none; }
+  .authors-tool-button i { position: absolute; top: 7px; right: 7px; }
+  .authors-search-input { height: 44px; border-radius: 12px; }
+  .authors-search-input input { padding-inline: 12px 0; font-size: 12px; }
+  .authors-tool-panel { top: 54px; }
+}
+
+.authors-tool-panel fieldset + fieldset { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--kohan-border); }

@@ -1,0 +1,56 @@
+.worlds-page { max-width: 1344px; padding: 18px 28px 48px; margin-inline: auto; }
+.worlds-intro.home-hero { min-height: 290px; gap: 48px; padding-block: 12px 24px; }
+.worlds-intro .home-hero-copy { padding: 18px 0; }
+.worlds-intro h1 { font-size: clamp(36px,4vw,54px); line-height: 1.65; letter-spacing: -1.6px; }
+.worlds-intro .home-hero-description { max-width: 490px; font-size: 16px; line-height: 2; }
+.worlds-intro .home-eyebrow { font-size: 13px; }
+.worlds-intro .home-hero-actions { margin-top: 20px; }
+.worlds-intro .home-button { min-height: 44px; font-size: 13px; padding-inline: 20px; }
+.worlds-intro-art.home-hero-art { height: 280px; width: 100%; }
+.worlds-intro-art.home-hero-art::before { inset: 45px 10% 12px; }
+.worlds-intro-art.home-hero-art::after { inset: 80px 89% 35px 2%; }
+.worlds-intro-art .home-geometry { inset: 48% 0 12px 60%; }
+.worlds-catalog { scroll-margin-top: 24px; }
+.worlds-section-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 0; border-top: 1px solid var(--kohan-border); }
+.worlds-section-heading h2 { font-size: 23px; font-weight: 900; }
+.worlds-section-heading > span { font-size: 12px; color: var(--kohan-ink-muted); }
+.worlds-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 16px; }
+.worlds-card { display: flex; align-items: center; position: relative; isolation: isolate; min-height: 232px; padding: 22px 18px; border-radius: 16px; background: var(--home-card); overflow: hidden; transition: transform .2s, background-color .2s; }
+.worlds-card:hover { transform: translateY(-3px); background: color-mix(in srgb,var(--home-card) 94%,var(--kohan-gold)); }
+.worlds-card-copy { position: relative; z-index: 1; width: 55%; }
+.worlds-card-copy h3 { font-size: 22px; font-weight: 900; line-height: 1.7; }
+.worlds-card-copy p { margin-top: 8px; font-size: 11px; line-height: 2; color: var(--kohan-ink-secondary); }
+.worlds-card-link { display: inline-flex; align-items: center; gap: 7px; margin-top: 16px; font-size: 10px; color: var(--kohan-gold); }
+.worlds-card-art { position: absolute; left: 0; bottom: 0; width: 47%; height: 94%; }
+.worlds-card-art > span { position: absolute; inset: 30% 0 0; background: var(--home-teal); clip-path: polygon(20% 0,100% 20%,80% 100%,0 80%); }
+.worlds-card-art img { object-fit: contain; object-position: center bottom; }
+.worlds-invitation { display: flex; align-items: center; gap: 20px; padding: 28px 0 0; margin-top: 30px; border-top: 1px solid var(--kohan-border); }
+.worlds-invitation-icon { display: grid; place-items: center; flex-shrink: 0; width: 56px; height: 56px; color: var(--kohan-gold); }
+.worlds-invitation h2 { font-size: 18px; font-weight: 700; }
+.worlds-invitation p { margin-top: 8px; color: var(--kohan-ink-muted); line-height: 2; font-size: 12px; }
+.worlds-invitation > a { display: inline-flex; align-items: center; gap: 15px; margin-inline-start: auto; flex-shrink: 0; font-size: 12px; color: var(--kohan-gold); }
+@media (max-width:1050px) { .worlds-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } .worlds-card { min-height: 210px; } .worlds-invitation { flex-wrap: wrap; } }
+@media (max-width:700px) {
+  .worlds-page { padding: 16px 18px 36px; }
+  .worlds-intro.home-hero { grid-template-columns: 1fr; min-height: 0; gap: 0; padding-block: 12px 16px; }
+  .worlds-intro h1 { font-size: 36px; }
+  .worlds-intro .home-hero-description { font-size: 14px; }
+  .worlds-intro-art.home-hero-art { height: 190px; width: 280px; max-width: 100%; justify-self: center; }
+  .worlds-intro-art.home-hero-art::before { inset: 30px 8% 0; }
+  .worlds-intro-art .home-geometry { bottom: 0; }
+  .worlds-section-heading { align-items: start; flex-direction: column; gap: 6px; padding-block: 20px; }
+  .worlds-section-heading h2 { font-size: 21px; }
+  .worlds-invitation { display: grid; grid-template-columns: 40px minmax(0,1fr); align-items: start; gap: 12px; margin-top: 24px; padding-top: 22px; }
+  .worlds-invitation-icon { width: 40px; height: 40px; }
+  .worlds-invitation > div { flex: 1; min-width: 0; }
+  .worlds-invitation h2 { font-size: 16px; }
+  .worlds-invitation > a { grid-column: 2; justify-self: start; margin-inline-start: 0; }
+}
+@media (max-width:600px) {
+  .worlds-grid { grid-template-columns: 1fr; gap: 12px; }
+  .worlds-card { min-height: 190px; padding: 20px; }
+  .worlds-card-copy { width: 57%; }
+  .worlds-card-copy h3 { font-size: 23px; }
+  .worlds-card-art { width: 40%; height: 96%; }
+}
+@media (prefers-reduced-motion:reduce) { .worlds-card { transition: none; } .worlds-card:hover { transform: none; } }

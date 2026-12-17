@@ -7,7 +7,7 @@ import type { Character } from "@/types/classics/ferdowsi/character";
 export function CharacterCard({ character }: { character: Character }) {
   return (
     <Link
-      href={`/classics/ferdowsi/characters/${encodeURIComponent(character.slug)}`}
+      href={`/classics/works/shahnameh/characters/${encodeURIComponent(character.slug)}`}
       className="group relative mx-auto flex w-full max-w-80 flex-col items-center justify-center px-3 py-6 transition-all duration-500 sm:px-4 lg:max-w-84"
     >
       {/* هاله نوری پشت کارت که در هوور نمایان می‌شود */}

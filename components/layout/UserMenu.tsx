@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import toast from "react-hot-toast";
 
+import { HomeCustomizationMenuItem } from "@/components/classics/HomeCustomization";
 import type { LayoutUser } from "@/components/layout/types";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import ProfileMenuTour from "@/components/onboarding/ProfileMenuTour";
@@ -423,6 +424,7 @@ export default function UserMenu({
               <Divider />
 
               <div className="space-y-0.5">
+                <HomeCustomizationMenuItem onSelect={() => setOpen(false)} />
                 {adminItems.map((item) => (
                   <MenuLink
                     key={item.label}

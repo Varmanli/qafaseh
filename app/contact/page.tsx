@@ -31,7 +31,7 @@ export default async function ContactPage({
 
   return (
     <PublicShell>
-      <main dir="rtl" className="relative isolate mx-auto max-w-7xl overflow-hidden px-4 py-9 sm:px-6 sm:py-14">
+      <div dir="rtl" className="relative isolate mx-auto max-w-7xl overflow-hidden px-4 py-9 sm:px-6 sm:py-14">
         <div aria-hidden="true" className="pointer-events-none absolute -top-20 right-1/4 -z-10 h-80 w-80 rounded-full bg-primary/15 blur-[100px]" />
         <div aria-hidden="true" className="pointer-events-none absolute top-96 -left-32 -z-10 h-72 w-72 rounded-full bg-accent-book/10 blur-[100px]" />
 
@@ -52,7 +52,7 @@ export default async function ContactPage({
 
           <ContactForm initialTopic={initialTopic} initialBookTitle={bookTitle} />
         </div>
-      </main>
+      </div>
     </PublicShell>
   );
 }

@@ -1,6 +1,7 @@
 import { createHash } from "node:crypto";
 import { access, readFile } from "node:fs/promises";
 import { join, resolve } from "node:path";
+import { pathToFileURL } from "node:url";
 import pg from "pg";
 import { PRODUCTION_MIGRATION_BASELINE, assertUnchangedTargetFingerprint, validatePreflight } from "./migration-preflight.mjs";
 
@@ -179,6 +180,14 @@ async function main() {
     validatePreflight({ journalEntries: artifacts.entries, ledgerRows: ledger, canonicalTablesExist: await canonicalTablesExist(client), baselineTag: process.env.MIGRATION_BASELINE_TAG ?? PRODUCTION_MIGRATION_BASELINE });
     if (ledger.length !== artifacts.entries.length) throw new Error("Post-migration verification failed: migrations remain pending.");
     await verifyRequiredSchema(client);
+    if (artifacts.entries.some(entry => entry.tag === "0084_story_section_image_captions")) {
+      const { rows } = await client.query(`SELECT column_name, data_type FROM information_schema.columns
+        WHERE table_schema='classics' AND table_name='story_sections' AND column_name IN ('image_title','image_caption','reading_images')`);
+      const types = new Map(rows.map(row => [row.column_name, row.data_type]));
+      if (types.get("image_title") !== "text" || types.get("image_caption") !== "text" || types.get("reading_images") !== "jsonb") {
+        throw new Error("Post-migration verification failed: classics story image columns differ from 0084.");
+      }
+    }
     if (process.env.RUN_MIGRATION_LEDGER_FINAL_REPAIR === "true") {
       const finalEntry = artifacts.entries.at(-1);
       const recorded = finalEntry && ledger.some((row) => row.hash === finalEntry.hash && Number(row.created_at) === Number(finalEntry.when));
@@ -189,7 +198,7 @@ async function main() {
   } finally { await client.end(); }
 }
 
-if (import.meta.url === `file://${process.argv[1]?.replaceAll("\\", "/")}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   if (mode !== "preflight" && mode !== "postflight") {
     console.error("[migrations] failed: Usage: run-production-migrations.mjs <preflight|postflight>");
     process.exit(1);

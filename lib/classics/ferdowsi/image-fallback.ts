@@ -8,3 +8,12 @@ const missingKeys = [
   "uploads/2026/09/ecbcd7c2-e986-4439-b08b-05e7f744e594.webp"
 ];
 export function resolveClassicsImage(src: string) { return missingKeys.some(key => src.split(/[?#]/)[0].endsWith('/'+key)) ? CLASSICS_IMAGE_FALLBACK : src; }
+
+export function resolveClassicsReaderImage(src: string): string {
+  const legacyOrigin = "https://shahname.s3.ir-thr-at1.arvanstorage.ir";
+  const path = src.startsWith(legacyOrigin + "/uploads/") ? src.slice(legacyOrigin.length) : src;
+  const routed = path.startsWith("/uploads/") && !path.startsWith("/uploads/classics/")
+    ? "/classics/ferdowsi" + path
+    : path;
+  return resolveClassicsImage(routed);
+}

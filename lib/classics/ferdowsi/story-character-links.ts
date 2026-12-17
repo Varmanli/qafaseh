@@ -43,7 +43,7 @@ export function linkCharacterNamesInHtml(
         const escapedName = escapeRegExp(character.name);
         next = next.replace(
           new RegExp(`(^|\\s)(${escapedName})(?=\\s|$|[،.؛:!؟])`, "g"),
-          `$1<a class="story-character-link cursor-pointer border-b border-dotted border-shah-gold-500/35 px-0.5 text-inherit no-underline decoration-shah-gold-500/35 underline-offset-4 transition hover:border-shah-gold-500/70 hover:bg-shah-gold-500/7" href="/classics/ferdowsi/characters/${encodeURIComponent(character.slug)}" data-story-character="${escapeAttribute(character.slug)}">$2</a>`,
+          `$1<a class="story-character-link cursor-pointer border-b border-dotted border-shah-gold-500/35 px-0.5 text-inherit no-underline decoration-shah-gold-500/35 underline-offset-4 transition hover:border-shah-gold-500/70 hover:bg-shah-gold-500/7" href="/classics/works/shahnameh/characters/${encodeURIComponent(character.slug)}" data-story-character="${escapeAttribute(character.slug)}">$2</a>`,
         );
       }
       return next;

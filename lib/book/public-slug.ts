@@ -46,9 +46,10 @@ export async function generateUniqueCatalogBookSlug(
   title: string,
   fallbackId: string,
   currentId?: string,
+  executor: Pick<typeof db, "select"> = db,
 ): Promise<string> {
   const base = slugify(title) || `book-${fallbackId.slice(0, 6)}`;
-  const rows = await db
+  const rows = await executor
     .select({ id: CatalogBook.id, slug: CatalogBook.slug })
     .from(CatalogBook)
     .where(

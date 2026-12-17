@@ -6,6 +6,11 @@ set -eu
 : "${DATABASE_BACKUP_DIR:=/app/backups}"
 export DATABASE_BACKUP_DIR
 
+node ./scripts/validate-runtime-env.mjs
+runtime_database_url="$DATABASE_URL"
+export DATABASE_URL="${MIGRATION_DATABASE_URL:-$DATABASE_URL}"
+
+
 # Coolify/Docker volumes are mounted after image construction and are commonly
 # root-owned. The backup step below must be able to create a dump there. Start
 # as root solely to repair the declared backup directory, then run Next as the
@@ -76,6 +81,9 @@ npm run db:migrate
 
 echo "Running migration postflight verification..."
 node ./scripts/run-production-migrations.mjs postflight
+
+export DATABASE_URL="$runtime_database_url"
+unset MIGRATION_DATABASE_URL runtime_database_url
 
 echo "Starting Next.js server..."
 exec su-exec nextjs "$@"

@@ -13,6 +13,12 @@ import { decodeBlogCategorySlug } from "@/lib/blog/category-slug";
 import { BLOG_PAGE_SIZE, getPublicBlogCategoryBySlug, listPublicBlogCategories, listPublicBlogPosts } from "@/lib/blog/service";
 import { normalizeMediaUrl } from "@/lib/book/cover";
 import { buildPageMetadata } from "@/lib/seo/metadata";
+import { toAbsoluteUrl } from "@/lib/seo/site";
+import {
+  buildBreadcrumbJsonLd,
+  buildCollectionPageJsonLd,
+  serializeJsonLd,
+} from "@/lib/seo/structured-data";
 
 export const dynamic = "force-dynamic";
 
@@ -21,17 +27,32 @@ type CategoryPageProps = {
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 };
 
-export async function generateMetadata({ params }: Pick<CategoryPageProps, "params">): Promise<Metadata> {
+export async function generateMetadata({ params, searchParams }: CategoryPageProps): Promise<Metadata> {
   const { slug } = await params;
+  const query = await searchParams;
   const requested = decodeBlogCategorySlug(slug);
   const category = await getPublicBlogCategoryBySlug(requested);
   const resolved = category ?? getMagazineCategory(requested);
-  if (!resolved) return { title: "دسته‌بندی پیدا نشد | قفسه" };
+  if (!resolved) {
+    return {
+      title: "دسته‌بندی پیدا نشد | قفسه",
+      robots: { index: false, follow: false },
+    };
+  }
+  const hasFilter = Boolean(query.q || query.sort);
+  const page = Math.max(1, Math.floor(Number(typeof query.page === "string" ? query.page : "1")) || 1);
+  const basePath = `/blog/category/${encodeURIComponent(resolved.slug)}`;
+  const path = !hasFilter && page > 1 ? `${basePath}?page=${page}` : basePath;
+
   return buildPageMetadata({
-    title: `${resolved.name} | مجله قفسه`,
+    title:
+      !hasFilter && page > 1
+        ? `${resolved.name} — صفحه ${page.toLocaleString("fa-IR")} | مجله قفسه`
+        : `${resolved.name} | مجله قفسه`,
     description: resolved.description || `نوشته‌ها و مقاله‌های مجله قفسه درباره ${resolved.name}.`,
-    path: `/blog/category/${encodeURIComponent(resolved.slug)}`,
+    path,
     image: normalizeMediaUrl(category?.coverImage),
+    noIndex: hasFilter,
   });
 }
 
@@ -60,9 +81,30 @@ export default async function MagazineCategoryPage({ params, searchParams }: Cat
   ]);
   const postCount = categories.find((item) => item.slug === resolved.slug)?.postCount ?? 0;
 
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd([
+    { name: "قفسه", url: toAbsoluteUrl("/") },
+    { name: "مجله قفسه", url: toAbsoluteUrl("/blog") },
+    { name: resolved.name, url: toAbsoluteUrl(pathname) },
+  ]);
+
+  const collectionJsonLd = buildCollectionPageJsonLd({
+    name: `${resolved.name} | مجله قفسه`,
+    description: resolved.description || `نوشته‌ها و مقاله‌های مجله قفسه درباره ${resolved.name}.`,
+    url: toAbsoluteUrl(pathname),
+    numberOfItems: postCount,
+  });
+
   return (
     <PublicShell>
-      <main dir="rtl" className="mx-auto max-w-7xl px-4 pb-20 pt-5 sm:px-6 sm:pt-8 lg:px-8">
+      <div dir="rtl" className="mx-auto max-w-7xl px-4 pb-20 pt-5 sm:px-6 sm:pt-8 lg:px-8">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: serializeJsonLd(breadcrumbJsonLd) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: serializeJsonLd(collectionJsonLd) }}
+        />
         <nav aria-label="مسیر صفحه" className="mb-5 flex flex-wrap items-center gap-2 text-[11px] text-muted-foreground">
           <Link href="/" className="transition-colors hover:text-primary">قفسه</Link><ChevronLeft aria-hidden="true" className="size-3" />
           <Link href="/blog" className="transition-colors hover:text-primary">مجله</Link><ChevronLeft aria-hidden="true" className="size-3" />
@@ -91,7 +133,7 @@ export default async function MagazineCategoryPage({ params, searchParams }: Cat
             pathname={pathname} searchParams={query} emptyResetHref={pathname}
             emptyDescription={postCount ? undefined : "این قفسه تازه چیده شده؛ اولین مقاله‌هایش به‌زودی اینجا قرار می‌گیرند. تا آن وقت، قفسه‌های دیگر مجله را کشف کن."} />
         </section>
-      </main>
+      </div>
     </PublicShell>
   );
 }

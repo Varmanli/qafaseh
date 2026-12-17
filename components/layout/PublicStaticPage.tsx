@@ -15,7 +15,7 @@ export default async function PublicStaticPage({ slug }: { slug: string }) {
 
   return (
     <PublicShell>
-      <main className="relative mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20">
+      <div className="relative mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20">
         {/* Soft background glow */}
         <div className="pointer-events-none absolute inset-x-0 top-0 h-[320px] bg-gradient-to-b from-primary/10 via-transparent to-transparent blur-2xl" />
 
@@ -73,7 +73,7 @@ export default async function PublicStaticPage({ slug }: { slug: string }) {
             </p>
           )}
         </article>
-      </main>
+      </div>
     </PublicShell>
   );
 }

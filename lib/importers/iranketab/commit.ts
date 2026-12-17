@@ -576,6 +576,8 @@ export async function commitIranKetabImport(params: {
           const slug = await generateUniqueCatalogBookSlug(
             draft.catalog.fields.title,
             id,
+            undefined,
+            tx,
           );
           const [created] = await tx
             .insert(CatalogBook)

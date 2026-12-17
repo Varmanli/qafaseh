@@ -1,0 +1,12 @@
+/* Shared stone cover rendering across the complete classics catalog. */
+.stone-book-cover { position: relative; width: 100%; aspect-ratio: 2 / 3; container-type: inline-size; overflow: hidden; border-radius: 3px 7px 7px 3px; background: #d7c8ad; box-shadow: -4px 5px 0 -1px #8f8878, -8px 10px 18px -8px #0005; color: #333a32; }
+.stone-book-cover-image { object-fit: cover; }
+.stone-book-cover-title { position: absolute; top: 17.5%; transform: translateY(-50%); inset-inline: 12%; text-align: center; font-size: clamp(4px, 10cqw, 34px); font-weight: 900; line-height: 1.65; text-shadow: 0 1px 0 #ffffff66; text-wrap: balance; }
+.stone-book-cover-author { position: absolute; top: 90%; transform: translateY(-50%); inset-inline: 12%; text-align: center; font-size: clamp(3px, 6.6cqw, 22px); font-weight: 700; line-height: 1.4; text-wrap: balance; }
+.home-book > .stone-book-cover { width: 190px; max-width: 100%; }
+.directory-works-grid .stone-book-cover { max-width: 176px; }
+.category-featured-stone { width: 150px; }
+.search-stone-mini { width: 68px; min-width: 68px; flex-shrink: 0; }
+@media (max-width: 640px) { .category-featured-stone { width: 124px; } .search-stone-mini { width: 56px; min-width: 56px; } }
+
+.stone-book-cover-credit { font-size: clamp(2px, 5cqw, 17px); line-height: 1.35; }

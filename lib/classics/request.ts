@@ -9,3 +9,10 @@ export async function readJsonBody(request: Request, maxBytes?: number): Promise
   }
   return payload as Record<string, unknown>;
 }
+
+/** Driver/storage errors can contain SQL, parameters or infrastructure details. */
+export function publicClassicsError(error: unknown): string {
+  if (error instanceof RequestError && error.status < 500) return error.message;
+  console.error("[classics] operation failed", { code: typeof error === "object" && error && "code" in error ? String(error.code).slice(0, 32) : "INTERNAL_ERROR" });
+  return "انجام درخواست ممکن نشد؛ لطفاً دوباره تلاش کنید.";
+}

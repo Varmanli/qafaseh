@@ -50,7 +50,7 @@ export function StoryHero({ story }: StoryHeroProps) {
           {/* Breadcrumb */}
           <nav className="mb-7 flex flex-wrap items-center gap-3">
             <Link
-              href="/classics/ferdowsi/stories"
+              href="/classics/works/shahnameh/stories"
               className="group inline-flex items-center gap-2 rounded-full border border-shah-gold-400/15 bg-black/20 px-4 py-2 text-xs font-black tracking-widest text-shah-gold-300 backdrop-blur-xl transition-all duration-300 hover:border-shah-gold-400/40 hover:bg-shah-gold-500 hover:text-shah-black-950"
             >
               <svg

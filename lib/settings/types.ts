@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { SITE_FONT_IDS } from "./fonts";
 
 // شکل تایپ‌شده‌ی تنظیمات سایت. در دیتابیس به‌صورت کلید-مقدار ذخیره می‌شود؛
 // این فایل مرجع واحدِ شکل، مقادیر پیش‌فرض و اعتبارسنجی است (مشترک کلاینت/سرور).
@@ -24,6 +25,7 @@ export interface SiteSettings {
   defaultTheme: SettingsTheme;
   primaryColor: string;
   fontFamily: string;
+  classicsFontFamily: string;
   // شبکه‌های اجتماعی
   instagram: string;
   twitter: string;
@@ -49,6 +51,7 @@ export const SITE_SETTINGS_DEFAULTS: SiteSettings = {
   defaultTheme: "dark",
   primaryColor: "#2B6252",
   fontFamily: "",
+  classicsFontFamily: "",
   instagram: "",
   twitter: "",
   telegram: "",
@@ -102,7 +105,8 @@ export const siteSettingsSchema = z.object({
   ogImageUrl: optionalUrl,
   defaultTheme: z.enum(SETTINGS_THEMES).default("dark"),
   primaryColor: hexColor,
-  fontFamily: optionalText(120),
+  fontFamily: z.enum(["", ...SITE_FONT_IDS]).default(""),
+  classicsFontFamily: z.enum(["", ...SITE_FONT_IDS]).default(""),
   instagram: optionalText(120),
   twitter: optionalText(120),
   telegram: optionalText(120),

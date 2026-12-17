@@ -8,6 +8,7 @@ import {
   createBlogPost,
   listAdminBlogPosts,
 } from "@/lib/blog/service";
+import { evaluateBlogPostSeo } from "@/lib/blog/seo-validation";
 import {
   adminBlogListQuerySchema,
   blogPostInputSchema,
@@ -64,6 +65,14 @@ async function handlePOST(req: NextRequest) {
     return apiError("دسته‌بندی انتخاب‌شده معتبر نیست", 422);
   }
 
+  const seoAudit = evaluateBlogPostSeo(parsed.data);
+  if (parsed.data.status === "PUBLISHED" && !seoAudit.readyToPublish) {
+    return apiError(
+      seoAudit.errors[0]?.message ?? "نوشته پیش‌نیازهای فنی سئو برای انتشار را ندارد",
+      422,
+    );
+  }
+
   let created;
   try {
     created = await createBlogPost(parsed.data, gate.user.id);
@@ -77,7 +86,12 @@ async function handlePOST(req: NextRequest) {
     throw error;
   }
   return apiSuccess(
-    { id: created.id, slug: created.slug, message: "نوشته با موفقیت ثبت شد" },
+    {
+      id: created.id,
+      slug: created.slug,
+      seoWarnings: seoAudit.warnings,
+      message: "نوشته با موفقیت ثبت شد",
+    },
     { status: 201 },
   );
 }

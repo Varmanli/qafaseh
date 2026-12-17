@@ -25,7 +25,7 @@ export default function StaticContentPage({
 }) {
   return (
     <PublicShell>
-      <main className="mx-auto max-w-5xl px-4 py-8 sm:px-6 sm:py-10">
+      <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6 sm:py-10">
         <section className="overflow-hidden rounded-[2rem] border border-border/80 bg-card/90 p-6 shadow-[0_24px_70px_-52px_rgba(0,0,0,0.45)] sm:p-8">
           <span className="inline-flex rounded-full border border-border/70 bg-background/70 px-3 py-1 text-[11px] font-bold tracking-[0.18em] text-primary">
             {eyebrow}
@@ -68,7 +68,7 @@ export default function StaticContentPage({
             </section>
           ))}
         </div>
-      </main>
+      </div>
     </PublicShell>
   );
 }

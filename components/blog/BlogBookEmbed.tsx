@@ -44,7 +44,7 @@ export default function BlogBookEmbed({
       </div>
 
       <div className="flex min-w-0 flex-1 flex-col justify-center">
-        <h2
+        <p
           className="
             line-clamp-2
             text-lg
@@ -54,7 +54,7 @@ export default function BlogBookEmbed({
           "
         >
           {book.title}
-        </h2>
+        </p>
 
         {book.author && (
           <p className="mt-1 text-sm text-muted-foreground">{book.author}</p>

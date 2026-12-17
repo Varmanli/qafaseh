@@ -40,10 +40,12 @@ type StoryFormProps = {
 };
 
 type StorySectionForm = StorySection & {
+  readingImagesJson: string;
   imageFile: File | null;
   imagePreview: string;
   imageRemoved: boolean;
 };
+type StorySectionTextField = "title" | "content" | "imageTitle" | "imageCaption" | "readingImagesJson";
 
 type StoryFormState = {
   title: string;
@@ -83,6 +85,7 @@ function richTextHasContent(value: string) {
 function toSectionForm(section: StorySection): StorySectionForm {
   return {
     ...section,
+    readingImagesJson: JSON.stringify(section.readingImages ?? {}, null, 2),
     imageFile: null,
     imagePreview: section.image ?? "",
     imageRemoved: false,
@@ -95,6 +98,10 @@ function newSection(): StorySectionForm {
     title: "",
     content: "",
     image: "",
+    imageTitle: "",
+    imageCaption: "",
+    readingImages: {},
+    readingImagesJson: "{}",
     imageFile: null,
     imagePreview: "",
     imageRemoved: false,
@@ -255,7 +262,7 @@ export function StoryForm({ characters, story }: StoryFormProps) {
 
   function updateSection(
     id: string,
-    field: "title" | "content",
+    field: StorySectionTextField,
     value: string,
   ) {
     setForm((current) => ({
@@ -362,11 +369,13 @@ export function StoryForm({ characters, story }: StoryFormProps) {
       "sections",
       JSON.stringify(
         form.sections.map(
-          ({ content, id, image, imageRemoved, imagePreview, title }) => ({
+          ({ content, id, image, imageRemoved, imagePreview, title, imageTitle, imageCaption, readingImagesJson }) => ({
             id,
             title,
             content,
             image: imageRemoved ? "" : image || imagePreview || "",
+            imageTitle, imageCaption,
+            readingImages: parseReadingImages(readingImagesJson),
           }),
         ),
       ),
@@ -587,6 +596,10 @@ export function StoryForm({ characters, story }: StoryFormProps) {
   );
 }
 
+function parseReadingImages(value: string): StorySection["readingImages"] {
+  try { return JSON.parse(value) as StorySection["readingImages"]; } catch { return {}; }
+}
+
 function StoryFormHero({
   completion,
   isEdit,
@@ -667,7 +680,7 @@ function StorySectionEditor({
   onDelete: () => void;
   onImageChange: (file: File | null) => void;
   onImageRemove: () => void;
-  onUpdate: (field: "title" | "content", value: string) => void;
+  onUpdate: (field: StorySectionTextField, value: string) => void;
   section: StorySectionForm;
   total: number;
 }) {
@@ -721,6 +734,12 @@ function StorySectionEditor({
         </AdminField>
 
         <div className="rounded-2xl border border-shah-gold-500/12 bg-white/48 p-3 dark:border-white/8 dark:bg-black/12">
+          <AdminField label="عنوان تصویر">
+            <AdminTextInput value={section.imageTitle ?? ""} placeholder="مثلاً تصویر متن اصلی" onChange={(event) => onUpdate("imageTitle", event.target.value)} />
+          </AdminField>
+          <AdminField label="زیرنویس کوتاه تصویر">
+            <AdminTextInput value={section.imageCaption ?? ""} placeholder="شرح کوتاه و فارسی تصویر" onChange={(event) => onUpdate("imageCaption", event.target.value)} />
+          </AdminField>
           <AdminImageUpload
             label="تصویر این بخش"
             preview={section.imagePreview}
@@ -728,6 +747,9 @@ function StorySectionEditor({
             onChange={onImageChange}
             onRemove={onImageRemove}
           />
+          <AdminField label="تصاویر متن اصلی، روایت روان و خلاصه (JSON اختیاری)">
+            <AdminTextarea rows={5} value={section.readingImagesJson} onChange={(event) => onUpdate("readingImagesJson", event.target.value)} />
+          </AdminField>
         </div>
       </div>
     </article>

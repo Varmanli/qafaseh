@@ -9,6 +9,7 @@ import {
   getAdminBlogPostById,
   updateBlogPost,
 } from "@/lib/blog/service";
+import { evaluateBlogPostSeo } from "@/lib/blog/seo-validation";
 import { blogPostInputSchema } from "@/lib/validations/blog";
 
 export async function GET(
@@ -48,6 +49,14 @@ async function handlePUT(
     return apiError("دسته‌بندی انتخاب‌شده معتبر نیست", 422);
   }
 
+  const seoAudit = evaluateBlogPostSeo(parsed.data);
+  if (parsed.data.status === "PUBLISHED" && !seoAudit.readyToPublish) {
+    return apiError(
+      seoAudit.errors[0]?.message ?? "نوشته پیش‌نیازهای فنی سئو برای انتشار را ندارد",
+      422,
+    );
+  }
+
   const { id } = await params;
   const existing = await getAdminBlogPostById(id);
   if (!existing) return apiError("نوشته پیدا نشد", 404);
@@ -67,6 +76,7 @@ async function handlePUT(
   return apiSuccess({
     id: updated.id,
     slug: updated.slug,
+    seoWarnings: seoAudit.warnings,
     message: "نوشته به‌روزرسانی شد",
   });
 }

@@ -43,3 +43,10 @@ Thumbs.db
 README.md
 AGENTS.md
 CLAUDE.md
+
+# Authoring artifacts and audit evidence are not application assets.
+artifacts
+qafaseh-classics-audit
+qafaseh-classics-implementation
+.codex
+.agents

@@ -30,13 +30,22 @@ export function normalizePersianText(input: string): string {
     .toLocaleLowerCase("en-US");
 }
 
+function safeDecodePercentEncoded(input: string): string {
+  if (!input || !/%[0-9a-f]{2}/i.test(input)) return input;
+  try {
+    return decodeURIComponent(input);
+  } catch {
+    return input;
+  }
+}
+
 /**
  * ساخت اسلاگ از عنوان. حروف فارسی/لاتین و اعداد حفظ می‌شوند؛ فاصله و نشانه‌ها
  * به خط تیره تبدیل می‌شوند. This is the only normalization used for public
  * book and reference route keys.
  */
 export function slugify(input: string): string {
-  return normalizePersianText(input)
+  return normalizePersianText(safeDecodePercentEncoded(input))
     .trim()
     .replace(/[^\p{L}\p{N}]+/gu, "-")
     .replace(/-+/g, "-")

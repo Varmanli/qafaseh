@@ -5,13 +5,23 @@ type IranKetabReferenceProfile = NonNullable<
 >;
 
 /**
- * IranKetab's title metadata is source branding, not curated Qafaseh SEO.
- * Keep it in the import draft for review, but never pass it to persistence.
+ * IranKetab's title metadata and boilerplate store descriptions are source
+ * branding, not curated Qafaseh SEO. Keep them in the import draft for review,
+ * but never persist bookstore boilerplate into Qafaseh metadata.
  */
 export function referenceInputWithoutIranKetabSeoTitle(
   profile: IranKetabReferenceProfile | undefined,
 ): Omit<IranKetabReferenceProfile, "seoTitle"> {
   if (!profile) return {};
-  const { seoTitle: _sourceSeoTitle, ...referenceInput } = profile;
-  return referenceInput;
+  const { seoTitle: _sourceSeoTitle, seoDescription, ...referenceInput } = profile;
+  const cleanedSeoDescription =
+    seoDescription && /^معرفی\s+و\s+خرید\s+کتاب/i.test(seoDescription.trim())
+      ? undefined
+      : seoDescription;
+  return {
+    ...referenceInput,
+    ...(cleanedSeoDescription !== undefined
+      ? { seoDescription: cleanedSeoDescription }
+      : {}),
+  };
 }

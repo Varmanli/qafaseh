@@ -1,6 +1,7 @@
 import {CatalogBook, ReferenceItem} from "./schema";
 import { relations, sql } from "drizzle-orm";
 import {
+  foreignKey,
   boolean,
   date,
   integer,
@@ -86,10 +87,200 @@ export const literaryWorlds=pgTable("literary_worlds",{
  id:text("id").primaryKey(),slug:text("slug").notNull().unique(),title:text("title").notNull(),
  authorReferenceId:varchar("author_reference_id").references(()=>ReferenceItem.id,{onDelete:"set null"}),
 });
-export const literaryWorks=pgTable("literary_works",{
- id:text("id").primaryKey(),worldId:text("world_id").notNull().references(()=>literaryWorlds.id,{onDelete:"restrict"}),
- title:text("title").notNull(),catalogBookId:varchar("catalog_book_id").references(()=>CatalogBook.id,{onDelete:"set null"}),
-});
+export const literaryWorks = pgTable(
+  "literary_works",
+  {
+    id: text("id").primaryKey(),
+    worldId: text("world_id")
+      .notNull()
+      .references(() => literaryWorlds.id, { onDelete: "restrict" }),
+    slug: text("slug"),
+    title: text("title").notNull(),
+    alternativeTitles: jsonb("alternative_titles")
+      .$type<string[]>()
+      .notNull()
+      .default([]),
+    authorSlug: text("author_slug"),
+    literaryForm: text("literary_form").notNull().default("poetry"),
+    publicationStatus: text("publication_status").notNull().default("draft"),
+    catalogBookId: varchar("catalog_book_id").references(() => CatalogBook.id, {
+      onDelete: "set null",
+    }),
+    createdAt,
+    updatedAt,
+  },
+  (table) => [uniqueIndex("literary_works_slug_idx").on(table.slug)],
+);
+
+export const workEditions = pgTable(
+  "work_editions",
+  {
+    id: text("id").primaryKey(),
+    workId: text("work_id")
+      .notNull()
+      .references(() => literaryWorks.id, { onDelete: "restrict" }),
+    slug: text("slug").notNull(),
+    title: text("title").notNull(),
+    editor: text("editor"),
+    publisher: text("publisher"),
+    publicationYear: text("publication_year"),
+    language: text("language").notNull().default("fa"),
+    sourceProvider: text("source_provider").notNull(),
+    sourceName: text("source_name"),
+    sourceUrl: text("source_url"),
+    sourceRevision: text("source_revision"),
+    license: text("license"),
+    attribution: text("attribution"),
+    rightsNotes: text("rights_notes"),
+    textChecksum: text("text_checksum"),
+    sectionCount: integer("section_count").notNull().default(0),
+    blockCount: integer("block_count").notNull().default(0),
+    coupletCount: integer("couplet_count").notNull().default(0),
+    hemistichCount: integer("hemistich_count").notNull().default(0),
+    isDefault: boolean("is_default").notNull().default(false),
+    publicationStatus: text("publication_status").notNull().default("draft"),
+    verificationStatus: text("verification_status")
+      .notNull()
+      .default("unverified"),
+    importedAt: timestamp("imported_at", { withTimezone: true, mode: "string" })
+      .notNull()
+      .defaultNow(),
+    createdAt,
+    updatedAt,
+  },
+  (table) => [
+    uniqueIndex("work_editions_id_work_idx").on(table.id, table.workId),
+    uniqueIndex("work_editions_work_slug_idx").on(table.workId, table.slug),
+    index("work_editions_work_status_idx").on(
+      table.workId,
+      table.publicationStatus,
+      table.isDefault,
+    ),
+  ],
+);
+
+export const workSections = pgTable(
+  "work_sections",
+  {
+    id: text("id").primaryKey(),
+    workId: text("work_id")
+      .notNull()
+      .references(() => literaryWorks.id, { onDelete: "restrict" }),
+    editionId: text("edition_id")
+      .notNull()
+      .references(() => workEditions.id, { onDelete: "cascade" }),
+    parentId: text("parent_id"),
+    sourceId: text("source_id").notNull(),
+    slug: text("slug").notNull(),
+    fullPath: text("full_path").notNull(),
+    title: text("title").notNull(),
+    normalizedTitle: text("normalized_title").notNull().default(""),
+    sectionType: text("section_type").notNull().default("section"),
+    depth: integer("depth").notNull().default(0),
+    sortOrder: integer("sort_order").notNull().default(0),
+    globalOrder: integer("global_order").notNull().default(0),
+    hasText: boolean("has_text").notNull().default(false),
+    blockCount: integer("block_count").notNull().default(0),
+    coupletCount: integer("couplet_count").notNull().default(0),
+    description: text("description"),
+    metadata: jsonb("metadata")
+      .$type<Record<string, unknown>>()
+      .notNull()
+      .default({}),
+    createdAt,
+    updatedAt,
+  },
+  (table) => [
+    uniqueIndex("work_sections_id_edition_work_idx").on(table.id, table.editionId, table.workId),
+    uniqueIndex("work_sections_id_edition_idx").on(table.id, table.editionId),
+    foreignKey({ name: "work_sections_edition_ownership_fk", columns: [table.editionId, table.workId], foreignColumns: [workEditions.id, workEditions.workId] }).onDelete("cascade"),
+    // The SQL migration defers this parent constraint until transaction commit.
+    foreignKey({ name: "work_sections_parent_edition_fk", columns: [table.parentId, table.editionId], foreignColumns: [table.id, table.editionId] }),
+    uniqueIndex("work_sections_edition_path_idx").on(
+      table.editionId,
+      table.fullPath,
+    ),
+    uniqueIndex("work_sections_edition_source_idx").on(
+      table.editionId,
+      table.sourceId,
+    ),
+    index("work_sections_parent_order_idx").on(
+      table.editionId,
+      table.parentId,
+      table.sortOrder,
+    ),
+    index("work_sections_global_order_idx").on(
+      table.editionId,
+      table.globalOrder,
+    ),
+  ],
+);
+
+export const originalTextBlocks = pgTable(
+  "original_text_blocks",
+  {
+    id: text("id").primaryKey(),
+    workId: text("work_id")
+      .notNull()
+      .references(() => literaryWorks.id, { onDelete: "restrict" }),
+    editionId: text("edition_id")
+      .notNull()
+      .references(() => workEditions.id, { onDelete: "cascade" }),
+    sectionId: text("section_id")
+      .notNull()
+      .references(() => workSections.id, { onDelete: "cascade" }),
+    sourceId: text("source_id").notNull(),
+    blockKind: text("block_kind").notNull().default("couplet"),
+    sortOrder: integer("sort_order").notNull().default(0),
+    verseNumber: integer("verse_number"),
+    hemistichPosition: text("hemistich_position"),
+    hemistichFirst: text("hemistich_first"),
+    hemistichSecond: text("hemistich_second"),
+    body: text("body"),
+    normalizedText: text("normalized_text").notNull().default(""),
+    metadata: jsonb("metadata")
+      .$type<Record<string, unknown>>()
+      .notNull()
+      .default({}),
+    createdAt,
+    updatedAt,
+  },
+  (table) => [
+    foreignKey({ name: "original_blocks_section_ownership_fk", columns: [table.sectionId, table.editionId, table.workId], foreignColumns: [workSections.id, workSections.editionId, workSections.workId] }).onDelete("cascade"),
+    uniqueIndex("original_text_blocks_edition_source_idx").on(
+      table.editionId,
+      table.sourceId,
+    ),
+    index("original_text_blocks_section_order_idx").on(
+      table.sectionId,
+      table.sortOrder,
+    ),
+  ],
+);
+
+export const textBlockAnnotations = pgTable(
+  "text_block_annotations",
+  {
+    id: text("id").primaryKey(),
+    textBlockId: text("text_block_id")
+      .notNull()
+      .references(() => originalTextBlocks.id, { onDelete: "cascade" }),
+    annotationType: text("annotation_type").notNull(),
+    body: text("body").notNull(),
+    metadata: jsonb("metadata")
+      .$type<Record<string, unknown>>()
+      .notNull()
+      .default({}),
+    createdAt,
+    updatedAt,
+  },
+  (table) => [
+    index("text_block_annotations_block_idx").on(
+      table.textBlockId,
+      table.annotationType,
+    ),
+  ],
+);
 
 export const lineages = pgTable("lineages", {
   id: text("id").primaryKey(),
@@ -174,6 +365,9 @@ export const storySections = pgTable("story_sections", {
   title: text("title").notNull().default(""),
   content: text("content").notNull().default(""),
   image: text("image"),
+  imageTitle: text("image_title"),
+  imageCaption: text("image_caption"),
+  readingImages: jsonb("reading_images").$type<Record<string, { src: string; title?: string; caption?: string }>>(),
   order: integer("order").notNull().default(0),
   createdAt,
   updatedAt,

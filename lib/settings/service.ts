@@ -1,3 +1,4 @@
+import { cache } from "react";
 import { db } from "@/db";
 import { SiteSetting } from "@/db/schema";
 import {
@@ -5,13 +6,6 @@ import {
   SITE_SETTINGS_DEFAULTS,
   type SiteSettings,
 } from "@/lib/settings/types";
-
-// کش سبکِ درون‌حافظه‌ای برای خواندن تنظیمات. تنظیمات کم‌تغییر و پرخوانده‌اند
-// (هدر، متادیتا، …)، پس یک TTL کوتاه بار دیتابیس را به‌شدت کم می‌کند بدون اینکه
-// تغییرات ادمین دیر اعمال شوند. هر نوشتن کش را باطل می‌کند.
-const CACHE_TTL_MS = 60_000;
-
-let cache: { value: SiteSettings; expiresAt: number } | null = null;
 
 const BOOLEAN_KEYS = new Set<string>(BOOLEAN_SETTING_KEYS as string[]);
 
@@ -33,15 +27,8 @@ function rowsToSettings(rows: { key: string; value: string | null }[]): SiteSett
   return out;
 }
 
-/**
- * تنظیمات سایت را برمی‌گرداند؛ مقادیر نبود در دیتابیس از پیش‌فرض‌ها پر می‌شوند.
- * نتیجه برای مدت کوتاهی کش می‌شود (هر نوشتن کش را پاک می‌کند).
- */
-export async function getSiteSettings(): Promise<SiteSettings> {
-  if (cache && cache.expiresAt > Date.now()) {
-    return cache.value;
-  }
-
+// Share reads within a server render, without retaining stale settings across requests.
+export const getSiteSettings = cache(async (): Promise<SiteSettings> => {
   let value: SiteSettings;
   try {
     const rows = await db
@@ -54,14 +41,8 @@ export async function getSiteSettings(): Promise<SiteSettings> {
     value = { ...SITE_SETTINGS_DEFAULTS };
   }
 
-  cache = { value, expiresAt: Date.now() + CACHE_TTL_MS };
   return value;
-}
-
-/** کش خواندن را باطل می‌کند (پس از نوشتن). */
-export function invalidateSiteSettingsCache(): void {
-  cache = null;
-}
+});
 
 function settingsToRows(
   settings: SiteSettings,
@@ -94,9 +75,7 @@ export async function updateSiteSettings(
     }
   });
 
-  invalidateSiteSettingsCache();
   // تضمین تازگی: مستقیماً مقدار ذخیره‌شده را برمی‌گردانیم.
   const saved = { ...SITE_SETTINGS_DEFAULTS, ...settings };
-  cache = { value: saved, expiresAt: Date.now() + CACHE_TTL_MS };
   return saved;
 }

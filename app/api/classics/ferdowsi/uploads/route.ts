@@ -1,3 +1,4 @@
+import { publicClassicsError } from "@/lib/classics/request";
 import { readFormDataBody, RequestError } from "@/lib/classics/request";
 import { saveUploadedImageAsset } from "@/lib/classics/ferdowsi/upload-parser";
 import { requireAdminRequest } from "@/lib/classics/ferdowsi/admin-auth";
@@ -30,7 +31,7 @@ export async function POST(request: Request) {
     return Response.json(
       {
         message:
-          error instanceof Error ? error.message : "آپلود تصویر با خطا روبه‌رو شد.",
+          publicClassicsError(error),
       },
       { status: error instanceof RequestError ? error.status : 500 },
     );

@@ -1,3 +1,4 @@
+import { publicClassicsError } from "@/lib/classics/request";
 import { readJsonBody, RequestError } from "@/lib/classics/request";
 import { requireAdminRequest } from "@/lib/classics/ferdowsi/admin-auth";
 import { readCharacters, assignLineageCharacters } from "@/lib/classics/ferdowsi/character-store";
@@ -76,7 +77,7 @@ export async function POST(request: Request) {
     return Response.json(
       {
         message:
-          error instanceof Error ? error.message : "خطای ناشناخته رخ داد.",
+          publicClassicsError(error),
       },
       { status: error instanceof RequestError ? error.status : 500 },
     );

@@ -1,6 +1,14 @@
+import type { Metadata } from "next";
 import { Suspense } from "react";
 import { getCurrentUser } from "@/lib/auth/session";
 import { getLibraryPath, getProfilePath } from "@/lib/library/paths";
+import { buildPageMetadata } from "@/lib/seo/metadata";
+import {
+  buildOrganizationJsonLd,
+  buildWebSiteJsonLd,
+  serializeJsonLd,
+} from "@/lib/seo/structured-data";
+import { getSiteSettings } from "@/lib/settings/service";
 import {
   getFeaturedBooks,
   getHeroSlides,
@@ -30,6 +38,25 @@ import HomeGenreDiscovery from "@/components/home/HomeGenreDiscovery";
 import { getFollowingFeed } from "@/lib/social/activity";
 
 export const dynamic = "force-dynamic";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const settings = await getSiteSettings();
+  const title =
+    settings.seoTitle?.trim() ||
+    "قفسه | مرجع فارسی کتاب، خلاصه و تحلیل آثار ادبی";
+  const description =
+    settings.seoDescription?.trim() ||
+    settings.siteDescription?.trim() ||
+    "قفسه پلتفرم فارسی کتاب و ادبیات است؛ کشف کتاب‌های ماندگار، مطالعه خلاصه و تحلیل آثار ادبی، مدیریت کتابخانه شخصی و نقل‌قول‌های خوانندگان.";
+
+  return buildPageMetadata({
+    title,
+    description,
+    path: "/",
+    image: settings.ogImageUrl,
+    type: "website",
+  });
+}
 
 type HomeMeasure = ReturnType<typeof createHomePerfMeter>;
 
@@ -111,10 +138,22 @@ export default async function HomePage() {
   const measure = createHomePerfMeter(perf, requestId);
   const userPromise = measure("session", getCurrentUser);
   const homeData = loadHomeSections(userPromise, measure);
-  const [user, dbHeroSlides] = await Promise.all([
+  const [user, dbHeroSlides, siteSettings] = await Promise.all([
     userPromise,
     measure("hero slides", getHeroSlides),
+    getSiteSettings(),
   ]);
+
+  const organizationJsonLd = buildOrganizationJsonLd({
+    siteName: siteSettings.siteName,
+    logoUrl: siteSettings.logoUrl,
+    description: siteSettings.seoDescription || siteSettings.siteDescription,
+  });
+
+  const webSiteJsonLd = buildWebSiteJsonLd({
+    siteName: siteSettings.siteName,
+    description: siteSettings.seoDescription || siteSettings.siteDescription,
+  });
 
   const isLoggedIn = !!user;
   const libraryHref = getLibraryPath(user?.username);
@@ -159,6 +198,18 @@ export default async function HomePage() {
 
   return (
     <PublicShell user={user}>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: serializeJsonLd(organizationJsonLd),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: serializeJsonLd(webSiteJsonLd),
+        }}
+      />
       <div className="relative overflow-x-clip">
         <div
           aria-hidden="true"
@@ -174,6 +225,11 @@ export default async function HomePage() {
           <div className="[content-visibility:auto] [contain-intrinsic-size:auto_650px]">
             <Suspense fallback={<div className="h-[650px]" aria-hidden="true" />}>
               <HomeBooks data={homeData} />
+            </Suspense>
+          </div>
+          <div className="[content-visibility:auto] [contain-intrinsic-size:auto_520px]">
+            <Suspense fallback={<div className="h-[520px]" aria-hidden="true" />}>
+              <HomeBlog data={homeData} />
             </Suspense>
           </div>
           <div className="[content-visibility:auto] [contain-intrinsic-size:auto_560px]">
@@ -194,11 +250,6 @@ export default async function HomePage() {
           <div className="[content-visibility:auto] [contain-intrinsic-size:auto_560px]">
             <Suspense fallback={<div className="h-[560px]" aria-hidden="true" />}>
               <HomeLists data={homeData} />
-            </Suspense>
-          </div>
-          <div className="[content-visibility:auto] [contain-intrinsic-size:auto_520px]">
-            <Suspense fallback={<div className="h-[520px]" aria-hidden="true" />}>
-              <HomeBlog data={homeData} />
             </Suspense>
           </div>
         </div>

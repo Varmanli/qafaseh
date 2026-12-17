@@ -1,0 +1,177 @@
+.author-profile-page { max-width: 1344px; padding: 22px 28px 56px; margin-inline: auto; }
+.author-profile-hero.home-hero { grid-template-columns: 1.15fr 1fr; gap: 48px; padding-block: 24px 36px; }
+.author-profile-hero .home-hero-copy { padding: 20px 0; min-width: 0; }
+.author-profile-hero h1 { font-size: clamp(40px,4.6vw,64px); line-height: 1.65; }
+.author-profile-hero .home-eyebrow { font-size: 13px; }
+.author-profile-fullname { font-size: 15px; color: var(--kohan-ink-secondary); margin-top: 4px; }
+.author-profile-details { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 20px; color: var(--kohan-ink-muted); font-size: 12px; }
+.author-profile-details > span { display: inline-flex; gap: 7px; align-items: center; }
+.author-profile-details svg { color: var(--kohan-gold); flex-shrink: 0; }
+.author-profile-hero .home-hero-description { margin-top: 20px; font-size: 15px; line-height: 2.2; }
+.author-profile-categories { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.author-profile-categories a { display: inline-flex; align-items: center; min-height: 30px; padding: 4px 12px; border: 1px solid var(--kohan-border); border-radius: 20px; font-size: 11px; color: var(--kohan-gold); }
+.author-profile-categories a:hover { background: var(--kohan-gold-soft); border-color: var(--kohan-gold); }
+.author-profile-hero .home-hero-actions { flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.author-profile-hero .home-button { min-height: 46px; padding-inline: 20px; font-size: 13px; }
+.author-profile-figure { min-width: 0; align-self: end; }
+.author-profile-art.home-hero-art { height: 410px; width: 100%; }
+.author-profile-figure .home-art-caption { font-size: 10px; text-align: center; margin-top: 8px; }
+.author-profile-section { padding-top: 30px; margin-top: 26px; border-top: 1px solid var(--kohan-border); scroll-margin-top: 28px; }
+.author-profile-section .home-section-heading h2 { font-size: clamp(21px,2.2vw,27px); }
+.author-biography-layout { display: grid; grid-template-columns: minmax(0,1.35fr) minmax(0,.8fr); gap: 48px; align-items: start; }
+.author-biography-only { grid-template-columns: 1fr; max-width: 850px; }
+.author-biography-copy { color: var(--kohan-ink-secondary); font-size: 14px; line-height: 2.4; }
+.author-biography-copy p + p { margin-top: 18px; }
+.author-literary-note { padding: 26px; border-radius: 20px; background: var(--home-card); }
+.author-note-line { display: block; width: 32px; height: 3px; margin-bottom: 16px; background: var(--kohan-gold); }
+.author-literary-note h3 { font-weight: 800; font-size: 18px; }
+.author-literary-note ul { display: grid; gap: 16px; margin-top: 18px; color: var(--kohan-ink-secondary); font-size: 12px; line-height: 2.2; }
+.author-literary-note li + li { border-top: 1px solid var(--kohan-border); padding-top: 16px; }
+.author-profile-books.home-book-grid { grid-template-columns: repeat(6,minmax(0,1fr)); gap: 30px 24px; padding-block: 8px 20px; }
+.author-profile-books .home-cover { width: 100%; max-width: 180px; }
+.author-profile-books .home-cover > span { font-size: 23px; }
+.author-profile-sources > ul { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.author-profile-sources li { background: var(--home-card); padding: 22px; border-radius: 16px; }
+.author-profile-sources li h3 { font-size: 14px; font-weight: 700; }
+.author-profile-sources li p { font-size: 12px; line-height: 2.1; color: var(--kohan-ink-secondary); margin-top: 10px; }
+.author-profile-sources li .author-source-credit { color: var(--kohan-gold); font-size: 11px; }
+.author-profile-empty { color: var(--kohan-ink-muted); line-height: 2; font-size: 13px; padding-block: 10px 24px; }
+@media (max-width:1000px) { .author-profile-hero.home-hero { gap: 24px; } .author-biography-layout { gap: 24px; } .author-profile-books.home-book-grid { grid-template-columns: repeat(4,minmax(0,1fr)); } }
+@media (max-width:700px) {
+  .author-profile-page { padding: 18px 18px 36px; }
+  .author-profile-hero.home-hero { grid-template-columns: 1fr; gap: 20px; padding-block: 12px 20px; }
+  .author-profile-hero h1 { font-size: 40px; }
+  .author-profile-hero .home-hero-description { font-size: 14px; margin-top: 16px; }
+  .author-profile-hero .home-hero-copy { padding: 16px 0 0; }
+  .author-profile-art.home-hero-art { height: 280px; max-width: 360px; margin-inline: auto; }
+  .author-profile-hero .home-hero-actions { gap: 10px; }
+  .author-profile-hero .home-button { padding-inline: 15px; font-size: 12px; }
+  .author-profile-details { font-size: 11px; gap: 12px; }
+  .author-biography-layout { grid-template-columns: 1fr; }
+  .author-literary-note { padding: 22px; }
+  .author-profile-section { margin-top: 20px; padding-top: 24px; }
+  .author-profile-section .home-section-heading { align-items: start; flex-wrap: wrap; gap: 12px; }
+  .author-profile-section .home-section-heading h2 { font-size: 21px; }
+  .author-profile-section .home-section-heading > a { font-size: 11px; }
+  .author-profile-books.home-book-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 26px 18px; }
+  .author-profile-books .home-cover { max-width: 170px; padding-inline: 12px; }
+  .author-profile-books .home-cover > span { font-size: 22px; }
+  .author-profile-sources > ul { grid-template-columns: 1fr; }
+}
+/* A portrait gallery composition for individual literary profiles. */
+.author-profile-hero.home-hero{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:70px;padding-block:42px 38px}
+.author-profile-hero .home-eyebrow{font-size:12px;gap:12px}.author-profile-hero .home-eyebrow:before{width:28px;background:var(--kohan-gold)}
+.author-profile-hero h1{font-size:clamp(44px,5vw,70px);line-height:1.5;margin-top:14px;letter-spacing:-1px}
+.author-profile-fullname{font-size:14px;line-height:2;margin-top:10px;color:var(--kohan-ink-muted)}
+.author-profile-hero .home-hero-description{max-width:52ch;line-height:2.35;font-size:16px;margin-top:24px;text-wrap:pretty}
+.author-profile-details{gap:12px 24px;padding-block:16px;border-block:1px solid var(--kohan-border);margin-top:24px;line-height:1.9}
+.author-profile-figure{position:relative;align-self:center;padding:12px 14px 0;isolation:isolate}
+.author-profile-art.home-hero-art{height:420px;max-width:460px;margin-inline:auto;overflow:hidden;border-radius:220px 220px 24px 24px;isolation:isolate}
+.author-profile-art.home-hero-art:before{inset:32px 12px 0;border-radius:220px 220px 20px 20px;background:var(--home-teal)}
+.author-profile-art.home-hero-art:after{inset:48px 28px 16px;border:1px solid #e1d2ac40;border-radius:220px 220px 14px 14px;background:none;z-index:-1}
+.author-profile-art.home-hero-art img{object-fit:contain;object-position:center bottom;padding:0 8px;z-index:1}
+.author-portrait-orbit{position:absolute;inset:0 0 12px;border:1px solid var(--kohan-border);border-radius:240px 240px 26px 26px;z-index:-1}
+
+.author-portrait-work{position:relative;z-index:2;display:flex;align-items:center;gap:14px;width:calc(100% - 70px);max-width:330px;margin:-44px auto 0;padding:16px 20px;border-radius:18px;background:var(--kohan-surface);border:1px solid var(--kohan-border);box-shadow:0 12px 28px #0001}
+.author-portrait-work-icon{display:grid;place-items:center;flex-shrink:0;width:42px;height:46px;border-radius:12px;background:var(--kohan-gold-soft);color:var(--kohan-gold)}
+.author-portrait-work>span:nth-child(2){flex:1;min-width:0}.author-portrait-work small{display:block;font-size:10px;color:var(--kohan-ink-muted);line-height:1.8}.author-portrait-work strong{display:block;font-size:16px;margin-top:4px}.author-portrait-work>svg{color:var(--kohan-gold)}
+.author-profile-figure .home-art-caption{margin-top:16px;font-size:9px;color:var(--kohan-ink-muted)}
+.author-profile-categories a{background:var(--kohan-gold-soft);border-color:transparent}
+
+
+
+.author-section-eyebrow{font-size:11px;color:var(--kohan-gold);line-height:2;margin-bottom:8px}
+.author-profile-section{margin-top:30px;padding-top:34px}.author-profile-section#biography{border-top:0;margin-top:0;padding-top:32px}
+.author-biography-copy{font-size:15px;line-height:2.5;max-width:68ch}
+.author-literary-note{position:relative;padding:30px;border-radius:24px;border:1px solid var(--kohan-border)}
+.author-literary-note li{position:relative;padding-inline-start:18px}.author-literary-note li:before{content:"";position:absolute;right:0;top:10px;width:5px;height:5px;border-radius:50%;background:var(--kohan-gold)}.author-literary-note li+li:before{top:26px}
+.author-profile-books.home-book-grid{grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:32px 24px}
+.author-signature-work{display:grid;grid-template-columns:200px minmax(0,1fr);align-items:center;gap:48px;background:var(--home-card);padding:32px 40px;border-radius:28px}
+.author-signature-work .home-book{padding:0}.author-signature-work h3{font-size:30px;font-weight:850;line-height:1.8}.author-signature-work>div>p:not(.author-section-eyebrow){color:var(--kohan-ink-secondary);font-size:14px;line-height:2.3;max-width:60ch;margin-top:12px}.author-signature-work .home-button{font-size:13px;gap:12px;margin-top:24px;min-height:44px;padding:10px 20px}
+.author-profile-sources li{border:1px solid var(--kohan-border);background:transparent;padding:24px}.author-profile-sources li h3{line-height:2}
+.author-profile-page a:focus-visible{outline:2px solid var(--kohan-gold);outline-offset:5px}
+@media(max-width:1000px){.author-profile-hero.home-hero{gap:30px}.author-profile-art.home-hero-art{height:370px}.author-signature-work{gap:32px}}
+@media(max-width:700px){
+ .author-profile-hero.home-hero{grid-template-columns:1fr;gap:24px;padding-block:22px 28px}.author-profile-hero h1{font-size:46px}.author-profile-hero .home-hero-description{font-size:14px;line-height:2.3}.author-profile-fullname{font-size:12px}.author-profile-details{font-size:11px;margin-top:20px;gap:12px 18px}.author-profile-figure{width:100%;max-width:380px;margin:auto;padding-inline:10px}.author-profile-art.home-hero-art{height:320px}.author-portrait-work{width:calc(100% - 44px);margin-top:-36px;padding:12px 16px;gap:12px}.author-portrait-work strong{font-size:14px}.author-biography-copy{font-size:14px}.author-literary-note{padding:24px}.author-profile-section .home-section-heading h2{font-size:23px}.author-signature-work{grid-template-columns:1fr;padding:26px 22px;gap:24px;border-radius:22px}.author-signature-work .home-book{max-width:180px;margin-inline:auto}.author-signature-work h3{font-size:26px}.author-signature-work>div>p:not(.author-section-eyebrow){font-size:13px}.author-profile-books.home-book-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 18px}
+}
+
+.author-tabs{margin-top:10px}
+.author-tabs-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:8px;border:1px solid var(--kohan-border);border-radius:20px;background:var(--home-card)}
+.author-tabs-list button{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 16px;border-radius:13px;font-size:13px;font-weight:600;color:var(--kohan-ink-secondary);cursor:pointer;transition:background-color .18s,color .18s}
+.author-tabs-list button svg{flex-shrink:0;color:var(--kohan-gold)}
+.author-tabs-list button:hover{background:var(--kohan-gold-soft);color:var(--kohan-ink)}
+.author-tabs-list button[aria-selected="true"]{background:var(--home-teal);color:#fff;box-shadow:0 3px 8px #0001}
+.author-tabs-list button[aria-selected="true"] svg{color:#d7e9e3}
+.author-tabs-list button:focus-visible{outline:2px solid var(--kohan-gold);outline-offset:3px}
+.author-tabs>[role="tabpanel"]>.author-profile-section{border-top:0;margin-top:0;padding-top:32px}
+.author-tabs>[role="tabpanel"]:focus-visible{outline:2px solid var(--kohan-gold);outline-offset:6px;border-radius:12px}
+@media(max-width:600px){.author-tabs-list{grid-template-columns:repeat(2,minmax(0,1fr));padding:6px;gap:6px;border-radius:17px}.author-tabs-list button{min-height:46px;padding:10px 8px;font-size:11px;gap:8px}.author-tabs-list button svg{width:16px;height:16px}.author-tabs>[role="tabpanel"]>.author-profile-section{padding-top:26px}}
+@media(prefers-reduced-motion:reduce){.author-tabs-list button{transition:none}}
+
+/* Full-width reading panels keep biography lines aligned. */
+.author-biography-layout,.author-biography-layout.author-biography-only{grid-template-columns:minmax(0,1fr);gap:22px;max-width:none}
+.author-biography-copy{max-width:none;background:var(--home-card);border:1px solid var(--kohan-border);border-radius:22px;padding:30px 34px;font-size:15px;line-height:2.6;text-align:justify;text-align-last:start;overflow-wrap:break-word}
+.author-biography-copy p+p{margin-top:20px}
+.author-literary-note{padding:28px 34px;background:transparent;border-radius:22px}
+.author-literary-note ul{gap:0;margin-top:20px;font-size:14px;line-height:2.3}
+.author-literary-note li{padding:15px 20px 15px 0;text-align:justify;text-align-last:start}
+.author-literary-note li+li{padding-top:15px}
+.author-literary-note li:before,.author-literary-note li+li:before{top:29px}
+.author-note-line{height:2px;width:30px;margin-bottom:14px}
+@media(max-width:700px){.author-biography-copy{padding:20px;font-size:14px;line-height:2.4;border-radius:18px}.author-literary-note{padding:22px 20px;border-radius:18px}.author-literary-note ul{font-size:13px}.author-biography-layout{gap:18px}}
+.author-profile-sources h3 a{display:inline-flex;align-items:center;gap:8px;color:var(--kohan-gold)}
+.author-tabs-list button{font-size:12px}
+@media(max-width:600px){.author-tabs-list button{font-size:10px}}
+/* Quiet, editorial author introduction. */
+.author-profile-hero .home-hero-copy{padding:12px 0 24px;max-width:610px}
+.author-profile-hero h1{font-size:clamp(42px,4.4vw,62px);line-height:1.55;letter-spacing:0;margin-top:14px}
+.author-profile-hero .home-eyebrow{font-size:12px;line-height:2;color:var(--kohan-gold)}
+.author-profile-fullname{font-size:14px;line-height:2.1;margin-top:8px;color:var(--kohan-ink-secondary)}
+.author-profile-details{border:0;gap:12px 22px;padding:0;margin-top:22px;font-size:11px;color:var(--kohan-ink-muted)}
+.author-profile-details>span{gap:8px;line-height:2}
+.author-profile-details>span+span{padding-inline-start:20px;border-inline-start:1px solid var(--kohan-border)}
+.author-profile-details svg{width:14px;height:14px}
+.author-profile-hero .home-hero-description{position:relative;margin-top:28px;padding-inline-start:18px;border-inline-start:2px solid var(--kohan-gold);font-size:15px;line-height:2.4;max-width:54ch;color:var(--kohan-ink-secondary);text-wrap:pretty}
+.author-profile-categories{margin-top:24px;gap:9px}
+.author-profile-categories a{border:1px solid var(--kohan-border);background:transparent;border-radius:9px;padding:4px 11px;font-size:10px;color:var(--kohan-ink-muted)}
+@media(max-width:700px){.author-profile-hero .home-hero-copy{padding:8px 0 0}.author-profile-hero h1{font-size:42px}.author-profile-fullname{font-size:12px}.author-profile-details{margin-top:18px;font-size:10px;gap:10px 16px}.author-profile-details>span+span{padding-inline-start:14px}.author-profile-hero .home-hero-description{font-size:14px;margin-top:24px;padding-inline-start:14px}.author-profile-categories{margin-top:20px}}
+/* Compact bibliography beneath the biography. */
+.author-profile-sources.author-profile-section{padding-top:24px;margin-top:24px;border-top:1px solid var(--kohan-border)}
+.author-profile-sources .home-section-heading{margin-bottom:14px}
+.author-profile-sources .home-section-heading h2{font-size:17px;font-weight:700;line-height:2}
+.author-profile-sources .home-section-heading h2:before,.author-profile-sources .home-section-heading h2:after{display:none}
+.author-profile-sources>ul{display:block;border:1px solid var(--kohan-border);border-radius:16px;overflow:hidden;background:var(--home-card)}
+.author-profile-sources li{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px 24px;padding:14px 20px;border:0;border-radius:0;background:transparent}
+.author-profile-sources li+li{border-top:1px solid var(--kohan-border)}
+.author-profile-sources li h3{font-size:12px;font-weight:600;line-height:2}
+.author-profile-sources li p,.author-profile-sources li .author-source-credit{font-size:10px;line-height:2;margin:0;color:var(--kohan-ink-muted)}
+.author-profile-sources li p:not(.author-source-credit){display:none}
+.author-profile-sources h3 a{color:var(--kohan-ink);gap:10px}
+.author-profile-sources h3 a svg{width:13px;height:13px;color:var(--kohan-gold)}
+.author-profile-sources h3 a:hover{color:var(--kohan-gold)}
+@media(max-width:600px){.author-profile-sources li{padding:12px 16px;gap:4px 16px}.author-profile-sources .home-section-heading h2{font-size:16px}.author-profile-sources li h3{font-size:11px}}
+/* Short entrance motion; portraits retain their original scale and sharpness. */
+@media(prefers-reduced-motion:no-preference){
+ .author-profile-hero .home-hero-copy>*{animation:author-copy-enter .6s cubic-bezier(.22,1,.36,1) backwards}
+ .author-profile-hero .home-hero-copy>:nth-child(2){animation-delay:55ms}
+ .author-profile-hero .home-hero-copy>:nth-child(3){animation-delay:100ms}
+ .author-profile-hero .home-hero-copy>:nth-child(4){animation-delay:145ms}
+ .author-profile-hero .home-hero-copy>:nth-child(5){animation-delay:185ms}
+ .author-profile-hero .home-hero-copy>:nth-child(6){animation-delay:220ms}
+ .author-profile-figure{animation:author-portrait-enter .8s cubic-bezier(.22,1,.36,1) backwards}
+ .author-portrait-work{animation:author-copy-enter .6s .25s cubic-bezier(.22,1,.36,1) backwards}
+ .author-tabs>[role="tabpanel"]:not([hidden])>.author-profile-section{animation:author-panel-enter .38s cubic-bezier(.22,1,.36,1) backwards}
+ .author-tabs>[role="tabpanel"]:not([hidden])>.author-profile-section:nth-child(2){animation-delay:60ms}
+ .author-tabs .home-book .stone-book-cover{transition:transform .35s cubic-bezier(.22,1,.36,1)}
+ .author-portrait-work{transition:border-color .25s,background-color .25s}
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .author-tabs .home-book:hover .stone-book-cover{transform:translateY(-4px)}
+ .author-portrait-work:hover{border-color:var(--kohan-gold);background:var(--home-card)}
+}
+@keyframes author-copy-enter{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes author-portrait-enter{from{transform:translateY(16px)}to{transform:translateY(0)}}
+@keyframes author-panel-enter{from{opacity:.3;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+
+/* Trim a detached fragment at the left edge of the Saadi portrait. */
+.author-profile-art img.author-portrait-clean-edge{clip-path:inset(0 0 0 3%)}

@@ -1187,7 +1187,7 @@ function SelectedCharacterPanel({
         </div>
       ) : null}
       <Link
-        href={`/classics/ferdowsi/characters/${encodeURIComponent(character.slug)}`}
+        href={`/classics/works/shahnameh/characters/${encodeURIComponent(character.slug)}`}
         className="mt-5 inline-flex h-11 w-full items-center justify-center rounded-xl bg-shah-lapis-800 text-sm font-black text-shah-gold-100 transition hover:bg-shah-lapis-700 dark:bg-shah-gold-500 dark:text-shah-black-950"
       >
         صفحه شخصیت
@@ -1214,7 +1214,7 @@ function PanelGroup({
         {characters.map((character) => (
           <Link
             key={character.id}
-            href={`/classics/ferdowsi/characters/${encodeURIComponent(character.slug)}`}
+            href={`/classics/works/shahnameh/characters/${encodeURIComponent(character.slug)}`}
             className="rounded-full border border-shah-gold-500/20 px-3 py-1 text-xs font-black transition hover:border-shah-gold-500 hover:text-shah-gold-700"
           >
             {character.name}

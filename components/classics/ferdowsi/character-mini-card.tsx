@@ -12,7 +12,7 @@ type CharacterMiniCardProps = {
 export function CharacterMiniCard({ character, compact }: CharacterMiniCardProps) {
   return (
     <Link
-      href={`/classics/ferdowsi/characters/${encodeURIComponent(character.slug)}`}
+      href={`/classics/works/shahnameh/characters/${encodeURIComponent(character.slug)}`}
       className="group relative inline-flex min-w-56 items-center gap-3 rounded-[1.5rem] border border-shah-gold-500/25 bg-white/80 p-3 text-right shadow-[0_14px_40px_rgba(26,26,26,0.08)] transition duration-300 hover:-translate-y-1 hover:border-shah-gold-500/55 hover:shadow-[0_22px_55px_rgba(184,134,11,0.16)] dark:border-white/10 dark:bg-white/[0.065] dark:shadow-black/25 dark:hover:border-shah-gold-300/45"
     >
       <span className="relative size-14 shrink-0 overflow-hidden rounded-2xl border border-shah-gold-500/25 bg-shah-cream-100 dark:bg-zinc-900">

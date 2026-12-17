@@ -29,7 +29,7 @@ export function StoryCard({ animationDelay, story }: StoryCardProps) {
   return (
     <Link
       dir="rtl"
-      href={`/classics/ferdowsi/stories/${encodeURIComponent(story.slug)}`}
+      href={`/classics/works/shahnameh/stories/${encodeURIComponent(story.slug)}`}
       style={animationDelay ? { animationDelay } : undefined}
       className="
         group relative flex h-full animate-fade-up flex-col overflow-hidden

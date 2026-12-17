@@ -1,19 +1,19 @@
 import "./globals.css";
+import type { CSSProperties } from "react";
+import { siteFontStack } from "@/lib/settings/fonts";
 import type { Metadata, Viewport } from "next";
 import AppProviders from "@/components/AppProviders";
 import { getSiteMetadataBase } from "@/lib/seo/site";
 import { getSiteSettings } from "@/lib/settings/service";
 
 // Site branding, including the favicon, is admin-configured at runtime.
-// Settings writes invalidate the layout; the TTL also bounds branding staleness.
+// Settings writes invalidate the layout; each server render reads fresh settings.
 // Session-dependent children still render dynamically through cookies().
 export const revalidate = 60;
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  maximumScale: 1,
-  userScalable: false,
   themeColor: "#2b6252",
 };
 
@@ -112,11 +112,9 @@ export async function generateMetadata(): Promise<Metadata> {
     publisher: siteName,
     formatDetection: { email: false, address: false, telephone: false },
     metadataBase: getSiteMetadataBase(),
-    alternates: { canonical: "/" },
     openGraph: {
       title,
       description,
-      url: "/",
       siteName,
       images: [{ url: ogImage, width: 1200, height: 630, alt: siteName }],
       locale: "fa_IR",
@@ -152,13 +150,15 @@ export async function generateMetadata(): Promise<Metadata> {
     },
   };
 }
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
+  const settings = await getSiteSettings();
+  const fontStyle = { "--font-site": siteFontStack(settings.fontFamily), "--font-classics": siteFontStack(settings.classicsFontFamily) } as CSSProperties;
   return (
-    <html lang="fa" dir="rtl" className="dark" suppressHydrationWarning>
+    <html lang="fa" dir="rtl" className="dark" style={fontStyle} suppressHydrationWarning>
       <body>
         <AppProviders>{children}</AppProviders>
       </body>

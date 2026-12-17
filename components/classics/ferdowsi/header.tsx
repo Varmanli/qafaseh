@@ -51,7 +51,7 @@ export function Header() {
             : "border-slate-200/80 bg-white/78 shadow-[0_16px_42px_rgba(15,23,42,0.10)] backdrop-blur-md md:backdrop-blur-xl dark:border-border dark:bg-card/72 dark:shadow-[0_16px_42px_rgba(0,0,0,0.34)]"
         }`}
       >
-        <div className="classics-platform-ui relative z-10 flex w-full items-center justify-between gap-2 border-b border-shah-gold-500/15 pb-1 text-xs" style={{fontFamily:'Vazir, sans-serif'}}>
+        <div className="classics-platform-ui relative z-10 flex w-full items-center justify-between gap-2 border-b border-shah-gold-500/15 pb-1 text-xs" style={{fontFamily:'var(--font-classics, Vazir, sans-serif)'}}>
           <nav aria-label="جایگاه در قفسه" className="flex min-w-0 items-center gap-2"><Link href="/" className="font-bold hover:text-shah-gold-500">قفسه</Link><span aria-hidden>‹</span><Link href="/classics" className="hover:text-shah-gold-500">قفسه کهن</Link><span className="hidden sm:inline text-muted-foreground">/ جهان فردوسی</span></nav>
           <div className="flex shrink-0 items-center gap-2"><Link href="/settings/account" aria-label="تنظیمات ظاهر قفسه" className="hidden sm:inline">ظاهر</Link><Link href="/search" aria-label="جستجوی سراسری قفسه">جستجوی قفسه</Link>{user?<UserMenu user={user} isAdmin={isAdmin} compact/>:<Link href={'/auth/login?redirect='+encodeURIComponent(returnPath)} className="rounded-lg px-2 py-1 font-bold">ورود به قفسه</Link>}</div>
         </div>

@@ -1,8 +1,12 @@
 name: Deploy to Server
 
 on:
-  push:
-    branches: [main, master]
+  workflow_dispatch:
+    inputs:
+      media_manifest_sha256:
+        description: SHA-256 of the prepared release media manifest file
+        required: true
+        type: string
 
 concurrency:
   group: qafaseman-production
@@ -10,8 +14,11 @@ concurrency:
 
 jobs:
   deploy:
+    if: github.ref_name == 'main' || github.ref_name == 'master'
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    env:
+      SERVER_HOST: ${{ secrets.SERVER_HOST }}
 
     steps:
       - name: Checkout code
@@ -20,12 +27,16 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: "22"
+          node-version: "22.23.5"
 
       - name: Setup SSH Directory & Host Keys
+        env:
+          SERVER_KNOWN_HOSTS: ${{ secrets.SERVER_KNOWN_HOSTS }}
         run: |
+          test -n "$SERVER_KNOWN_HOSTS" || { echo "SERVER_KNOWN_HOSTS must contain the verified server host key"; exit 1; }
           mkdir -p ~/.ssh
-          ssh-keyscan -H -t rsa,ed25519 ${{ secrets.SERVER_HOST }} >> ~/.ssh/known_hosts 2>/dev/null || true
+          printf '%s\n' "$SERVER_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          chmod 600 ~/.ssh/known_hosts
 
       - name: Configure SSH Private Key
         uses: webfactory/ssh-agent@v0.9.0
@@ -36,7 +47,7 @@ jobs:
         timeout-minutes: 1
         run: |
           echo "🔍 تست اتصال SSH به سرور..."
-          timeout 30s ssh -o ConnectTimeout=10 -o StrictHostKeyChecking=no -o ServerAliveInterval=5 root@${{ secrets.SERVER_HOST }} 'echo "Connection successful"'
+          timeout 30s ssh -o ConnectTimeout=10 -o StrictHostKeyChecking=yes -o ServerAliveInterval=5 "root@$SERVER_HOST" 'echo "Connection successful"'
           if [ $? -eq 0 ]; then
             echo "✅ اتصال SSH با موفقیت برقرار شد."
           else
@@ -48,33 +59,57 @@ jobs:
         run: |
           set -e
           if [ -d "packages/iranketab-extractor" ]; then
-            cd packages/iranketab-extractor && npm install && npm run build && cd ../..
+            cd packages/iranketab-extractor && npm ci && npm run build && cd ../..
           fi
 
       - name: Install dependencies
         run: |
           set -e
-          npm install --force
+          npm ci
 
-      - name: Create .env.local
+      - name: Stage and verify release media
+        env:
+          MEDIA_MANIFEST_SHA: ${{ inputs.media_manifest_sha256 }}
         run: |
-          echo "DATABASE_URL=${{ secrets.DATABASE_URL }}" > .env.local
-          echo "JWT_SECRET=${{ secrets.JWT_SECRET }}" >> .env.local
-          echo "APP_URL=${{ secrets.APP_URL }}" >> .env.local
-          echo "NEXT_PUBLIC_BASE_URL=${{ secrets.NEXT_PUBLIC_BASE_URL }}" >> .env.local
-          echo "UPLOAD_DRIVER=${{ secrets.UPLOAD_DRIVER }}" >> .env.local
-          echo "UPLOAD_LOCAL_FALLBACK=${{ secrets.UPLOAD_LOCAL_FALLBACK }}" >> .env.local
-          echo "UPLOAD_MAX_FILE_KB=${{ secrets.UPLOAD_MAX_FILE_KB }}" >> .env.local
-          echo "S3_ENDPOINT=${{ secrets.S3_ENDPOINT }}" >> .env.local
-          echo "S3_REGION=${{ secrets.S3_REGION }}" >> .env.local
-          echo "S3_BUCKET=${{ secrets.S3_BUCKET }}" >> .env.local
-          echo "S3_ACCESS_KEY_ID=${{ secrets.S3_ACCESS_KEY_ID }}" >> .env.local
-          echo "S3_SECRET_ACCESS_KEY=${{ secrets.S3_SECRET_ACCESS_KEY }}" >> .env.local
-          echo "S3_PUBLIC_BASE_URL=${{ secrets.S3_PUBLIC_BASE_URL }}" >> .env.local
-          echo "ADMIN_EMAILS=${{ secrets.ADMIN_EMAILS }}" >> .env.local
-          echo "GOOGLE_CLIENT_ID=${{ secrets.GOOGLE_CLIENT_ID }}" >> .env.local
-          echo "GOOGLE_CLIENT_SECRET=${{ secrets.GOOGLE_CLIENT_SECRET }}" >> .env.local
-          echo "GOOGLE_REDIRECT_URI=${{ secrets.GOOGLE_REDIRECT_URI }}" >> .env.local
+          [[ "$MEDIA_MANIFEST_SHA" =~ ^[0-9a-f]{64}$ ]]
+          [[ "$GITHUB_SHA" =~ ^[0-9a-f]{40}$ ]]
+          release_dir="/opt/sites/qafaseman/releases/$GITHUB_SHA"
+          ready_sha="$(ssh -o StrictHostKeyChecking=yes "root@$SERVER_HOST" "cat '$release_dir/ready'")"
+          test "$ready_sha" = "$MEDIA_MANIFEST_SHA"
+          rsync -a -e 'ssh -o StrictHostKeyChecking=yes' "root@$SERVER_HOST:$release_dir/media.json" "$RUNNER_TEMP/media.json"
+          printf '%s  %s\n' "$MEDIA_MANIFEST_SHA" "$RUNNER_TEMP/media.json" | sha256sum -c -
+          mkdir -p "$RUNNER_TEMP/release-public"
+          rsync -a -e 'ssh -o StrictHostKeyChecking=yes' "root@$SERVER_HOST:$release_dir/public/" "$RUNNER_TEMP/release-public/"
+          node scripts/classics-media-migrate.mjs transfer "$RUNNER_TEMP/media.json" public "$RUNNER_TEMP/release-public" --verify --require-complete
+          rsync -a "$RUNNER_TEMP/release-public/" public/
+
+      - name: Configure local build without production credentials
+        env:
+          APP_URL: ${{ secrets.APP_URL }}
+          NEXT_PUBLIC_BASE_URL: ${{ secrets.NEXT_PUBLIC_BASE_URL }}
+          S3_PUBLIC_BASE_URL: ${{ secrets.S3_PUBLIC_BASE_URL }}
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          process.env.DATABASE_URL = 'postgresql://build_only@127.0.0.1:1/build_only';
+          process.env.JWT_SECRET = require('node:crypto').randomBytes(32).toString('hex');
+          process.env.IRANKETAB_DISCOVERY_WORKER_ENABLED = 'false';
+          const names = ["DATABASE_URL", "JWT_SECRET", "IRANKETAB_DISCOVERY_WORKER_ENABLED", "APP_URL", "NEXT_PUBLIC_BASE_URL", "S3_PUBLIC_BASE_URL"];
+          const lines = names.map(name => {
+            const value = process.env[name] || '';
+            if (/[\r\n"\\\0]/.test(value)) throw new Error(`Use an encoded single-line value for ${name}`);
+            return `${name}="${value.replace(/\$/g, '\\$')}"`;
+          });
+          fs.writeFileSync('.env.local', lines.join('\n') + '\n', { mode: 0o600 });
+          NODE
+
+      - name: Verify application before packaging
+        run: |
+          node --env-file=.env.local scripts/validate-runtime-env.mjs
+          npm run typecheck
+          npm run lint
+          npm test
+          npm audit --omit=dev --audit-level=high
 
       - name: Build Next.js app (Standalone Mode)
         run: |
@@ -91,14 +126,16 @@ jobs:
           echo "📦 آماده‌سازی پکیج فوق‌سبک Standalone..."
 
           # کپی فایل‌های استاتیک به داخل standalone
+          mkdir -p .next/standalone/scripts
+          cp scripts/validate-runtime-env.mjs .next/standalone/scripts/
           mkdir -p .next/standalone/.next
           cp -r .next/static .next/standalone/.next/
 
           # کپی پوشه public (اگر وجود داشته باشد)
           if [ -d "public" ]; then cp -r public .next/standalone/; fi
 
-          # کپی فایل env
-          cp .env.local .next/standalone/.env.local 2>/dev/null || true
+          # Runtime env is installed by the server from its shared configuration.
+          rm -f .next/standalone/.env.local .next/standalone/.env
 
           echo "🗜️ فشرده‌سازی پکیج Standalone..."
           tar -czf standalone.tar.gz -C .next/standalone .
@@ -111,7 +148,7 @@ jobs:
         run: |
           echo "📤 ارسال پکیج فوق‌سبک standalone.tar.gz به سرور..."
           # rsync خودش پوشه مقصد را می‌سازد و بسیار سریع است
-          rsync -avz --progress -e "ssh -o ConnectTimeout=10 -o StrictHostKeyChecking=no -o ServerAliveInterval=15" standalone.tar.gz root@${{ secrets.SERVER_HOST }}:/opt/sites/qafaseman/
+          rsync -avz --progress -e "ssh -o ConnectTimeout=10 -o StrictHostKeyChecking=yes -o ServerAliveInterval=15" standalone.tar.gz "root@$SERVER_HOST:/opt/sites/qafaseman/"
 
           if [ $? -eq 0 ]; then
             echo "✅ فایل بیلد فوق‌سبک با موفقیت آپلود شد."
@@ -122,14 +159,14 @@ jobs:
 
       - name: Upload remote deploy script
         run: |
-          scp -O -o ConnectTimeout=10 -o StrictHostKeyChecking=no scripts/deploy-remote.sh root@${{ secrets.SERVER_HOST }}:/opt/sites/qafaseman/
-          ssh -o ConnectTimeout=10 -o StrictHostKeyChecking=no root@${{ secrets.SERVER_HOST }} "chmod +x /opt/sites/qafaseman/deploy-remote.sh"
+          scp -O -o ConnectTimeout=10 -o StrictHostKeyChecking=yes scripts/deploy-remote.sh "root@$SERVER_HOST:/opt/sites/qafaseman/"
+          ssh -o ConnectTimeout=10 -o StrictHostKeyChecking=yes "root@$SERVER_HOST" "chmod +x /opt/sites/qafaseman/deploy-remote.sh"
 
       - name: Execute remote deploy script via SSH
         timeout-minutes: 5
         run: |
           echo "🚀 اجرای اسکریپت دپلوی و شروع برنامه در سرور..."
-          ssh -o ConnectTimeout=10 -o StrictHostKeyChecking=no root@${{ secrets.SERVER_HOST }} "bash /opt/sites/qafaseman/deploy-remote.sh"
+          ssh -o ConnectTimeout=10 -o StrictHostKeyChecking=yes "root@$SERVER_HOST" "bash /opt/sites/qafaseman/deploy-remote.sh"
 
       - name: Deployment Failure Alert
         if: failure()

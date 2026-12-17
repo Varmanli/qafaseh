@@ -21,16 +21,22 @@ import {
 } from "../../lib/importers/iranketab/storage-promotion";
 
 const connectionString = process.env.DATABASE_URL;
-const databaseName = connectionString ? new URL(connectionString).pathname.slice(1) : "";
+const parsedTarget = connectionString ? new URL(connectionString) : null;
+const databaseName = parsedTarget?.pathname.slice(1) ?? "";
 if (
   !connectionString ||
-  !/127\.0\.0\.1|localhost/.test(connectionString) ||
+  !parsedTarget || !["127.0.0.1", "localhost"].includes(parsedTarget.hostname) ||
+  ["host", "port", "dbname"].some(key => parsedTarget.searchParams.has(key)) ||
   !/(^|[_-])test([_-]|$)/i.test(databaseName)
 )
   throw new Error("Integration tests require an isolated local PostgreSQL database whose name contains 'test'");
 const pool = new Pool({ connectionString, max: 12 });
 after(async () => pool.end());
 beforeEach(async () => {
+  const identity = (await pool.query("SELECT current_database() AS database,host(inet_server_addr()) AS address,inet_server_port() AS port")).rows[0];
+  assert.equal(identity.database, databaseName);
+  assert.ok(["127.0.0.1", "::1"].includes(identity.address));
+  assert.equal(identity.port, Number(parsedTarget!.port || 5432));
   await pool.query(
     'TRUNCATE TABLE "BookExternalLink", "BookEdition", "CatalogBook", "ReferenceItem" CASCADE',
   );
@@ -381,7 +387,7 @@ test("complete commit persists promoted cover and contributor reference media", 
   const objects = new Map<string, { key: string; sizeBytes: number; contentType: string | null; etag: string | null; metadata: Record<string, string> }>();
   objects.set(coverSource, { key: coverSource, sizeBytes: 100, contentType: "image/webp", etag: null, metadata: { "iranketab-admin": "integration-admin", "iranketab-fingerprint": fingerprint, "iranketab-edition-index": "0" } });
   for (const source of Object.values(referenceSources))
-    objects.set(source, { key: source, sizeBytes: 100, contentType: "image/webp", etag: null, metadata: {} });
+    objects.set(source, { key: source, sizeBytes: 100, contentType: "image/webp", etag: null, metadata: { "iranketab-admin": "integration-admin", "iranketab-fingerprint": fingerprint } });
   const mediaStorage: IranKetabCommitMediaStorage = {
     async head(key) { return objects.get(key) ?? null; },
     async copy({ sourceKey, destinationKey, contentType, metadata }) {
@@ -418,10 +424,10 @@ test("complete commit persists promoted cover and contributor reference media", 
 
 test("reused references retain null and curated SEO titles while importing other profile fields", async () => {
   const input = fixture(9011, "9781234567897");
-  await pool.query(`insert into "ReferenceItem" (id,type,name,status,seo_title) values
-    ('existing-author','AUTHOR','Existing Author','APPROVED',null),
-    ('existing-translator','TRANSLATOR','Existing Translator','APPROVED','Curated translator title'),
-    ('existing-publisher','PUBLISHER','Existing Publisher','APPROVED',null)`);
+  await pool.query(`insert into "ReferenceItem" (id,type,name,status,seo_title,roles) values
+    ('existing-author','AUTHOR','Existing Author','APPROVED',null,ARRAY['AUTHOR']::"ReferenceType"[]),
+    ('existing-translator','TRANSLATOR','Existing Translator','APPROVED','Curated translator title',ARRAY['TRANSLATOR']::"ReferenceType"[]),
+    ('existing-publisher','PUBLISHER','Existing Publisher','APPROVED',null,ARRAY['PUBLISHER']::"ReferenceType"[])`);
   const profile = (kind: string) => ({
     description: `${kind} biography`,
     sourceUrl: `https://www.iranketab.ir/profile/${kind}`,

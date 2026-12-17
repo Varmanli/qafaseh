@@ -1,4 +1,4 @@
-ARG NODE_IMAGE=node:22-alpine
+ARG NODE_IMAGE=node:22.23.5-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a
 
 # =============================================================================
 # IranKetab extractor dependencies
@@ -81,6 +81,9 @@ WORKDIR /app
 
 ENV NODE_ENV=production
 ENV NEXT_TELEMETRY_DISABLED=1
+# Build-time module loading needs a URL; this builder-only target cannot reach a database.
+ENV DATABASE_URL=postgresql://build_only@127.0.0.1:1/build_only
+ENV IRANKETAB_DISCOVERY_WORKER_ENABLED=false
 
 COPY --from=deps /app/node_modules ./node_modules
 
@@ -164,6 +167,7 @@ COPY --from=builder --chown=nextjs:nodejs \
      ./db
 
 COPY --from=builder --chown=nextjs:nodejs \
+     /app/scripts/validate-runtime-env.mjs \
      /app/scripts/migration-preflight.mjs \
      /app/scripts/run-production-migrations.mjs \
      /app/scripts/backup-production-db.mjs \
