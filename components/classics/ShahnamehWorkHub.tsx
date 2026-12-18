@@ -1,57 +1,94 @@
 import Link from "next/link";
-import { ArrowLeft, BookOpen, ListTree, ScrollText, Search, Users } from "lucide-react";
-import { LiteraryWorkShell } from "./LiteraryWorkShell";
-import { OriginalContents } from "./OriginalContents";
-import { ShahnamehEditorialHero } from "./shahnameh-hero/ShahnamehEditorialHero";
-import { editionSections, sectionBlocks, sectionHref, type Edition } from "@/lib/classics/text/store";
-import type { ClassicalWork } from "@/lib/classics/catalog";
-import type { ShahnamehLiveSummary } from "@/lib/classics/ferdowsi/live-summary";
-import "./shahnameh-hero/shahnameh-editorial.css";
+import { ClassicalShell } from "./ClassicalShell";
+import { IllustratedHub } from "./IllustratedHub";
+import { getCurrentUser } from "@/lib/auth/session";
+import { SHAHNAMEH_ROUTES as routes } from "@/lib/classics/catalog/capabilities";
+import {
+  editionSections,
+  sectionHref,
+  sectionReaderContent,
+  type Edition,
+} from "@/lib/classics/text/store";
+import { ERA_STARTS, shahnamehGroups } from "@/lib/classics/text/shahnameh-sections";
+const selected = ["manoochehr/sh2", "kamoos/sh15", "manoochehr/sh9", "siavosh/sh4", "aghaz/sh1"];
+const arches = [
+  ["دیباچه", "آغاز کتاب", "dibache"],
+  ["پیشدادیان", "از کیومرث تا گرشاسپ", "pishdadian"],
+  ["کیانیان", "از کیقباد تا همای", "kayanian"],
+  ["تاریخی", "از داراب تا یزدگرد", "historical"],
+];
 
-export async function ShahnamehWorkHub({work, textEdition}: {
-  work: ClassicalWork; textEdition: Edition | null; liveSummary: ShahnamehLiveSummary;
-}) {
-  const sections = textEdition ? await editionSections(textEdition) : [];
-  const first = sections.find(section => section.has_text);
-  const blocks = textEdition && first ? await sectionBlocks(textEdition, first, 1) : [];
-  const firstSectionHref = first ? sectionHref("shahnameh", first.full_path) : "/classics/works/shahnameh/read";
-  return <LiteraryWorkShell work={work} activeTab="overview" hasAuthorizedOriginalText={!!textEdition}>
-    <div className="shahnameh-editorial-page">
-      <ShahnamehEditorialHero firstSectionHref={firstSectionHref} sectionCount={sections.length} />
-      <div className="shahnameh-reading-start" id="shahnameh-reading-start">
-        <nav className="shahnameh-reading-ribbon" aria-label="دسترسی سریع">
-          <a href="#shahnameh-contents">
-            <ListTree size={20} aria-hidden="true" />
-            فهرست شاهنامه
-          </a>
-          <Link href="/classics/works/shahnameh/stories">
-            <ScrollText size={20} aria-hidden="true" />
-            روایت‌ها
-          </Link>
-          <Link href="/classics/works/shahnameh/characters">
-            <Users size={20} aria-hidden="true" />
-            شخصیت‌ها
-          </Link>
-        </nav>
-        <div className="shahnameh-reading-heading">
-          <span className="shahnameh-reading-ornament" aria-hidden="true">✦</span>
-          <h2>در شاهنامه بخوانید</h2>
-          <p>از فهرست روایت‌ها انتخاب کنید یا از آغاز متن وارد جهان فردوسی شوید.</p>
-        </div>
-        <div className="shahnameh-original-layout">
-          <aside className="shahnameh-contents-card" id="shahnameh-contents">
-            <h3><BookOpen size={18} aria-hidden="true" />فهرست شاهنامه</h3>
-            <p>بخش دلخواهتان را برای مطالعه انتخاب کنید.</p>
-            {sections.length ? <OriginalContents sections={sections} slug="shahnameh" /> : <p>فهرست متن در حال آماده‌سازی است.</p>}
-          </aside>
-          <section className="shahnameh-opening" aria-labelledby="shahnameh-opening-title">
-            <div className="shahnameh-opening-heading"><span>آغاز خواندن</span><Link href="/classics/works/shahnameh/text-search"><Search size={16} aria-hidden="true" />جست‌وجو در متن</Link></div>
-            <h3 id="shahnameh-opening-title">{first?.title ?? "متن اصلی شاهنامه"}</h3>
-            <div className="shahnameh-opening-verses">{blocks.slice(0,6).map(block => <div key={block.id} className={block.block_kind === "couplet" || block.block_kind === "hemistich" ? "classics-poetry" : undefined}>{block.block_kind === "couplet" ? <><span>{block.hemistich_first}</span><span>{block.hemistich_second}</span></> : <p>{block.body}</p>}</div>)}</div>
-            {first ? <Link className="home-button home-primary" href={sectionHref("shahnameh", first.full_path)}>ادامهٔ خواندن<BookOpen size={17} aria-hidden="true" /><ArrowLeft size={16} aria-hidden="true" /></Link> : <p>متن اصلی هنوز منتشر نشده است.</p>}
-          </section>
-        </div>
-      </div>
-    </div>
-  </LiteraryWorkShell>;
+export async function ShahnamehWorkHub({ textEdition }: { textEdition: Edition | null }) {
+  const [sections, user] = await Promise.all([
+    textEdition ? editionSections(textEdition) : [],
+    getCurrentUser(),
+  ]);
+  const entries = shahnamehGroups(sections);
+  const items = entries.map(({ section, chapter, title, label }) => {
+    const { banner, bannerCaption, summary, narrative } = sectionReaderContent(section);
+    const excerpt = (summary?.trim() || narrative.trim()).replace(/\s+/g, " ");
+    return {
+      slug: section.id,
+      href: sectionHref("shahnameh", section.full_path),
+      chapter,
+      title,
+      label,
+      image: banner || "/classics/shahnameh-hero/epic.webp",
+      imageAlt: bannerCaption || title,
+      imageCaption: bannerCaption || "",
+      summary: excerpt.length > 140 ? excerpt.slice(0, 140).replace(/\s+\S*$/, "") + "…" : excerpt,
+    };
+  });
+
+  return (
+    <ClassicalShell activeCategorySlug="epic-mythology" directory>
+      <IllustratedHub
+        work="shahnameh"
+        items={items}
+        id="shahnameh-contents"
+        libraryKey={`classics-position:${user?.id ?? "guest"}:shahnameh:library:${textEdition?.id}`}
+        title="شاهنامه‌سرا"
+        description={
+          <>
+            شاهنامهٔ <Link href="/classics/authors/ferdowsi">حکیم ابوالقاسم فردوسی</Link>
+            <br />
+            با نگاره، روایت روان و شرح ابیات
+          </>
+        }
+        featured={selected.map((path) =>
+          entries.findIndex(({ section }) => section.full_path === "shahname/" + path),
+        )}
+        randomLabel="بخش تصادفی"
+        selectedLabel="بخش‌های منتخب"
+        links={
+          <>
+            {items.length > 0 && <Link href={routes.read}>فهرست کامل</Link>}
+            <Link href={routes.stories}>روایت‌ها</Link>
+            <Link href={routes.characters}>شخصیت‌ها</Link>
+          </>
+        }
+        chapterTitle="دفترهای شاهنامه"
+        group="دوره"
+        chapters={[...ERA_STARTS.values()]}
+        arches={arches.map(([name, subject, art], chapter) => ({
+          name,
+          subject,
+          chapter,
+          image: `/classics/artwork/shahnameh-chapters/${art}.webp`,
+          unit: "بخش",
+        }))}
+        textSearch={routes.hub + "/text-search"}
+        searchLabel="جست‌وجو در فهرست"
+        placeholder="جست‌وجو در عنوان و چکیدهٔ بخش‌ها…"
+        footer={
+          <>
+            <Link href={routes.dynasties}>دوره‌ها و پادشاهان</Link>
+            <Link href={routes.lineage}>تبارنامه‌ها</Link>
+            <Link href={routes.search}>جست‌وجو در شاهنامه‌سرا</Link>
+            <Link href={routes.sources}>نسخه‌ها و منابع</Link>
+          </>
+        }
+      />
+    </ClassicalShell>
+  );
 }

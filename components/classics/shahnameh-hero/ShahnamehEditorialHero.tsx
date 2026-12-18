@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, BookOpen } from "lucide-react";
-import { Rosette } from "../GolestanShared";
+import { Rosette } from "../IllustratedShared";
 
 export function ShahnamehEditorialHero({
   firstSectionHref,

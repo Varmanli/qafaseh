@@ -1,3 +1,4 @@
+import { IllustratedBanner } from "@/components/classics/IllustratedBanner";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Form from "next/form";
@@ -95,13 +96,10 @@ export default async function ShahnamehCharactersPage({
       breadcrumbsTail={[{ label: "شخصیت‌ها" }]}
     >
       <div className="work-hub-page">
-        <header className="search-editorial-header">
-          <h1 className="search-editorial-title">شخصیت‌های شاهنامه</h1>
-          <p className="search-editorial-subtitle">
+        <IllustratedBanner art="/classics/artwork/sections/shahname-137.webp" title="شخصیت‌های شاهنامه">
             پروندهٔ پهلوانان، شهریاران و ناموران شاهنامه (
             {toPersianDigits(characters.length)} شخصیت)
-          </p>
-        </header>
+        </IllustratedBanner>
 
         {/* Approved directory search & dynasty filter bar */}
         <div className="directory-controls">

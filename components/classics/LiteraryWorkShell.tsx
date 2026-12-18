@@ -68,11 +68,11 @@ export function LiteraryWorkShell({
     <ClassicalShell activeCategorySlug={primaryCategory?.slug} directory>
       <div className={`work-shell${work.slug === "shahnameh" && !compactHeader ? " work-shell-shahnameh" : ""}`}>
         {work.slug === "shahnameh" && !compactHeader ? <header className={`shahnameh-context-header${sectionHeader ? " has-section-heading" : ""}`}><nav className="shahnameh-primary-nav" aria-label="بخش‌های شاهنامه">
-          <Link href={`/classics/works/${work.slug}`} className="shahnameh-nav-brand"><span className="shahnameh-brand-icon"><BookOpen size={22} strokeWidth={1.4} aria-hidden="true" /></span><span><small>در گنجینهٔ فردوسی</small><strong>شاهنامه</strong></span></Link>
+          <Link href={`/classics/works/${work.slug}`} className="shahnameh-nav-brand"><span className="shahnameh-brand-icon"><BookOpen size={22} strokeWidth={1.4} aria-hidden="true" /></span><span><small>در گنجینهٔ فردوسی</small><strong>شاهنامه‌سرا</strong></span></Link>
           <div>
-            <Link href={`/classics/works/${work.slug}/read`} aria-current={["overview", "original-text"].includes(activeTab) ? "page" : undefined}><BookOpen size={18} aria-hidden="true" />متن اصلی</Link>
-            <Link href={`/classics/works/${work.slug}/stories`} aria-current={activeTab === "stories" ? "page" : undefined}><ScrollText size={18} aria-hidden="true" />همهٔ روایت‌ها</Link>
-            <Link href={`/classics/works/${work.slug}/characters`} aria-current={activeTab === "characters" ? "page" : undefined}><Users size={18} aria-hidden="true" />همهٔ شخصیت‌ها</Link>
+            {hasAuthorizedOriginalText && <Link href={`/classics/works/${work.slug}/read${preview ? "?preview="+encodeURIComponent(preview):""}`} aria-current={["overview", "original-text"].includes(activeTab) ? "page" : undefined}><BookOpen size={18} aria-hidden="true" />فهرست کامل</Link>}
+            <Link href={`/classics/works/${work.slug}/stories`} aria-current={activeTab === "stories" ? "page" : undefined}><ScrollText size={18} aria-hidden="true" />روایت‌ها</Link>
+            <Link href={`/classics/works/${work.slug}/characters`} aria-current={activeTab === "characters" ? "page" : undefined}><Users size={18} aria-hidden="true" />شخصیت‌ها</Link>
           </div>
         </nav>{sectionHeader}</header> : null}
         {work.slug !== "shahnameh" || compactHeader ? <div className="work-shell-top">

@@ -234,7 +234,7 @@
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
-  max-width: 22vw;
+  max-width: min(29vw,420px);
 }
 .gl-wrap {
   width: min(1200px, 90%);
@@ -357,7 +357,7 @@
 .gl section[id] {
   scroll-margin-top: 70px;
 }
-#golestan-index {
+.gl-index {
   margin-top: 42px;
   border-top: 1px solid var(--line);
 }
@@ -1335,7 +1335,7 @@ html:has(.gl-panel[open]) {
   white-space: normal;
 }
 .gl-hero .gl-art img {
-  object-position: 50% 40%;
+  object-position: 45% center;
 }
 @media (min-width: 741px) and (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) {
@@ -1393,4 +1393,315 @@ html:has(.gl-panel[open]) {
 /* Each chapter has its own commissioned illustration. */
 .gl-arches .gl-arch img {
   object-position: center center;
+}
+
+.gl-count,
+.gl-count a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.gl-count {
+  justify-content: space-between;
+}
+.gl-count a {
+  color: var(--accent);
+  font-weight: 600;
+}
+.gl-count a:hover {
+  text-decoration: underline;
+}
+
+.gl-results h3 {
+  line-height: 1.75;
+  text-wrap: pretty;
+}
+.gl-section {
+  flex-wrap: wrap;
+}
+
+.gl-shahnameh {
+  --kohan-ink: var(--ink);
+  --kohan-ink-secondary: var(--muted);
+  --kohan-ink-muted: var(--muted);
+  --kohan-gold: var(--gold);
+  --kohan-bg: var(--paper);
+  --kohan-border: var(--line);
+  --kohan-surface: var(--surface);
+  --home-card: var(--surface);
+  --kohan-gold-soft: var(--surface-raised);
+}
+.gl-shahnameh .gl-text {
+  max-width: min(calc(var(--width) + 84px), 100%);
+}
+.gl-shahnameh .gl-text[data-mode="narrative"] {
+  max-width: min(var(--width), 880px);
+}
+.gl-shahnameh .reader-local-narrative {
+  padding: 0;
+}
+.gl-shahnameh .reader-local-narrative .reader-narrative {
+  color: inherit;
+  font: inherit;
+}
+.gl-shahnameh .reader-local-narrative > header,
+.gl-shahnameh .reader-local-characters {
+  font:
+    15px/2 Vazirmatn,
+    sans-serif;
+}
+.gl-shahnameh .original-block {
+  padding: 0.28em 0;
+  border: 0;
+}
+.gl-shahnameh .verse-number {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  color: var(--gold);
+  opacity: 1;
+  font: 13px/2 Vazirmatn;
+  z-index: 1;
+}
+.gl-shahnameh[data-numbers="true"] .original-block {
+  padding-inline: 1.35em;
+}
+.gl-shahnameh[data-numbers="false"] .verse-number,
+.gl-shahnameh .reading-pagination:empty {
+  display: none;
+}
+.gl-shahnameh .reading-pagination {
+  font-size: 15px;
+  color: var(--accent);
+}
+.gl-shahnameh .gl-contents > :is(a, button):has(svg) {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--accent);
+  font-size: 14px;
+}
+.gl-shahnameh .gl-contents .focus-reader-toc {
+  min-height: 0;
+}
+.gl-shahnameh .gl-leaf > header h1 {
+  font-size: clamp(23px, 2.4vw, 40px);
+}
+.gl-shahnameh .verse-meaning-trigger {
+  padding: 0.3em 0;
+}
+.gl-shahnameh .gl-pair {
+  white-space: normal;
+  gap: clamp(10px, 4cqw, 42px);
+}
+.gl-shahnameh .gl-pair > span {
+  min-width: 0;
+  white-space: normal;
+  text-wrap: balance;
+}
+@container (width < 660px) {
+  .gl-shahnameh .gl-pair {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .gl-shahnameh .gl-pair > span:is(:first-child, :last-child) {
+    text-align: center;
+    justify-self: center;
+  }
+  .gl-shahnameh .gl-pair svg {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  .gl-shahnameh .original-block + .original-block {
+    border-top: 1px solid var(--line);
+  }
+  .gl-shahnameh .gl-text[data-mode="original"] {
+    padding: 16px 10px;
+  }
+  .gl-shahnameh .gl-pair {
+    gap: 0;
+  }
+}
+
+.classical-root .gl-continuous.focus-reader-layout[data-work="shahnameh"][data-paper] {
+  --reader-bg: var(--paper);
+  --reader-panel: var(--surface);
+  --reader-ink: var(--ink);
+  --reader-muted: var(--muted);
+  --reader-accent: var(--gold);
+  --reader-line: var(--line);
+  --reader-hover: var(--surface-raised);
+  background: var(--paper);
+  color: var(--ink);
+}
+.gl-continuous .gl-plate {
+  max-width: 660px;
+  margin-inline: auto;
+  font:
+    14px/2 Vazirmatn,
+    sans-serif;
+}
+.gl-continuous .gl-tabs {
+  font:
+    15px/2 Vazirmatn,
+    sans-serif;
+}
+.gl-continuous .focus-reader-section-heading {
+  text-align: center;
+  text-wrap: balance;
+}
+.gl-continuous .gl-tools .gl-close {
+  display: grid;
+}
+.gl-continuous .gl-toolbar .gl-full:hover {
+  background: var(--surface);
+  color: var(--gold);
+}
+.gl-continuous .focus-reader-chunk {
+  container-type: inline-size;
+}
+@container (width < 660px) {
+  .gl-continuous .focus-reader-original-text.has-ornaments .focus-reader-couplet {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .gl-continuous
+    .focus-reader-original-text.has-ornaments
+    .focus-reader-couplet
+    > span:is(:first-child, :last-child) {
+    text-align: center;
+    justify-self: center;
+  }
+  .gl-continuous .focus-reader-verse-ornament {
+    display: none;
+  }
+}
+.gl-banner .gl-art img {
+  object-position: center 36%;
+}
+
+.gl-continuous .focus-reader-progress progress {
+  max-width: 100%;
+}
+.gl-continuous .focus-reader-original-text.has-ornaments .focus-reader-couplet > span {
+  white-space: normal;
+  min-width: 0;
+  text-wrap: balance;
+}
+.gl-continuous .focus-reader-original-text.has-ornaments .focus-reader-couplet {
+  white-space: normal;
+}
+
+.gl-hero.gl-banner {
+  border-radius: 14px;
+  min-height: clamp(245px, 22vw, 310px);
+  margin: 0 auto 30px;
+}
+.gl-banner .gl-art {
+  width: 58%;
+}
+.gl-banner .gl-hero-copy {
+  width: 53%;
+  padding: 28px 4%;
+}
+.gl-banner .gl-flourish svg {
+  width: 23px;
+}
+.gl-banner .gl-hero-copy h1 {
+  font-size: clamp(32px, 3vw, 48px);
+  line-height: 2.55;
+  margin-bottom: 0.3em;
+  text-wrap: balance;
+}
+.gl-banner .gl-hero-copy p {
+  font-size: 14px;
+  line-height: 2.1;
+  text-wrap: balance;
+}
+.gl-banner .gl-hero-copy a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffdc9e;
+}
+.gl-banner.gl-hero:after {
+  inset: 10px;
+  border-radius: 8px;
+}
+@media (max-width: 740px) {
+  .gl-hero.gl-banner {
+    padding: 0 0 24px;
+    margin-bottom: 20px;
+  }
+  .gl-banner .gl-art {
+    width: 100%;
+    height: clamp(135px, 38vw, 205px);
+  }
+  .gl-banner .gl-hero-copy {
+    width: 100%;
+    padding: calc(clamp(135px, 38vw, 205px) - 36px) 20px 0;
+  }
+  .gl-banner .gl-hero-copy h1 {
+    font-size: clamp(24px, 6.6vw, 36px);
+    line-height: 2.7;
+  }
+  .gl-banner .gl-hero-copy p {
+    font-size: 12px;
+  }
+}
+
+.gl-book-index.reader-study-page .reading-layout {
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  margin-top: 22px;
+}
+.gl-book-index.reader-study-page .desktop-reading-contents {
+  display: block;
+  position: static;
+}
+.gl-book-index .reader-welcome {
+  display: block;
+  padding: 18px;
+  min-height: auto;
+}
+.gl-book-index .reader-welcome-art {
+  display: none;
+}
+.gl-book-index .focus-reader-entry {
+  justify-content: center;
+  gap: 12px;
+}
+.gl-book-index .focus-reader-entry button:first-child {
+  background: #124d45;
+  color: #fff4d8;
+}
+.gl-book-index .original-contents .toc-group,
+.gl-book-index.reader-study-page .original-contents a.toc-section-link,
+.gl-book-index .toc-search input {
+  font-size: 14px;
+}
+.gl-book-index .reading-toc .toc-search {
+  height: 48px;
+}
+@media (max-width: 850px) {
+  .gl-book-index.reader-study-page .reading-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .gl-book-index.reader-study-page .reading-toc {
+    max-height: 58dvh;
+  }
+}
+
+@media (max-width: 370px) {
+  .gl-ribbon {
+    font-size: 12px;
+    column-gap: 4px;
+  }
+  .gl-ribbon > * {
+    gap: 3px;
+  }
+  .gl-ribbon .gl-theme {
+    padding-inline: 1px;
+  }
 }

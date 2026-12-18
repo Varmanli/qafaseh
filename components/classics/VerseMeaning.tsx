@@ -5,6 +5,7 @@ import { useEffect, useId, useRef, useState } from "react";
 type GlossaryItem = { word: string; meaning: string };
 
 export function VerseMeaning({
+  illustrated,
   first,
   second,
   meaning,
@@ -14,6 +15,7 @@ export function VerseMeaning({
   needsHumanReview,
   reviewNote,
 }: {
+  illustrated?: boolean;
   first: string | null;
   second: string | null;
 } & MeaningProps) {
@@ -43,7 +45,7 @@ export function VerseMeaning({
   }, [open]);
   return <div className="verse-with-meaning">
     <button ref={trigger} type="button" className="verse-meaning-trigger" aria-label={`${first ?? ""}؛ ${second ?? ""} — ${open ? "بستن شرح بیت" : "نمایش شرح بیت"}`} aria-expanded={open} aria-controls={open ? id : undefined} onClick={() => setOpen(!open)}>
-      <span className="hemistich-pair"><span>{first}</span><Flower className="verse-center-ornament" size={19} strokeWidth={1.8} aria-hidden="true" /><span>{second}</span></span>
+      <span className={illustrated?"gl-pair":"hemistich-pair"}><span>{first}</span><Flower className="verse-center-ornament" size={19} strokeWidth={1.8} aria-hidden="true" /><span>{second}</span></span>
     </button>
     {open ? <dialog
       ref={dialog}

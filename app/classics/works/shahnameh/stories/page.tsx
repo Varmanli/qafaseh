@@ -1,6 +1,7 @@
+import { IllustratedBanner } from "@/components/classics/IllustratedBanner";
+import { ERA_STARTS, shahnamehGroups } from "@/lib/classics/text/shahnameh-sections";
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
 import Form from "next/form";
 import { notFound } from "next/navigation";
 import { ArrowLeft, RotateCcw, Search, X } from "lucide-react";
@@ -21,29 +22,15 @@ export const metadata: Metadata = {
 
 export const dynamic = "force-dynamic";
 
-const ERA_STARTS = new Map([
-  ["shahname/aghaz", "آغاز کتاب"],
-  ["shahname/qmars", "پیشدادیان"],
-  ["shahname/kqobad", "کیانیان"],
-  ["shahname/darab", "تاریخی"],
-]);
 const ERA_FILTERS = [...ERA_STARTS.values()];
 const PAGE_SIZE = 12;
 
 function findNarratives(sections: Section[], search: string, activeEra: string, requestedPage: number) {
   const query = normalizePersian(search).replaceAll(" ", "");
-  const chapters = new Map<string, string>();
-  let era = "";
-  const matches = sections.flatMap((section) => {
-    if (!section.has_text) {
-      chapters.set(section.id, section.title);
-      era = ERA_STARTS.get(section.full_path) ?? era;
-      return [];
-    }
-    if (activeEra && activeEra !== era) return [];
+  const matches = shahnamehGroups(sections).flatMap(({section,chapter:index,parent:chapter}) => {
+    if (activeEra && activeEra !== ERA_FILTERS[index]) return [];
     const { narrative, banner, bannerCaption } = sectionReaderContent(section);
     if (!narrative.trim()) return [];
-    const chapter = chapters.get(section.parent_id ?? "") ?? era;
     if (query && ![chapter, section.title, narrative].some(
       (value) => normalizePersian(value).replaceAll(" ", "").includes(query),
     )) return [];
@@ -100,13 +87,9 @@ export default async function ShahnamehStoriesPage({
       breadcrumbsTail={[{ label: "روایت‌ها" }]}
     >
       <div className="work-hub-page">
-        <header className="search-editorial-header shahnameh-story-banner">
-          <div className="shahnameh-story-banner-art"><Image src="/classics/artwork/shahnameh-periods/mythic.webp" alt="پیکرهٔ سنگی الهام‌گرفته از جهان اساطیری شاهنامه" fill sizes="(max-width:600px) 130px, 240px" preload /></div>
-          <h1 className="search-editorial-title">روایت روان شاهنامه</h1>
-          <p className="search-editorial-subtitle">
+        <IllustratedBanner art="/classics/artwork/sections/shahname-63.webp" title="روایت روان شاهنامه">
             شاهنامه را بخش‌به‌بخش، به زبان امروز و همراه با تصویر بخوانید.
-          </p>
-        </header>
+        </IllustratedBanner>
 
         <div className="directory-controls">
           <Form

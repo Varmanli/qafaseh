@@ -7,11 +7,6 @@ export type Leaf = Pick<GolestanSampleStory, "slug" | "title"> & {
   chapter: number;
   label: string;
 };
-export type Painting = Pick<
-  GolestanSampleStory,
-  "image" | "imageAlt" | "imageCaption"
->;
-export type Card = Leaf & Painting & { summary: string };
 export type Entry = GolestanSampleStory["glossary"][number];
 
 export function searchText(story: GolestanSampleStory) {

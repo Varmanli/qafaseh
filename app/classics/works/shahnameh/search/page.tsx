@@ -1,3 +1,4 @@
+import { IllustratedBanner } from "@/components/classics/IllustratedBanner";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Form from "next/form";
@@ -195,14 +196,11 @@ export default async function ShahnamehSearchPage({
       breadcrumbsTail={[{ label: "جست‌وجو" }]}
     >
       <div className="classical-search-page">
-        <header className="search-editorial-header">
-          <h1 className="search-editorial-title">جست‌وجو در شاهنامه</h1>
-          <p className="search-editorial-subtitle">
+        <IllustratedBanner art="/classics/artwork/sections/shahname-189.webp" title="جست‌وجو در شاهنامه">
             {hasAuthorizedText
               ? "در میان داستان‌ها، شخصیت‌ها و متن اصلی شاهنامه جست‌وجو کنید."
               : "در میان داستان‌ها، شخصیت‌ها، القاب و دودمان‌های شاهنامه جست‌وجو کنید."}
-          </p>
-        </header>
+        </IllustratedBanner>
 
         <section
           className="search-main-panel"

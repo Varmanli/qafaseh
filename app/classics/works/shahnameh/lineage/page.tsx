@@ -1,3 +1,4 @@
+import { IllustratedBanner } from "@/components/classics/IllustratedBanner";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { EmptyState } from "@/components/classics/EmptyState";
@@ -56,13 +57,10 @@ export default async function ShahnamehLineagePage({
       preserveEncyclopediaStyles
     >
       <div className="work-hub-page">
-        <header className="search-editorial-header">
-          <h1 className="search-editorial-title">شجره‌نامه شاهنامه</h1>
-          <p className="search-editorial-subtitle">
+        <IllustratedBanner art="/classics/artwork/sections/shahname-46.webp" title="شجره‌نامه شاهنامه">
             پیوندهای خاندانی پهلوانان و شهریاران شاهنامه را مرور کنید و با کلیک
             بر هر نام، به پروندهٔ شخصیت بروید.
-          </p>
-        </header>
+        </IllustratedBanner>
 
         {approvedLineages.length > 0 ? (
           <div className="lineage-graph-frame">

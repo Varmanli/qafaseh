@@ -1,3 +1,4 @@
+import { IllustratedBanner } from "@/components/classics/IllustratedBanner";
 import Link from "next/link";
 import Form from "next/form";
 import { notFound } from "next/navigation";
@@ -37,7 +38,10 @@ export default async function OriginalSearch({ params, searchParams }: { params:
   };
   const readHref = `/classics/works/${slug}/read${preview ? `?preview=${encodeURIComponent(preview)}` : ""}`;
   const content = <div className="original-search-page" dir="rtl">
-    <header className="original-search-heading"><div><p>در میان واژه‌های {title}</p><h1>دنبال کدام بیت می‌گردی؟</h1><span>یک واژه یا بخشی از یک مصرع را بنویس؛ نتیجه را در متن اصلی بخوان.</span></div><Link href={readHref}><BookOpen size={17} aria-hidden="true" />بازگشت به مطالعه<ArrowLeft size={15} aria-hidden="true" /></Link></header>
+    {slug==="shahnameh" ? <IllustratedBanner title="جست‌وجو در ابیات" art="/classics/artwork/sections/shahname-136.webp">
+      واژه یا بخشی از یک مصراع را در شاهنامه پیدا کنید.<br/>
+      <Link href={readHref}><BookOpen size={17} aria-hidden="true" />بازگشت به مطالعه<ArrowLeft size={15} aria-hidden="true" /></Link>
+    </IllustratedBanner> : <header className="original-search-heading"><div><p>در میان واژه‌های {title}</p><h1>دنبال کدام بیت می‌گردی؟</h1><span>یک واژه یا بخشی از یک مصرع را بنویس؛ نتیجه را در متن اصلی بخوان.</span></div><Link href={readHref}><BookOpen size={17} aria-hidden="true" />بازگشت به مطالعه<ArrowLeft size={15} aria-hidden="true" /></Link></header>}
     {preview ? <p role="status" className="original-search-preview">پیش‌نمایش خصوصی نسخهٔ پیش‌نویس</p> : null}
     <section className="original-search-controls" aria-label="جست‌وجو در متن اصلی">
       <Form action={`/classics/works/${slug}/text-search`} key={q} className="original-search-form" role="search">
@@ -55,5 +59,5 @@ export default async function OriginalSearch({ params, searchParams }: { params:
       <nav className="original-search-pagination" aria-label="صفحه‌های نتایج">{page>1 ? <Link href={searchHref(q,page-1)} rel="prev"><ArrowRight size={16} />صفحهٔ قبل</Link>:<span/>}<span>{toPersianDigits(page)}</span>{results.length>20 ? <Link href={searchHref(q,page+1)} rel="next">صفحهٔ بعد<ArrowLeft size={16} /></Link>:<span/>}</nav>
     </section> : <section className="original-search-empty" aria-live="polite">{q ? <SearchX size={34} strokeWidth={1.2} aria-hidden="true" /> : <Search size={34} strokeWidth={1.2} aria-hidden="true" />}<h2>{!q ? "یک واژه، آغاز یک کشف" : !valid ? "کمی بیشتر بنویس" : "این عبارت پیدا نشد"}</h2><p>{!q ? "از نام یک پهلوان تا مصرعی که به یاد داری؛ جست‌وجو را از همین‌جا شروع کن." : !valid ? "برای جست‌وجو دست‌کم سه حرف وارد کن." : "عبارت کوتاه‌تر یا واژهٔ دیگری را امتحان کن؛ جست‌وجو فقط متن اصلی را بررسی می‌کند."}</p>{page>1 ? <Link href={searchHref(q)}>بازگشت به نخستین صفحهٔ نتیجه‌ها</Link> : null}</section>}
   </div>;
-  return slug==="shahnameh" && work ? <LiteraryWorkShell work={work} activeTab="original-text" hasAuthorizedOriginalText>{content}</LiteraryWorkShell> : <ClassicalShell directory>{content}</ClassicalShell>;
+  return slug==="shahnameh" && work ? <LiteraryWorkShell work={work} activeTab="search" preview={preview} hasAuthorizedOriginalText>{content}</LiteraryWorkShell> : <ClassicalShell directory>{content}</ClassicalShell>;
 }

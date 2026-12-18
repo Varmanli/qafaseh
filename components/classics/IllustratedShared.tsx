@@ -3,11 +3,12 @@
 import Image from "next/image";
 import { X } from "lucide-react";
 import { useEffect, useRef, type ReactNode } from "react";
-import type { Painting } from "@/lib/classics/golestan/reading";
 import type { ReaderSettings } from "./reading-mode/ReaderControls";
 
+export type Painting = { image: string; imageAlt: string; imageCaption: string };
 export type Position = {
   slug: string;
+  page?: number;
   anchor?: string;
   offset?: number;
   fraction: number;
@@ -23,8 +24,8 @@ type Library = {
   commentary?: boolean;
   narrative?: boolean;
 };
-const key = "golestan-reader-v1";
-export function library(): Library {
+export const golestanKey = "golestan-reader-v1";
+export function library(key = golestanKey): Library {
   let saved: Partial<Library> = {};
   try {
     saved = JSON.parse(localStorage.getItem(key) || "{}") || {};
@@ -35,9 +36,9 @@ export function library(): Library {
     favorites: Array.isArray(saved.favorites) ? saved.favorites : [],
   };
 }
-export function save(value: Partial<Library>) {
+export function save(value: Partial<Library>, key = golestanKey) {
   try {
-    localStorage.setItem(key, JSON.stringify({ ...library(), ...value }));
+    localStorage.setItem(key, JSON.stringify({ ...library(key), ...value }));
   } catch {}
 }
 
@@ -104,14 +105,8 @@ export function Panel({
 }
 export function Lightbox({ art, close }: { art: Painting; close: () => void }) {
   return (
-    <Panel kind="lightbox" title="نگارهٔ گلستان" close={close}>
-      <Image
-        src={art.image}
-        alt={art.imageAlt}
-        width={1920}
-        height={960}
-        unoptimized
-      />
+    <Panel kind="lightbox" title={art.imageAlt || "نگارهٔ اثر"} close={close}>
+      <Image src={art.image} alt={art.imageAlt} width={1920} height={960} unoptimized />
       <p>{art.imageCaption}</p>
     </Panel>
   );

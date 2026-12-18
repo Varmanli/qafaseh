@@ -5,10 +5,7 @@ import {
   ArrowLeft,
   BookOpen,
   Compass,
-  GitBranch,
   Library,
-  Search,
-  Users,
 } from "lucide-react";
 import { AvailabilityStatus } from "@/components/classics/AvailabilityStatus";
 import { Breadcrumbs } from "@/components/classics/Breadcrumbs";
@@ -35,7 +32,6 @@ import {
   TEXT_FORM_LABELS,
   toPersianDigits,
 } from "@/lib/classics/catalog";
-import { getShahnamehLiveSummary } from "@/lib/classics/ferdowsi/live-summary";
 import { publicEdition } from "@/lib/classics/text/store";
 
 export const dynamic = "force-dynamic";
@@ -105,18 +101,9 @@ export default async function ClassicalWorkDetailPage({
   const tabs = getWorkNavigationTabs(work);
   const references = getReferencesByIds(work.referenceIds);
 
-  const isShahnameh = work.slug === "shahnameh";
   const textEdition = await publicEdition(work.slug);
-  const shahnamehLive = isShahnameh ? await getShahnamehLiveSummary() : null;
-
-  if (isShahnameh && shahnamehLive) {
-    return (
-      <ShahnamehWorkHub
-        work={work}
-        textEdition={textEdition}
-        liveSummary={shahnamehLive}
-      />
-    );
+  if (work.slug === "shahnameh") {
+    return <ShahnamehWorkHub textEdition={textEdition} />;
   }
 
   const relatedWorks = primaryCategory
@@ -263,169 +250,6 @@ export default async function ClassicalWorkDetailPage({
         </div>
       </EditorialSection>
 
-      {/* Shahnameh Live Encyclopedia Integration (no data duplication!) */}
-      {isShahnameh ? (
-        <>
-          <EditorialSection
-            id="work-stories"
-            eyebrow="بخش فعال در شاهنامه‌سرا"
-            title="داستان‌ها، روایت‌ها و تبارنامهٔ شاهنامه"
-            description="بخش‌های فعال شاهنامه‌سرا به‌طور مستقیم به این صفحه متصل‌اند تا مسیر مطالعهٔ روایت‌ها، ناموران و تبارنامه‌ها یکپارچه باشد."
-            actionLabel="همهٔ روایت‌های شاهنامه"
-            actionHref="/classics/ferdowsi/stories"
-            mutedSurface
-          >
-            {/* Unified Shahnameh Module Gateway Cards */}
-            <div className="mb-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-              <Link
-                href="/classics/ferdowsi/stories"
-                className="group border border-[var(--kohan-border)] bg-[var(--kohan-surface)] p-5 transition-colors hover:border-[var(--kohan-cat-accent)]"
-              >
-                <BookOpen
-                  aria-hidden="true"
-                  className="size-5 text-[var(--kohan-cat-accent)]"
-                />
-                <p className="mt-3 text-base font-extrabold text-[var(--kohan-ink)] group-hover:text-[var(--kohan-cat-accent)]">
-                  روایت‌های شاهنامه
-                </p>
-                <p className="mt-1 text-xs text-[var(--kohan-ink-muted)]">
-                  {shahnamehLive?.isConnected && shahnamehLive.storyCount > 0
-                    ? `${toPersianDigits(shahnamehLive.storyCount)} روایت منتشرشده`
-                    : "آرشیو روایت‌های بخش‌بندی‌شده"}
-                </p>
-              </Link>
-
-              <Link
-                href="/classics/ferdowsi/characters"
-                className="group border border-[var(--kohan-border)] bg-[var(--kohan-surface)] p-5 transition-colors hover:border-[var(--kohan-cat-accent)]"
-              >
-                <Users
-                  aria-hidden="true"
-                  className="size-5 text-[var(--kohan-cat-accent)]"
-                />
-                <p className="mt-3 text-base font-extrabold text-[var(--kohan-ink)] group-hover:text-[var(--kohan-cat-accent)]">
-                  ناموران و شخصیت‌ها
-                </p>
-                <p className="mt-1 text-xs text-[var(--kohan-ink-muted)]">
-                  {shahnamehLive?.isConnected &&
-                  shahnamehLive.characterCount > 0
-                    ? `${toPersianDigits(shahnamehLive.characterCount)} پروندهٔ شخصیت`
-                    : "پروندهٔ پهلوانان و شهریاران"}
-                </p>
-              </Link>
-
-              <Link
-                href="/classics/ferdowsi/lineage"
-                className="group border border-[var(--kohan-border)] bg-[var(--kohan-surface)] p-5 transition-colors hover:border-[var(--kohan-cat-accent)]"
-              >
-                <GitBranch
-                  aria-hidden="true"
-                  className="size-5 text-[var(--kohan-cat-accent)]"
-                />
-                <p className="mt-3 text-base font-extrabold text-[var(--kohan-ink)] group-hover:text-[var(--kohan-cat-accent)]">
-                  تبارنامه‌ها و خاندان‌ها
-                </p>
-                <p className="mt-1 text-xs text-[var(--kohan-ink-muted)]">
-                  {shahnamehLive?.isConnected && shahnamehLive.lineageCount > 0
-                    ? `${toPersianDigits(shahnamehLive.lineageCount)} تبارنامهٔ ثبت‌شده`
-                    : "پیوندهای خاندانی در شاهنامه"}
-                </p>
-              </Link>
-
-              <Link
-                href="/classics/ferdowsi/search"
-                className="group border border-[var(--kohan-border)] bg-[var(--kohan-surface)] p-5 transition-colors hover:border-[var(--kohan-cat-accent)]"
-              >
-                <Search
-                  aria-hidden="true"
-                  className="size-5 text-[var(--kohan-cat-accent)]"
-                />
-                <p className="mt-3 text-base font-extrabold text-[var(--kohan-ink)] group-hover:text-[var(--kohan-cat-accent)]">
-                  جست‌وجو در شاهنامه‌سرا
-                </p>
-                <p className="mt-1 text-xs text-[var(--kohan-ink-muted)]">
-                  جست‌وجوی مستقیم در روایت‌ها و ناموران
-                </p>
-              </Link>
-            </div>
-
-            {/* Live Stories from existing DB when connected */}
-            {shahnamehLive?.featuredStories.length ? (
-              <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
-                {shahnamehLive.featuredStories.map((story) => (
-                  <Link
-                    key={story.id}
-                    href={`/classics/ferdowsi/stories/${encodeURIComponent(story.slug)}`}
-                    className="group flex flex-col justify-between border border-[var(--kohan-border)] bg-[var(--kohan-surface)] p-5 transition-colors hover:border-[var(--kohan-cat-accent)]"
-                  >
-                    <div>
-                      <p className="text-[11px] font-semibold text-[var(--kohan-cat-accent)]">
-                        روایت فعال در شاهنامه‌سرا
-                      </p>
-                      <h3 className="mt-2 text-base font-extrabold text-[var(--kohan-ink)] group-hover:text-[var(--kohan-cat-accent)]">
-                        {story.title}
-                      </h3>
-                      {story.shortDescription ? (
-                        <p className="mt-2 line-clamp-3 text-xs leading-7 text-[var(--kohan-ink-secondary)]">
-                          {story.shortDescription}
-                        </p>
-                      ) : null}
-                    </div>
-                    <span className="mt-4 inline-flex items-center gap-1.5 text-xs font-bold text-[var(--kohan-cat-accent)]">
-                      <span>مطالعهٔ روایت</span>
-                      <ArrowLeft aria-hidden="true" className="size-3.5" />
-                    </span>
-                  </Link>
-                ))}
-              </div>
-            ) : null}
-          </EditorialSection>
-
-          {/* Live Shahnameh Characters Preview */}
-          <EditorialSection
-            id="work-characters"
-            eyebrow="دانشنامهٔ شخصیت‌ها"
-            title="ناموران شاهنامه"
-            description="گزیده‌ای از پروندهٔ شخصیت‌های ثبت‌شده در تالار شاهنامه‌سرا."
-            actionLabel="مشاهدهٔ همهٔ ناموران"
-            actionHref="/classics/ferdowsi/characters"
-          >
-            {shahnamehLive?.featuredCharacters.length ? (
-              <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
-                {shahnamehLive.featuredCharacters.map((character) => (
-                  <Link
-                    key={character.id}
-                    href={`/classics/ferdowsi/characters/${encodeURIComponent(character.slug)}`}
-                    className="group border border-[var(--kohan-border)] bg-[var(--kohan-surface)] p-4 transition-colors hover:border-[var(--kohan-cat-accent)]"
-                  >
-                    <p className="text-sm font-extrabold text-[var(--kohan-ink)] group-hover:text-[var(--kohan-cat-accent)]">
-                      {character.name}
-                    </p>
-                    {character.title || character.role ? (
-                      <p className="mt-1 text-xs text-[var(--kohan-ink-secondary)]">
-                        {character.title || character.role}
-                      </p>
-                    ) : null}
-                    {character.dynasty ? (
-                      <p className="mt-2 text-[11px] text-[var(--kohan-ink-muted)]">
-                        {character.dynasty}
-                      </p>
-                    ) : null}
-                  </Link>
-                ))}
-              </div>
-            ) : (
-              <EmptyState
-                title="پروندهٔ شخصیت‌ها در شاهنامه‌سرا در دسترس است"
-                description="برای مرور کامل ناموران، خاندان‌ها و پیوندهای شاهنامه وارد بخش شخصیت‌های شاهنامه‌سرا شوید."
-                actionLabel="ورود به بخش ناموران شاهنامه"
-                actionHref="/classics/ferdowsi/characters"
-              />
-            )}
-          </EditorialSection>
-        </>
-      ) : null}
-
       {/* Hierarchical Table of Contents */}
       {tabs.includes("toc") ? (
         <EditorialSection
@@ -433,7 +257,7 @@ export default async function ClassicalWorkDetailPage({
           eyebrow="ساختار اثر"
           title="فهرست مطالب و بخش‌ها"
           description="مسیر آشنایی با بخش‌ها و فصل‌های این اثر."
-          mutedSurface={isShahnameh}
+          mutedSurface={false}
         >
           <WorkTableOfContents sections={work.sections} workTitle={work.title} />
         </EditorialSection>
@@ -445,17 +269,13 @@ export default async function ClassicalWorkDetailPage({
           id="work-original-text"
           eyebrow="بخش مطالعهٔ متن اصلی"
           title={`متن اصلی ${work.title}`}
-          mutedSurface={!isShahnameh}
+          mutedSurface
         >
           <EmptyState
             title={`متن کامل «${work.title}» در فاز بعدی قفسه کهن منتشر می‌شود`}
-            description={
-              isShahnameh
-                ? "ساختار نسخه‌شناسی، بخش‌بندی و نمایش بیت‌به‌بیت شاهنامه آماده است و ورود متن کامل انتقادی و محیط مطالعه در فاز سوم پیاده‌سازی خواهد شد. تا آن زمان می‌توانید روایت‌ها و ناموران شاهنامه را در شاهنامه‌سرا دنبال کنید."
-                : "ساختار نمایش نظم و نثر و چندنسخه‌ای برای این اثر طراحی شده و متن کامل آن پس از آماده‌سازی نسخهٔ مرجع منتشر خواهد شد."
-            }
-            actionLabel={isShahnameh ? "ورود به شاهنامه‌سرا" : "بازگشت به همه آثار"}
-            actionHref={isShahnameh ? "/classics/ferdowsi" : "/classics/works"}
+            description="ساختار نمایش نظم و نثر و چندنسخه‌ای برای این اثر طراحی شده و متن کامل آن پس از آماده‌سازی نسخهٔ مرجع منتشر خواهد شد."
+            actionLabel="بازگشت به همه آثار"
+            actionHref="/classics/works"
           />
         </EditorialSection>
       ) : null}
@@ -466,7 +286,7 @@ export default async function ClassicalWorkDetailPage({
           id="work-editions"
           eyebrow="نسخه‌شناسی و مراجع"
           title="نسخه‌ها و منابع"
-          mutedSurface={isShahnameh}
+          mutedSurface={false}
         >
           <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
             {/* Editions */}

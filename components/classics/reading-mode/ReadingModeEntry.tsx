@@ -1,9 +1,11 @@
 "use client";
 
-import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { BookOpen, RotateCcw } from "lucide-react";
 import { isReadingMode, readingHref, READER_PAGE_SIZE, type ReaderSection, type ReadingMode, type ReadingPosition } from "@/lib/classics/text/reading-mode";
 import { defaultSettings, shahnamehDefaultSettings, validatedSettings, type ReaderSettings } from "./ReaderControls";
+import { FocusAction } from "../IllustratedReader";
+import { library,save } from "../IllustratedShared";
 import { ReadingSession } from "./ReadingSession";
 import "./reading-mode.css";
 
@@ -35,7 +37,7 @@ function ordinaryLocation() {
   return url;
 }
 
-export function ReadingModeEntry({ slug, title, edition, sections, sectionId, page, storageKey }: {
+export function ReadingModeEntry({ slug, title, edition, sections, sectionId, page, storageKey, libraryKey, illustrated }: {
   slug: string;
   title: string;
   edition: string;
@@ -43,10 +45,19 @@ export function ReadingModeEntry({ slug, title, edition, sections, sectionId, pa
   sectionId?: string;
   page: number;
   storageKey: string;
+  libraryKey?:string;
+  illustrated?: {
+    closePanel:()=>void; favorites:string[]; toggleFavorite:(id:string)=>void;
+    settings: ReaderSettings;
+    change: (value:ReaderSettings)=>void;
+    render:(trigger:ReactNode,resume:ReactNode)=>ReactNode;
+  };
 }) {
   const defaults = slug === "shahnameh" ? shahnamehDefaultSettings : defaultSettings;
   const [session, setSession] = useState<{ position: ReadingPosition; key: number } | null>(null);
-  const [settings, setSettings] = useState(defaults);
+  const [localSettings, setSettings] = useState(defaults);
+  const settings = illustrated?.settings ?? localSettings;
+  const [favorites, setFavorites] = useState<string[]>([]);
   const [saved, setSaved] = useState<ReadingPosition>();
   const [panel, setPanel] = useState<"contents" | "settings" | null>(null);
   const [ready, setReady] = useState(false);
@@ -58,39 +69,49 @@ export function ReadingModeEntry({ slug, title, edition, sections, sectionId, pa
   const latest = useRef<ReadingPosition | undefined>(undefined);
   const marker = `focus-reader:${edition}`;
 
-  const startFor = useCallback((section: ReaderSection | undefined, preferred: ReadingMode, preferredPage: number, block?: string) => {
-    const supports = (candidate: ReaderSection, mode: ReadingMode) => mode === "original" ? candidate.blocks > 0 : candidate[mode];
-    const path = section?.href.split("?")[0];
-    const descendants = path ? sections.filter(candidate => candidate.href.split("?")[0].startsWith(`${path}/`)) : [];
-    for (const group of [section ? [section, ...descendants] : [], sections]) {
-      for (const mode of new Set<ReadingMode>([preferred, "original", "narrative", "summary"])) {
-        const target = group.find(candidate => supports(candidate, mode));
-        if (target) {
-          const same = section === target && preferred === mode;
-          return {
-            section: target.id, mode,
-            page: same && mode === "original" ? Math.min(preferredPage, Math.ceil(target.blocks / READER_PAGE_SIZE)) : 1,
-            block: same ? block : undefined,
-          };
+  const startFor = useCallback(
+    (section: ReaderSection | undefined, preferred: ReadingMode, preferredPage: number, block?: string) => {
+      const supports = (candidate: ReaderSection, mode: ReadingMode) =>
+        mode === "original" ? candidate.blocks > 0 : candidate[mode];
+      const path = section?.href.split("?")[0];
+      const descendants = path
+        ? sections.filter((candidate) => candidate.href.split("?")[0].startsWith(`${path}/`))
+        : [];
+      for (const group of [section ? [section, ...descendants] : [], sections]) {
+        for (const mode of new Set<ReadingMode>([preferred, "original", "narrative", "summary"])) {
+          const target = group.find((candidate) => supports(candidate, mode));
+          if (target) {
+            const same = section === target && preferred === mode;
+            return {
+              section: target.id,
+              mode,
+              page:
+                same && mode === "original" ? Math.min(preferredPage, Math.ceil(target.blocks / READER_PAGE_SIZE)) : 1,
+              block: same ? block : undefined,
+            };
+          }
         }
       }
-    }
-  }, [sections]);
+    },
+    [sections],
+  );
 
   const show = useCallback((position: ReadingPosition) => {
     latest.current = position;
     setPanel(null);
-    setSession(previous => ({ position, key: (previous?.key ?? 0) + 1 }));
+    setSession((previous) => ({ position, key: (previous?.key ?? 0) + 1 }));
   }, []);
 
   useEffect(() => {
     const local = readSaved(storageKey);
-    setSettings(validatedSettings(local.settings, defaults));
+    const book = libraryKey ? library(libraryKey) : undefined;
+    setFavorites(book?.favorites ?? []);
+    setSettings(validatedSettings(book?.settings ?? local.settings, defaults));
     if (validPosition(local.position, sections)) setSaved(local.position);
     function restoreLocation() {
       const params = new URLSearchParams(location.search);
       const mode = params.get("reading");
-      const section = sections.find(candidate => candidate.href.split("?")[0] === location.pathname);
+      const section = sections.find((candidate) => candidate.href.split("?")[0] === location.pathname);
       if (leaving.current || !isReadingMode(mode)) {
         if (leaving.current && isReadingMode(mode)) history.replaceState(null, "", ordinaryLocation());
         leaving.current = false;
@@ -102,8 +123,14 @@ export function ReadingModeEntry({ slug, title, edition, sections, sectionId, pa
       const block = hashBlock();
       const state = history.state?.readerPosition as ReadingPosition | undefined;
       const savedPosition = readSaved(storageKey).position;
-      const matching = [state, savedPosition].find(position => validPosition(position, sections) &&
-        position.mode === mode && position.section === section?.id && position.page === currentPage && (!block || position.block === block));
+      const matching = [state, savedPosition].find(
+        (position) =>
+          validPosition(position, sections) &&
+          position.mode === mode &&
+          position.section === section?.id &&
+          position.page === currentPage &&
+          (!block || position.block === block),
+      );
       const next = matching ?? startFor(section, mode, currentPage, block);
       if (next) show(next);
     }
@@ -120,7 +147,7 @@ export function ReadingModeEntry({ slug, title, edition, sections, sectionId, pa
       window.removeEventListener("popstate", restoreLocation);
       window.removeEventListener("hashchange", restoreHash);
     };
-  }, [defaults, sections, show, startFor, storageKey]);
+  }, [defaults, sections, show, startFor, storageKey, libraryKey]);
 
   const open = session !== null;
   useLayoutEffect(() => {
@@ -145,12 +172,30 @@ export function ReadingModeEntry({ slug, title, edition, sections, sectionId, pa
   }, [open]);
 
   function write(position: ReadingPosition | undefined, preferences: ReaderSettings) {
-    try { localStorage.setItem(storageKey, JSON.stringify({ edition, work: slug, position, settings: preferences })); }
-    catch { /* Reading still works when storage is unavailable. */ }
+    if (libraryKey && position && position.mode !== "summary") {
+      save(
+        {
+          last: {
+            slug: position.section,
+            page: position.page,
+            mode: position.mode,
+            anchor: position.block,
+            fraction: position.fraction ?? 0,
+            focus: true,
+          },
+        },
+        libraryKey,
+      );
+    }
+    try {
+      localStorage.setItem(storageKey, JSON.stringify({ edition, work: slug, position, settings: preferences }));
+    } catch {
+      /* Reading still works when storage is unavailable. */
+    }
   }
 
   function setLocation(position: ReadingPosition, method: "pushState" | "replaceState") {
-    const target = sections.find(section => section.id === position.section);
+    const target = sections.find((section) => section.id === position.section);
     if (!target) return;
     const state = history.state?.readerMarker === marker ? history.state : null;
     const depth = (state?.readerDepth ?? 0) + Number(method === "pushState");
@@ -167,21 +212,29 @@ export function ReadingModeEntry({ slug, title, edition, sections, sectionId, pa
   }
 
   function begin(resume = false) {
-    const current = sections.find(section => section.id === sectionId);
+    const current = sections.find((section) => section.id === sectionId);
     const panel = document.querySelector<HTMLElement>(".reading-section-tabpanel:not([hidden])");
     const mode = panel?.dataset.readingMode === "narrative" ? "narrative" : "original";
     const deepLink = hashBlock();
     const line = Math.max(28, (entry.current?.getBoundingClientRect().bottom ?? 0) + 12);
-    const visible = mode === "original" ? Array.from(panel?.querySelectorAll<HTMLElement>(".original-block[id]") ?? [])
-      .find(block => block.getBoundingClientRect().bottom > line && block.getBoundingClientRect().top < window.innerHeight) : undefined;
+    const visible =
+      mode === "original"
+        ? Array.from(panel?.querySelectorAll<HTMLElement>(".original-block[id]") ?? []).find(
+            (block) =>
+              block.getBoundingClientRect().bottom > line && block.getBoundingClientRect().top < window.innerHeight,
+          )
+        : undefined;
     const block = deepLink?.startsWith("verse-") && mode === "original" ? deepLink : visible?.id;
-    const start: ReadingPosition | undefined = resume && validPosition(saved, sections) ? saved : startFor(current, mode, page, block);
+    const start: ReadingPosition | undefined =
+      resume && validPosition(saved, sections) ? saved : startFor(current, mode, page, block);
     if (!start) return;
     if (!resume && start.section === current?.id) {
-      if (start.block === visible?.id && visible && !deepLink) start.offset = 28 + Math.min(0, visible.getBoundingClientRect().top - line);
+      if (start.block === visible?.id && visible && !deepLink)
+        start.offset = 28 + Math.min(0, visible.getBoundingClientRect().top - line);
       if (start.mode === "narrative") {
         const paragraph = panel?.querySelector(".reader-narrative")?.getBoundingClientRect();
-        if (paragraph && paragraph.top < line && paragraph.bottom > line) start.fraction = (line - paragraph.top) / paragraph.height;
+        if (paragraph && paragraph.top < line && paragraph.bottom > line)
+          start.fraction = (line - paragraph.top) / paragraph.height;
       }
     }
     originScroll.current = window.scrollY;
@@ -202,23 +255,92 @@ export function ReadingModeEntry({ slug, title, edition, sections, sectionId, pa
     setSession(null);
   }
 
-  if (!sections.some(section => section.blocks || section.narrative || section.summary)) return null;
-  return <>
-    <div className="focus-reader-entry">
-      <button ref={entry} type="button" disabled={!ready} onClick={() => begin()}><BookOpen size={18} aria-hidden="true" />حالت مطالعه</button>
-      {saved && <button type="button" onClick={() => begin(true)}><RotateCcw size={16} aria-hidden="true" />ادامه از آخرین موقعیت</button>}
-    </div>
-    <dialog ref={dialog} className="focus-reader" dir="rtl" aria-labelledby="focus-reader-title" onCancel={event => {
-      event.preventDefault();
-      if (panel) setPanel(null);
-      else exit();
-    }}>
-      {session && <ReadingSession key={session.key} slug={slug} title={title} edition={edition} sections={sections}
-        position={session.position} settings={settings} panel={panel} setPanel={setPanel}
-        changeSettings={value => { write(latest.current, value); setSettings(value); }}
-        updatePosition={updatePosition}
-        navigate={position => { write(position, settings); setLocation(position, "pushState"); show(position); }}
-        exit={exit} />}
-    </dialog>
-  </>;
+  function toggleFavorite(id: string) {
+    if (!libraryKey) return;
+    const updated = favorites.includes(id) ? favorites.filter((item) => item !== id) : [...favorites, id];
+    setFavorites(updated);
+    save({ favorites: updated }, libraryKey);
+  }
+
+  if (!sections.some((section) => section.blocks || section.narrative || section.summary)) return null;
+  return (
+    <>
+      {illustrated ? (
+        illustrated.render(
+          <FocusAction buttonRef={entry} disabled={!ready} toggleFocus={() => begin()} />,
+          saved && (
+            <button
+              onClick={() => {
+                illustrated.closePanel();
+                begin(true);
+              }}
+            >
+              <RotateCcw size={16} />
+              ادامه از آخرین موقعیت مطالعهٔ پیوسته
+            </button>
+          ),
+        )
+      ) : (
+        <div className="focus-reader-entry">
+          <button ref={entry} type="button" disabled={!ready} onClick={() => begin()}>
+            <BookOpen size={18} aria-hidden="true" />
+            حالت مطالعه
+          </button>
+          {saved && (
+            <button type="button" onClick={() => begin(true)}>
+              <RotateCcw size={16} aria-hidden="true" />
+              ادامه از آخرین موقعیت
+            </button>
+          )}
+        </div>
+      )}
+      <dialog
+        ref={dialog}
+        className="focus-reader"
+        dir="rtl"
+        aria-labelledby="focus-reader-title"
+        onCancel={(event) => {
+          event.preventDefault();
+          if (panel) setPanel(null);
+          else exit();
+        }}
+      >
+        {session && (
+          <ReadingSession
+            key={session.key}
+            illustrated={
+              libraryKey
+                ? {
+                    libraryKey,
+                    favorites: illustrated?.favorites ?? favorites,
+                    toggleFavorite: illustrated?.toggleFavorite ?? toggleFavorite,
+                  }
+                : undefined
+            }
+            slug={slug}
+            title={title}
+            edition={edition}
+            sections={sections}
+            position={session.position}
+            settings={settings}
+            panel={panel}
+            setPanel={setPanel}
+            changeSettings={(value) => {
+              write(latest.current, value);
+              setSettings(value);
+              if (illustrated) illustrated.change(value);
+              else if (libraryKey) save({ settings: value }, libraryKey);
+            }}
+            updatePosition={updatePosition}
+            navigate={(position) => {
+              write(position, settings);
+              setLocation(position, "pushState");
+              show(position);
+            }}
+            exit={exit}
+          />
+        )}
+      </dialog>
+    </>
+  );
 }

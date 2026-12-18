@@ -4,7 +4,7 @@ import { memo, useState } from "react";
 import { ChevronDown, Flower } from "lucide-react";
 import { annotate, fa, type Entry } from "@/lib/classics/golestan/reading";
 import type { GolestanSampleStory } from "@/lib/classics/golestan/sample";
-import { Panel } from "./GolestanShared";
+import { Panel } from "./IllustratedShared";
 
 export const modes = {
   original: "متن اصلی",

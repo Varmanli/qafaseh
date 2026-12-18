@@ -2,10 +2,13 @@
 
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import { ArrowRight, List, SlidersHorizontal, X } from "lucide-react";
-import { READING_MODES, readingHref, readingPlan, type ReaderChunk, type ReaderSection, type ReadingMode, type ReadingPosition } from "@/lib/classics/text/reading-mode";
+import { READER_PAGE_SIZE, READING_MODES, readingHref, readingPlan, type ReaderChunk, type ReaderSection, type ReadingMode, type ReadingPosition } from "@/lib/classics/text/reading-mode";
 import { siteFontStack } from "@/lib/settings/fonts";
 import { OriginalText, ReaderProse } from "./ReaderText";
 import { ReaderContents, ReaderPreferences, shahnamehDefaultSettings, type ReaderSettings } from "./ReaderControls";
+import { IllustratedToolbar, FocusAction, ModeTabs, ReaderPlate } from "../IllustratedReader";
+import { library, save, Panel as ReaderPanel } from "../IllustratedShared";
+import { SHAHNAMEH_ROUTES } from "@/lib/classics/catalog/capabilities";
 import { useReaderSizeKey } from "./reader-size";
 
 const BUFFER_SIZE = 5;
@@ -13,7 +16,8 @@ const PREFETCH_DISTANCE = 650;
 type Panel = "contents" | "settings";
 type Anchor = { chunk: number; block?: string; offset?: number; fraction?: number };
 
-export function ReadingSession({ slug, title, edition, sections, position, settings, changeSettings, updatePosition, navigate, exit, panel, setPanel }: {
+export function ReadingSession({ illustrated, slug, title, edition, sections, position, settings, changeSettings, updatePosition, navigate, exit, panel, setPanel }: {
+  illustrated?: {libraryKey:string;favorites:string[];toggleFavorite:(id:string)=>void};
   slug: string;
   title: string;
   edition: string;
@@ -33,10 +37,13 @@ export function ReadingSession({ slug, title, edition, sections, position, setti
   const settingsButton = useRef<HTMLButtonElement>(null);
   const sizeKey = useReaderSizeKey();
   const plan = useMemo(() => readingPlan(sections, position.mode), [sections, position.mode]);
+  const readable=useMemo(()=>sections.filter(s=>s.blocks>0),[sections]);
+  const completed=useRef(new Set<string>());
   const start = Math.max(0, plan.chunks.findIndex(chunk => chunk.section.id === position.section && chunk.page === position.page));
   const [loaded, setLoaded] = useState<{ index: number; chunk: ReaderChunk }[]>([]);
   const [active, setActive] = useState(start);
   const [progress, setProgress] = useState(0);
+  const [sectionProgress,setSectionProgress]=useState(0);
   const [pending, setPending] = useState<number | null>(null);
   const [failed, setFailed] = useState<number | null>(null);
   const request = useRef<AbortController | null>(null);
@@ -70,6 +77,7 @@ export function ReadingSession({ slug, title, edition, sections, position, setti
     const element = block && block.getBoundingClientRect().top <= line ? block : part;
     return {
       index,
+      finished: part.getBoundingClientRect().bottom <= scroller.getBoundingClientRect().bottom + 2,
       block: element.dataset.readerBlock,
       offset: Math.round(element.getBoundingClientRect().top - top),
       fraction: element === part ? 0 : Math.max(0, (blockIndex + Math.max(0, Math.min(1, (line - block.getBoundingClientRect().top) / Math.max(1, block.offsetHeight)))) / anchors.length),
@@ -138,6 +146,16 @@ export function ReadingSession({ slug, title, edition, sections, position, setti
     const target = plan.chunks[anchor.index];
     const atEnd = loaded.at(-1)?.index === plan.chunks.length - 1 &&
       scroller.scrollHeight - scroller.scrollTop - scroller.clientHeight < 12;
+    if (illustrated && position.mode!=="summary" && anchor.finished && plan.chunks[anchor.index+1]?.section.id!==target.section.id && !completed.current.has(target.section.id)) {
+      completed.current.add(target.section.id);
+      const {read}=library(illustrated.libraryKey);
+      if(!read.includes(target.section.id))save({read:[...read,target.section.id]},illustrated.libraryKey);
+    }
+    if(illustrated) {
+      const blocks=position.mode==="original"? target.section.blocks : 1;
+      const preceding=position.mode==="original"?(target.page-1)*READER_PAGE_SIZE:0;
+      setSectionProgress(Math.floor(100*(preceding+target.length*(anchor.finished?1:anchor.fraction))/blocks));
+    }
     const previous = latest.current;
     setActive(anchor.index);
     setProgress(atEnd ? 100 : Math.min(99.9, Math.floor(1000 * (target.start + target.length * anchor.fraction) / plan.units) / 10));
@@ -199,9 +217,9 @@ export function ReadingSession({ slug, title, edition, sections, position, setti
   }
 
   const section = plan.chunks[active].section;
-  function switchMode(mode: ReadingMode) {
+  function switchMode(mode: ReadingMode, origin = section) {
     const available = (candidate: ReaderSection) => mode === "original" ? candidate.blocks > 0 : candidate[mode];
-    const index = sections.indexOf(section);
+    const index = sections.indexOf(origin);
     const target = sections.slice(index).find(available) ?? sections.slice(0, index).findLast(available);
     if (target) {
       commit();
@@ -232,15 +250,24 @@ export function ReadingSession({ slug, title, edition, sections, position, setti
   }
 
   const font = settings.font === "site" ? undefined : siteFontStack(settings.font);
-  return <div className="focus-reader-layout" data-theme={settings.theme} data-numbers={settings.numbers} onKeyDown={event => {
-    if (event.key !== "Escape") return;
+  const illustratedIndex=illustrated ? readable.indexOf(section) : -1;
+
+  return <div className={illustrated?"focus-reader-layout gl gl-continuous":"focus-reader-layout"} data-paper={settings.theme} data-theme={settings.theme} data-numbers={settings.numbers} onKeyDown={event => {
+    if (event.key !== "Escape" || (event.target as Element).closest(".gl-lightbox")) return;
     commit();
     if (panel) { event.preventDefault(); closePanel(); }
   }} data-work={slug} style={{
     "--reading-size": `${settings[sizeKey]}px`, "--reading-spacing": settings.spacing,
     "--reading-width": `${settings.width}px`, "--reading-font": font, "--reading-poem": font,
   } as CSSProperties}>
-    <header className="focus-reader-toolbar">
+    {illustrated && illustratedIndex>=0 ? <>
+      <span className="sr-only" id="focus-reader-title">{title}</span>
+      <IllustratedToolbar title="شاهنامه‌سرا" back={SHAHNAMEH_ROUTES.hub} active={illustratedIndex} count={readable.length}
+        saved={illustrated.favorites.includes(section.id)} toggleFavorite={()=>illustrated.toggleFavorite(section.id)}
+        contentsRef={contentsButton} settingsRef={settingsButton} setPanel={next=>setPanel(next===panel?null:next)}
+        percent={sectionProgress} navigate={index=>selectSection(readable[index])}
+        focusAction={<FocusAction focus toggleFocus={()=>{commit();exit()}}/>}/>
+    </> : <header className="focus-reader-toolbar">
       <button type="button" className="focus-reader-exit" onClick={() => { commit(); exit(); }} aria-label="خروج از حالت مطالعه"><ArrowRight size={20} /><span>خروج</span></button>
       <strong id="focus-reader-title">{title}</strong>
       <div className="focus-reader-tools">
@@ -250,8 +277,13 @@ export function ReadingSession({ slug, title, edition, sections, position, setti
         </select>
         <button ref={settingsButton} type="button" aria-label="تنظیمات مطالعه" aria-expanded={panel === "settings"} aria-controls={panel === "settings" ? "focus-reader-panel" : undefined} onClick={() => setPanel(panel === "settings" ? null : "settings")}><SlidersHorizontal size={19} /><span>تنظیمات</span></button>
       </div>
-    </header>
-    {panel && <aside id="focus-reader-panel" className="focus-reader-panel" aria-label={panel === "contents" ? "فهرست مطالب" : "تنظیمات مطالعه"}>
+    </header>}
+    {panel && illustrated ? <ReaderPanel kind="tools" title={panel==="contents"?"فهرست مطالب":"تنظیمات مطالعه"} close={closePanel}>
+      <div id="focus-reader-panel" className={panel==="contents"?"gl-contents":undefined}>
+        {panel==="contents" ? <ReaderContents sections={sections} active={section.id} select={selectSection} close={closePanel} />
+        : <><h2>تنظیمات مطالعه</h2><ReaderPreferences settings={settings} defaults={shahnamehDefaultSettings} change={value=>{keepAnchor();changeSettings(value)}}/></>}
+      </div>
+    </ReaderPanel> : panel && <aside id="focus-reader-panel" className="focus-reader-panel" aria-label={panel === "contents" ? "فهرست مطالب" : "تنظیمات مطالعه"}>
       {panel === "contents"
         ? <ReaderContents sections={sections} active={section.id} select={selectSection} close={closePanel} />
         : <><div className="focus-reader-panel-title"><h2>تنظیمات مطالعه</h2><button type="button" aria-label="بستن تنظیمات" onClick={closePanel}><X size={18} /></button></div>
@@ -274,13 +306,18 @@ export function ReadingSession({ slug, title, edition, sections, position, setti
         </div>}
         {loaded.map(({ index, chunk }) => {
           const target = plan.chunks[index];
+          const tabs=Object.fromEntries(Object.entries(READING_MODES).filter(([mode])=>mode==="original"?target.section.blocks>0:target.section[mode as "summary"|"narrative"]));
+          const cover=illustrated && target.page===1 ? chunk.images[0] : undefined;
+          const images=cover?chunk.images.slice(1):chunk.images;
           return <article className="focus-reader-chunk" data-reader-chunk={index} key={index}>
             <header className="focus-reader-section-heading">
               {chunk.draft && <small>پیش‌نویس تحریریه</small>}
               <h2>{target.section.title}</h2>
               {target.page > 1 && <small>ادامهٔ بخش · صفحهٔ {target.page.toLocaleString("fa-IR")}</small>}
             </header>
-            {position.mode === "original" ? <><OriginalText {...chunk} showOrnament={slug === "shahnameh" || slug === "golestan"} link={block => readingHref(target.section, { mode: "original", page: target.page, section: target.section.id, block })} /><ReaderProse passages={[]} images={chunk.images} title={target.section.title} mode="original" /></> : <ReaderProse {...chunk} title={target.section.title} mode={position.mode} />}
+            {cover && <ReaderPlate part={{image:cover.src,imageAlt:cover.caption||target.section.title,imageCaption:cover.caption||""}}/>}
+            {illustrated && <ModeTabs<ReadingMode> modes={tabs} mode={position.mode} change={mode=>{if(mode!==position.mode)switchMode(mode,target.section)}}/>}
+            {position.mode === "original" ? <><OriginalText {...chunk} showOrnament={slug === "shahnameh" || slug === "golestan"} link={block => readingHref(target.section, { mode: "original", page: target.page, section: target.section.id, block })} /><ReaderProse passages={[]} images={images} title={target.section.title} mode="original" /></> : <ReaderProse {...chunk} images={images} title={target.section.title} mode={position.mode} />}
           </article>;
         })}
         {last !== undefined && last < plan.chunks.length - 1 && <div ref={bottom} className="focus-reader-edge"><button type="button" disabled={pending !== null} onClick={() => void load(last + 1, "next")}>{pending === last + 1 ? "در حال بارگذاری…" : failed === last + 1 ? "تلاش دوباره برای بخش بعد" : "خواندن بخش بعد"}</button></div>}

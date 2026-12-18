@@ -1,3 +1,4 @@
+import { IllustratedBanner } from "@/components/classics/IllustratedBanner";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -37,13 +38,10 @@ export default async function ShahnamehSourcesPage() {
       breadcrumbsTail={[{ label: "نسخه‌ها و منابع" }]}
     >
       <div className="work-hub-page">
-        <header className="search-editorial-header">
-          <h1 className="search-editorial-title">نسخه‌ها و منابع شاهنامه</h1>
-          <p className="search-editorial-subtitle">
+        <IllustratedBanner art="/classics/artwork/sections/shahname-857.webp" title="نسخه‌ها و منابع شاهنامه">
             معرفی تصحیح‌های مرجع، منابع پژوهشی و تفکیک شفاف میان متن اصلی،
             نسخه‌های ویراسته و محتوای تحریریه‌ای قفسه کهن.
-          </p>
-        </header>
+        </IllustratedBanner>
 
         <section
           className="work-hub-section"

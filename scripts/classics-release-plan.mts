@@ -27,6 +27,9 @@ for (const work of CLASSICAL_WORKS) references[getStoneBookCoverSrc(work.slug)] 
 for (const chapter of Array.from({ length: 8 }, (_, i) => i + 1)) {
   references[`/classics/artwork/golestan-chapters/quiet/bab-${chapter}.webp`] = "golestan/chapter/" + chapter;
 }
+for (const chapter of ["dibache", "pishdadian", "kayanian", "historical"]) {
+  references[`/classics/artwork/shahnameh-chapters/${chapter}.webp`] = "shahnameh/chapter/" + chapter;
+}
 for (const asset of ["stone-relief.webp", "stone-relief-bump.webp", "shahnameh-manuscript.webp", "banner-crimson.webp", "court.glb", "strata.glb"]) {
   references["/classics/shahnameh-hero/" + asset] = "shahnameh/3d-hero";
 }

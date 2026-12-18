@@ -1,3 +1,4 @@
+import { IllustratedBanner } from "@/components/classics/IllustratedBanner";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -69,13 +70,10 @@ export default async function ShahnamehDynastiesPage() {
       breadcrumbsTail={[{ label: "دوره‌ها و پادشاهان" }]}
     >
       <div className="work-hub-page">
-        <header className="search-editorial-header">
-          <h1 className="search-editorial-title">دوره‌ها و پادشاهان شاهنامه</h1>
-          <p className="search-editorial-subtitle">
+        <IllustratedBanner art="/classics/artwork/sections/shahname-78.webp" title="دوره‌ها و پادشاهان شاهنامه">
             ترتیب روایی دوره‌های اساطیری، پهلوانی و تاریخی در شاهنامهٔ فردوسی —
             بر پایهٔ ساختار حماسه، نه گاه‌شماری تاریخیِ محض.
-          </p>
-        </header>
+        </IllustratedBanner>
 
         {/* Chronological editorial list */}
         <section

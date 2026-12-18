@@ -7,7 +7,7 @@ import {
 } from "@/lib/classics/golestan/sample";
 import { getGolestanChapter } from "@/lib/classics/golestan/chapters";
 import { isGolestanReaderAvailable, loadGolestanLocalEditorial } from "@/lib/classics/golestan/local-editorial";
-import "../golestan.css";
+import "@/components/classics/illustrated.css";
 
 export const dynamic = "force-dynamic";
 type Props = { params: Promise<{ story: string }> };

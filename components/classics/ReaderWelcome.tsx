@@ -34,7 +34,7 @@ export function ReaderWelcome({ storageKey, title, sections }: {
       <h2 id="reader-welcome-title">{resume ? "ادامهٔ خواندن" : "وقتِ خواندن است"}</h2>
       <p className="reader-welcome-description">{resume ? `دوباره به ${title} برگرد؛ آخرین بخشی که باز کردی اینجا منتظر توست.` : `سفر در ${title} را از آغاز شروع کن یا بخش دلخواهت را از فهرست پیدا کن.`}</p>
       {target ? <div className="reader-welcome-destination"><BookOpen size={18} strokeWidth={1.4} aria-hidden="true" /><span><small>{resume ? "آخرین بخش مطالعه‌شده" : "نخستین برگ"}</small><strong>{target.title}</strong></span></div> : null}
-      {target ? <Link className="home-button home-primary" href={`${target.href}${resume && page>1 ? `?page=${page}` : ""}`}>{resume ? "ادامهٔ مطالعه" : "شروع مطالعه"}<ArrowLeft size={17} aria-hidden="true" /></Link> : null}
+      {target ? <Link className="home-button home-primary" href={`${target.href}${resume && page>1 ? `${target.href.includes("?")?"&":"?"}page=${page}` : ""}`}>{resume ? "ادامهٔ مطالعه" : "شروع مطالعه"}<ArrowLeft size={17} aria-hidden="true" /></Link> : null}
       {resume ? <p className="reader-welcome-device-note">جای مطالعه در همین مرورگر ذخیره می‌شود.</p> : null}
     </div>
     <div className="reader-welcome-art"><span aria-hidden="true" /><Image src="/classics/artwork/reader-journey.webp" alt="تصویر سنگی اختصاصی کتاب شاهنامه، مسیر داستان و سیمرغ" fill sizes="(max-width:700px) 75vw, 380px" /></div>
