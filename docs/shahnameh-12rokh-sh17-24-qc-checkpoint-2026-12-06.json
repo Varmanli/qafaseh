@@ -1,0 +1,285 @@
+{
+  "objective": "12rokh sh17–sh24 complete content audit and Draft QC",
+  "target": {
+    "db": "qafaseh",
+    "host": "127.0.0.1",
+    "port": 5432,
+    "ro": "on"
+  },
+  "completedAt": "2026-12-05T23:38:29.557Z",
+  "scope": {
+    "editionId": "shahnameh-ganjoor-d275703c5b53",
+    "orders": [
+      294,
+      301
+    ],
+    "sectionCount": 8,
+    "couplets": 482
+  },
+  "checks": {
+    "allCoupletsCovered": true,
+    "exactDraftAnnotationCoverage": true,
+    "allMeaningsNonempty": true,
+    "metadataArraysValid": true,
+    "allSectionsRemainDraft": true,
+    "allAnnotationsRemainDraft": true,
+    "originalPoemTextAndBlockIdsHashVerified": true,
+    "annotationEditHistoryPresent": true,
+    "sectionAuditHistoryPresent": true,
+    "productionTouched": false
+  },
+  "sections": [
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:88039",
+      "path": "shahname/12rokh/sh17",
+      "order": 294,
+      "title": "بخش ۱۷ - پیغام افراسیاب به پیران: سوگند کشتن کیخسرو، فرمان کشتار گودرز و زاری نهانی پیران",
+      "couplets": 69,
+      "draftAnnotations": 69,
+      "nonemptyMeanings": 69,
+      "glossaryTerms": 16,
+      "noteCount": 4,
+      "flags": [],
+      "status": "draft",
+      "editorialAuditEntries": 1,
+      "sourceTextSha256": "9cdc4470c3723481254cc09f6cc74760ef4c304b4b6e7c9dee8945c6f2f46207",
+      "qualityCheck": {
+        "checkedAt": "2026-12-05T23:37:38.512Z",
+        "notesCount": 4,
+        "coupletCount": 69,
+        "allVersesCovered": true,
+        "humanReviewCount": 0,
+        "glossaryWordCount": 16,
+        "sourceTextCompared": true,
+        "reviewedDraftContent": true,
+        "reviewedGlossaryNotes": true,
+        "verifiedNonemptyDrafts": true,
+        "reviewedNarrativeSummary": true
+      }
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:88040",
+      "path": "shahname/12rokh/sh18",
+      "order": 295,
+      "title": "بخش ۱۸ - نبرد خونین گودرز و پیران، پیمان شبانهٔ رزم تن‌به‌تن و آرایش دوبارهٔ دو سپاه",
+      "couplets": 298,
+      "draftAnnotations": 298,
+      "nonemptyMeanings": 298,
+      "glossaryTerms": 44,
+      "noteCount": 12,
+      "flags": [
+        {
+          "blockId": "shahnameh-ganjoor-d275703c5b53:b:88040:235-236",
+          "verse": 118,
+          "reason": "مرجع کنش در «همی کرد بر بارگی دست راست» و نسبت آن با «به اسب اندر آمد» روشن نیست؛ ترجمه‌های آنلاینِ در دسترس آن را متفاوت و بدون شاهد لغوی/نسخه‌شناختی توضیح می‌دهند. برای رفع ابهامِ فاعل و نتیجهٔ کنش، بررسی متخصص لازم است."
+        }
+      ],
+      "status": "draft",
+      "editorialAuditEntries": 1,
+      "sourceTextSha256": "2f11d2bfa1ea8e798501a614cf02a82f342dec1ee3944aba42a4eb19d6636548",
+      "qualityCheck": {
+        "checkedAt": "2026-12-05T23:37:38.512Z",
+        "notesCount": 12,
+        "coupletCount": 298,
+        "allVersesCovered": true,
+        "humanReviewCount": 1,
+        "glossaryWordCount": 44,
+        "sourceTextCompared": true,
+        "reviewedDraftContent": true,
+        "reviewedGlossaryNotes": true,
+        "verifiedNonemptyDrafts": true,
+        "reviewedNarrativeSummary": true
+      }
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:88041",
+      "path": "shahname/12rokh/sh19",
+      "order": 296,
+      "title": "بخش ۱۹ - پیشنهاد پیران به گودرز برای نبرد تن‌به‌تن، یاد کین سیاوش و پذیرش جنگ بی‌سپاه",
+      "couplets": 28,
+      "draftAnnotations": 28,
+      "nonemptyMeanings": 28,
+      "glossaryTerms": 2,
+      "noteCount": 2,
+      "flags": [],
+      "status": "draft",
+      "editorialAuditEntries": 1,
+      "sourceTextSha256": "c57ae446c4406601c0978e8bb0f7933deec873746dbfec9e736c5703d3b75993",
+      "qualityCheck": {
+        "checkedAt": "2026-12-05T23:37:38.512Z",
+        "notesCount": 2,
+        "coupletCount": 28,
+        "allVersesCovered": true,
+        "humanReviewCount": 0,
+        "glossaryWordCount": 2,
+        "sourceTextCompared": true,
+        "reviewedDraftContent": true,
+        "reviewedGlossaryNotes": true,
+        "verifiedNonemptyDrafts": true,
+        "reviewedNarrativeSummary": true
+      }
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:88042",
+      "path": "shahname/12rokh/sh20",
+      "order": 297,
+      "title": "بخش ۲۰ - گزینش ده سوار ایران و توران، جفت شدن رزم‌خواهان، سوگند کین و آغاز کارزار خونین",
+      "couplets": 39,
+      "draftAnnotations": 39,
+      "nonemptyMeanings": 39,
+      "glossaryTerms": 59,
+      "noteCount": 16,
+      "flags": [
+        {
+          "blockId": "shahnameh-ganjoor-d275703c5b53:b:88042:47-48",
+          "verse": 24,
+          "reason": "خوانش «تا زنده» در متن‌های بررسی‌شده ثبت است؛ احتمال پیوسته‌خواندن «تازنده» از نظر نحوی مطرح شده، اما شاهد نسخه‌بدل معتبر برای این ضبط در دست نیست. تعیین ضبط و نحو نیازمند بررسی متخصص است."
+        }
+      ],
+      "status": "draft",
+      "editorialAuditEntries": 1,
+      "sourceTextSha256": "fe7ad270c8179dc51c9c1a734bc1a39ab1c613d9db2d86821a6a1c45b47db10f",
+      "qualityCheck": {
+        "checkedAt": "2026-12-05T23:37:38.512Z",
+        "notesCount": 16,
+        "coupletCount": 39,
+        "allVersesCovered": true,
+        "humanReviewCount": 1,
+        "glossaryWordCount": 59,
+        "sourceTextCompared": true,
+        "reviewedDraftContent": true,
+        "reviewedGlossaryNotes": true,
+        "verifiedNonemptyDrafts": true,
+        "reviewedNarrativeSummary": true
+      }
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:88043",
+      "path": "shahname/12rokh/sh21",
+      "order": 298,
+      "title": "بخش ۲۱ - نبرد فریبرز با کلباد ویسه: ناکامی تیر، دو نیم کردن تن و بستن او بر باره",
+      "couplets": 8,
+      "draftAnnotations": 8,
+      "nonemptyMeanings": 8,
+      "glossaryTerms": 13,
+      "noteCount": 3,
+      "flags": [],
+      "status": "draft",
+      "editorialAuditEntries": 1,
+      "sourceTextSha256": "d4d91d697e87307f4bfc33d6af651e300b792878f5af86fa368c7066b31267a5",
+      "qualityCheck": {
+        "checkedAt": "2026-12-05T23:37:38.512Z",
+        "notesCount": 3,
+        "coupletCount": 8,
+        "allVersesCovered": true,
+        "humanReviewCount": 0,
+        "glossaryWordCount": 13,
+        "sourceTextCompared": true,
+        "reviewedDraftContent": true,
+        "reviewedGlossaryNotes": true,
+        "verifiedNonemptyDrafts": true,
+        "reviewedNarrativeSummary": true
+      }
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:88044",
+      "path": "shahname/12rokh/sh22",
+      "order": 299,
+      "title": "بخش ۲۲ - نبرد گیو با گروی زره: فروکوفتن، دست‌بستن و بردن او زنده به پیش خسرو",
+      "couplets": 15,
+      "draftAnnotations": 15,
+      "nonemptyMeanings": 15,
+      "glossaryTerms": 21,
+      "noteCount": 3,
+      "flags": [],
+      "status": "draft",
+      "editorialAuditEntries": 1,
+      "sourceTextSha256": "3761e6516b42ffbcc14f69911afc037d995cd76669b1efdf2ad67ca2c44c0830",
+      "qualityCheck": {
+        "checkedAt": "2026-12-05T23:37:38.512Z",
+        "notesCount": 3,
+        "coupletCount": 15,
+        "allVersesCovered": true,
+        "humanReviewCount": 0,
+        "glossaryWordCount": 21,
+        "sourceTextCompared": true,
+        "reviewedDraftContent": true,
+        "reviewedGlossaryNotes": true,
+        "verifiedNonemptyDrafts": true,
+        "reviewedNarrativeSummary": true
+      }
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:88045",
+      "path": "shahname/12rokh/sh23",
+      "order": 300,
+      "title": "بخش ۲۳ - هماوردی گرازه و سیامک تورانی، کشتن سیامک و بازگشت پیروزمند با درفش",
+      "couplets": 12,
+      "draftAnnotations": 12,
+      "nonemptyMeanings": 12,
+      "glossaryTerms": 14,
+      "noteCount": 2,
+      "flags": [],
+      "status": "draft",
+      "editorialAuditEntries": 1,
+      "sourceTextSha256": "9e0aeded5268b96993e3fc809d63c2a871373d4068aedf351d2a442c77d5adb8",
+      "qualityCheck": {
+        "checkedAt": "2026-12-05T23:37:38.512Z",
+        "notesCount": 2,
+        "coupletCount": 12,
+        "allVersesCovered": true,
+        "humanReviewCount": 0,
+        "glossaryWordCount": 14,
+        "sourceTextCompared": true,
+        "reviewedDraftContent": true,
+        "reviewedGlossaryNotes": true,
+        "verifiedNonemptyDrafts": true,
+        "reviewedNarrativeSummary": true
+      }
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:88046",
+      "path": "shahname/12rokh/sh24",
+      "order": 301,
+      "title": "بخش ۲۴ - نبرد چهارم: کشتن زنگله به تیر فروهل، بریدن سر و افراشتن درفش پیروزی",
+      "couplets": 13,
+      "draftAnnotations": 13,
+      "nonemptyMeanings": 13,
+      "glossaryTerms": 17,
+      "noteCount": 2,
+      "flags": [],
+      "status": "draft",
+      "editorialAuditEntries": 1,
+      "sourceTextSha256": "0a0d330b51af3dea0bb710558aeecc153c599bfd92265d49212036372da33424",
+      "qualityCheck": {
+        "checkedAt": "2026-12-05T23:37:38.512Z",
+        "notesCount": 2,
+        "coupletCount": 13,
+        "allVersesCovered": true,
+        "humanReviewCount": 0,
+        "glossaryWordCount": 17,
+        "sourceTextCompared": true,
+        "reviewedDraftContent": true,
+        "reviewedGlossaryNotes": true,
+        "verifiedNonemptyDrafts": true,
+        "reviewedNarrativeSummary": true
+      }
+    }
+  ],
+  "unresolvedFlags": [
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:88040",
+      "path": "shahname/12rokh/sh18",
+      "blockId": "shahnameh-ganjoor-d275703c5b53:b:88040:235-236",
+      "verse": 118,
+      "reason": "مرجع کنش در «همی کرد بر بارگی دست راست» و نسبت آن با «به اسب اندر آمد» روشن نیست؛ ترجمه‌های آنلاینِ در دسترس آن را متفاوت و بدون شاهد لغوی/نسخه‌شناختی توضیح می‌دهند. برای رفع ابهامِ فاعل و نتیجهٔ کنش، بررسی متخصص لازم است."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:88042",
+      "path": "shahname/12rokh/sh20",
+      "blockId": "shahnameh-ganjoor-d275703c5b53:b:88042:47-48",
+      "verse": 24,
+      "reason": "خوانش «تا زنده» در متن‌های بررسی‌شده ثبت است؛ احتمال پیوسته‌خواندن «تازنده» از نظر نحوی مطرح شده، اما شاهد نسخه‌بدل معتبر برای این ضبط در دست نیست. تعیین ضبط و نحو نیازمند بررسی متخصص است."
+    }
+  ]
+}

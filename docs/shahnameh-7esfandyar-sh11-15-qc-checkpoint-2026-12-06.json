@@ -1,0 +1,345 @@
+{
+  "scope": "7esfandyar sh11–sh15",
+  "target": {
+    "db": "qafaseh",
+    "host": "127.0.0.1",
+    "port": 5432,
+    "ro": "on"
+  },
+  "checkedAt": "2026-12-06T00:16:36.583Z",
+  "sections": [
+    {
+      "path": "shahname/7esfandyar/sh11",
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1570",
+      "globalOrder": 427,
+      "couplets": 40,
+      "meanings": 40,
+      "emptyMeanings": 0,
+      "initialFlagCount": 3,
+      "unresolvedFlags": [
+        {
+          "verse": 5,
+          "annotationId": "b210b3f2-e640-4771-b209-429cce5bd79c",
+          "reviewNote": "تنبل: تن و پیکر؛ بیت مبالغه‌آمیز و ضبطش نیازمند بررسی است."
+        },
+        {
+          "verse": 16,
+          "annotationId": "7ded50ed-6253-49af-8b8d-84f8063ee64e",
+          "reviewNote": "«ساختن برچیند» ضبط فشرده؛ یعنی از تدارک و آرایششان آگاه شو."
+        },
+        {
+          "verse": 30,
+          "annotationId": "541ed877-2773-4a7f-a52b-74fa4366bd6b",
+          "reviewNote": "مصراع دوم در نسخه‌های چاپی محل اختلاف دانسته شده؛ نیازمند مقابله است."
+        }
+      ],
+      "changedAnnotationsWithHistory": 0,
+      "uniqueFlagsCleared": 0,
+      "poemTextSha256": "8a0b312386ae3556a75f79ab35b7f711736be83ee20b9e48ebc036d41e7ba42f",
+      "status": "draft",
+      "qualityCheck": {
+        "status": "passed_with_review_flags",
+        "checkedAt": "2026-12-06T00:14:38.724Z",
+        "allVersesCovered": true,
+        "expectedCouplets": 40,
+        "humanReviewCount": 3,
+        "providedMeanings": 40,
+        "sourceTextChanged": false,
+        "sourceTextCompared": true,
+        "reviewedDraftContent": true,
+        "exactBlockIdsVerified": true,
+        "reviewedGlossaryNotes": true,
+        "verifiedNonemptyDrafts": true,
+        "reviewedNarrativeSummary": true
+      }
+    },
+    {
+      "path": "shahname/7esfandyar/sh12",
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1571",
+      "globalOrder": 428,
+      "couplets": 53,
+      "meanings": 53,
+      "emptyMeanings": 0,
+      "initialFlagCount": 5,
+      "unresolvedFlags": [
+        {
+          "verse": 2,
+          "annotationId": "c6a71145-9e98-44b1-a693-62f113aca845",
+          "reviewNote": "بستگان: اسیران و خواهران؛ «باد جستن» کنایه از گشایش و راه یافتن هوا/آزادی است، ضبط نیازمند بررسی."
+        },
+        {
+          "verse": 14,
+          "annotationId": "1b2ce8f1-8e8b-4944-ab7f-aab7aef2a711",
+          "reviewNote": "آزادگان: زنان خاندان شاهی/بانوان دربار؛ واژه در این سیاق نیازمند مقابله."
+        },
+        {
+          "verse": 46,
+          "annotationId": "16e8e1be-979d-440f-8f18-06ab05f80d39",
+          "reviewNote": "پاک‌رای انجمن: احتمالاً جمعِ سپاه ایرانی/پشوتن؛ مرجع نیازمند بررسی."
+        },
+        {
+          "verse": 47,
+          "annotationId": "af62d49a-f87a-461a-a055-5aef943baff0",
+          "reviewNote": "غو دیده: فریاد و بانگِ اعلام؛ «کانوشه» در نسخه دشوار و نیازمند مقابله."
+        },
+        {
+          "verse": 50,
+          "annotationId": "c65221ec-2abd-4b06-a53e-74c4d4da34d8",
+          "reviewNote": "در این بیت ظاهراً سرِ بریدهٔ ارجاسپ باید از بارو به سوی سپاه افکنده شود؛ جایگاه دقیق دیدگاه نیازمند بازبینی."
+        }
+      ],
+      "changedAnnotationsWithHistory": 0,
+      "uniqueFlagsCleared": 0,
+      "poemTextSha256": "34fae8180ed342c818343ba9baef06883c16da4f6c60a52592285f44758f4add",
+      "status": "draft",
+      "qualityCheck": {
+        "status": "passed_with_review_flags",
+        "checkedAt": "2026-12-06T00:14:38.724Z",
+        "allVersesCovered": true,
+        "expectedCouplets": 53,
+        "humanReviewCount": 5,
+        "providedMeanings": 53,
+        "sourceTextChanged": false,
+        "sourceTextCompared": true,
+        "reviewedDraftContent": true,
+        "exactBlockIdsVerified": true,
+        "reviewedGlossaryNotes": true,
+        "verifiedNonemptyDrafts": true,
+        "reviewedNarrativeSummary": true
+      }
+    },
+    {
+      "path": "shahname/7esfandyar/sh13",
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1572",
+      "globalOrder": 429,
+      "couplets": 68,
+      "meanings": 68,
+      "emptyMeanings": 0,
+      "initialFlagCount": 45,
+      "unresolvedFlags": [
+        {
+          "verse": 6,
+          "annotationId": "be033504-c549-48d4-b1f2-8dc7a81224d0",
+          "reviewNote": "این بیت به‌دلیل واژه/ضبط دشوار، تصویر حماسی، یا خشونت روایی نیازمند بازبینی انسانی است."
+        },
+        {
+          "verse": 10,
+          "annotationId": "68e99ed8-c457-4828-ba35-7f975f0d1418",
+          "reviewNote": "این بیت به‌دلیل واژه/ضبط دشوار، تصویر حماسی، یا خشونت روایی نیازمند بازبینی انسانی است."
+        },
+        {
+          "verse": 11,
+          "annotationId": "303decb7-69eb-4596-b115-f94ce814ee36",
+          "reviewNote": "این بیت به‌دلیل واژه/ضبط دشوار، تصویر حماسی، یا خشونت روایی نیازمند بازبینی انسانی است."
+        },
+        {
+          "verse": 15,
+          "annotationId": "cb626371-4f95-4385-9403-9da0d6118fc8",
+          "reviewNote": "این بیت به‌دلیل واژه/ضبط دشوار، تصویر حماسی، یا خشونت روایی نیازمند بازبینی انسانی است."
+        },
+        {
+          "verse": 24,
+          "annotationId": "4c721a0b-a7a1-4cc2-af16-5f352d9ae56f",
+          "reviewNote": "این بیت به‌دلیل واژه/ضبط دشوار، تصویر حماسی، یا خشونت روایی نیازمند بازبینی انسانی است."
+        },
+        {
+          "verse": 33,
+          "annotationId": "a0209381-8be2-4c3f-a97f-37cbf02a45d7",
+          "reviewNote": "این بیت به‌دلیل واژه/ضبط دشوار، تصویر حماسی، یا خشونت روایی نیازمند بازبینی انسانی است."
+        },
+        {
+          "verse": 35,
+          "annotationId": "43a388dc-2c50-4e4b-a73d-7c2d32510948",
+          "reviewNote": "این بیت به‌دلیل واژه/ضبط دشوار، تصویر حماسی، یا خشونت روایی نیازمند بازبینی انسانی است."
+        },
+        {
+          "verse": 36,
+          "annotationId": "e572a057-8cad-4944-8f34-e665d9761d3c",
+          "reviewNote": "این بیت به‌دلیل واژه/ضبط دشوار، تصویر حماسی، یا خشونت روایی نیازمند بازبینی انسانی است."
+        },
+        {
+          "verse": 37,
+          "annotationId": "34eacda7-1104-467a-8604-3bceb7a83eb8",
+          "reviewNote": "این بیت به‌دلیل واژه/ضبط دشوار، تصویر حماسی، یا خشونت روایی نیازمند بازبینی انسانی است."
+        },
+        {
+          "verse": 49,
+          "annotationId": "9ba1a8da-ffdf-4b11-b8f6-3aafae01cebf",
+          "reviewNote": "این بیت به‌دلیل واژه/ضبط دشوار، تصویر حماسی، یا خشونت روایی نیازمند بازبینی انسانی است."
+        },
+        {
+          "verse": 51,
+          "annotationId": "fa07680d-5592-4e82-9b74-b7e175fdc3d7",
+          "reviewNote": "این بیت به‌دلیل واژه/ضبط دشوار، تصویر حماسی، یا خشونت روایی نیازمند بازبینی انسانی است."
+        },
+        {
+          "verse": 61,
+          "annotationId": "474eedb3-d1d3-4eb0-b51a-d78d302e89b1",
+          "reviewNote": "این بیت به‌دلیل واژه/ضبط دشوار، تصویر حماسی، یا خشونت روایی نیازمند بازبینی انسانی است."
+        }
+      ],
+      "changedAnnotationsWithHistory": 33,
+      "uniqueFlagsCleared": 33,
+      "poemTextSha256": "d5632136d0645f58ca06d3d93a4728c110c631e185960a19a37b10fde5e182a6",
+      "status": "draft",
+      "qualityCheck": {
+        "status": "passed_with_review_flags",
+        "checkedAt": "2026-12-06T00:14:38.724Z",
+        "allVersesCovered": true,
+        "expectedCouplets": 68,
+        "humanReviewCount": 12,
+        "providedMeanings": 68,
+        "sourceTextChanged": false,
+        "sourceTextCompared": true,
+        "reviewedDraftContent": true,
+        "exactBlockIdsVerified": true,
+        "reviewedGlossaryNotes": true,
+        "verifiedNonemptyDrafts": true,
+        "reviewedNarrativeSummary": true
+      }
+    },
+    {
+      "path": "shahname/7esfandyar/sh14",
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1573",
+      "globalOrder": 430,
+      "couplets": 41,
+      "meanings": 41,
+      "emptyMeanings": 0,
+      "initialFlagCount": 4,
+      "unresolvedFlags": [
+        {
+          "verse": 19,
+          "annotationId": "4b183516-78c2-45fd-b2c7-dfc676f58dd7",
+          "reviewNote": "«آتش مرد بدکامه» ترکیبی مبهم است؛ ممکن است اشاره به دشمنی/فتنهٔ بدخواه باشد یا شخصی که نامش در بیت نیامده. بازبینی لازم."
+        },
+        {
+          "verse": 35,
+          "annotationId": "f89b3411-26f3-4f38-8ce7-158f7e999ade",
+          "reviewNote": "نیا: لهراسپ؛ ضبط مصراع دوم مبهم و نیازمند مقابله است."
+        },
+        {
+          "verse": 41,
+          "annotationId": "777a539e-2d96-4daa-8393-db8b1ee43e40",
+          "reviewNote": "تهمتن: پهلوان تنومند؛ مرجع آن در این بیت/پیوند بند پایانی نیازمند بررسی است."
+        }
+      ],
+      "changedAnnotationsWithHistory": 1,
+      "uniqueFlagsCleared": 1,
+      "poemTextSha256": "cad6d73353eb42cd9ad871b0fbd1fa27befe0f9f6f448f44c59809d15cba2711",
+      "status": "draft",
+      "qualityCheck": {
+        "status": "passed_with_review_flags",
+        "checkedAt": "2026-12-06T00:14:38.724Z",
+        "allVersesCovered": true,
+        "expectedCouplets": 41,
+        "humanReviewCount": 3,
+        "providedMeanings": 41,
+        "sourceTextChanged": false,
+        "sourceTextCompared": true,
+        "reviewedDraftContent": true,
+        "exactBlockIdsVerified": true,
+        "reviewedGlossaryNotes": true,
+        "verifiedNonemptyDrafts": true,
+        "reviewedNarrativeSummary": true
+      }
+    },
+    {
+      "path": "shahname/7esfandyar/sh15",
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1574",
+      "globalOrder": 431,
+      "couplets": 59,
+      "meanings": 59,
+      "emptyMeanings": 0,
+      "initialFlagCount": 51,
+      "unresolvedFlags": [
+        {
+          "verse": 4,
+          "annotationId": "87507718-5fd6-4ef5-99a1-3307d1b16a1b",
+          "reviewNote": "واژه یا ضبط این بیت نیازمند بازبینی با نسخه/شرح معتبر است."
+        },
+        {
+          "verse": 6,
+          "annotationId": "cffbd223-1926-4a6d-80e3-26a7a931d094",
+          "reviewNote": "واژه یا ضبط این بیت نیازمند بازبینی با نسخه/شرح معتبر است."
+        },
+        {
+          "verse": 11,
+          "annotationId": "7666676a-7b58-499b-b4a3-a292684453a0",
+          "reviewNote": "واژه یا ضبط این بیت نیازمند بازبینی با نسخه/شرح معتبر است."
+        },
+        {
+          "verse": 13,
+          "annotationId": "f29d3a0e-ac5f-47ea-8b8a-b7c186e755bd",
+          "reviewNote": "واژه یا ضبط این بیت نیازمند بازبینی با نسخه/شرح معتبر است."
+        },
+        {
+          "verse": 14,
+          "annotationId": "5190fb08-fd71-4332-b704-42bb4264d84e",
+          "reviewNote": "واژه یا ضبط این بیت نیازمند بازبینی با نسخه/شرح معتبر است."
+        },
+        {
+          "verse": 15,
+          "annotationId": "f3b44e4f-ebad-4f7f-9371-e91f97957c05",
+          "reviewNote": "واژه یا ضبط این بیت نیازمند بازبینی با نسخه/شرح معتبر است."
+        },
+        {
+          "verse": 19,
+          "annotationId": "aba8c972-b2a8-4c8d-b6c9-4ce51276ee5d",
+          "reviewNote": "واژه یا ضبط این بیت نیازمند بازبینی با نسخه/شرح معتبر است."
+        },
+        {
+          "verse": 43,
+          "annotationId": "4bf0cbdc-0710-4991-89e7-59eb33186930",
+          "reviewNote": "واژه یا ضبط این بیت نیازمند بازبینی با نسخه/شرح معتبر است."
+        },
+        {
+          "verse": 52,
+          "annotationId": "49278dd6-ae29-4093-b5f0-adeb2768b17a",
+          "reviewNote": "واژه یا ضبط این بیت نیازمند بازبینی با نسخه/شرح معتبر است."
+        },
+        {
+          "verse": 56,
+          "annotationId": "10a33c73-b9d2-487e-a20c-93847ee12c48",
+          "reviewNote": "واژه یا ضبط این بیت نیازمند بازبینی با نسخه/شرح معتبر است."
+        }
+      ],
+      "changedAnnotationsWithHistory": 41,
+      "uniqueFlagsCleared": 41,
+      "poemTextSha256": "4a0c4ca18a16bbafdb664efe7c287feefd7d57bcf8b3fd5576c009983ca6f277",
+      "status": "draft",
+      "qualityCheck": {
+        "status": "passed_with_review_flags",
+        "checkedAt": "2026-12-06T00:14:38.724Z",
+        "allVersesCovered": true,
+        "expectedCouplets": 59,
+        "humanReviewCount": 10,
+        "providedMeanings": 59,
+        "sourceTextChanged": false,
+        "sourceTextCompared": true,
+        "reviewedDraftContent": true,
+        "exactBlockIdsVerified": true,
+        "reviewedGlossaryNotes": true,
+        "verifiedNonemptyDrafts": true,
+        "reviewedNarrativeSummary": true
+      }
+    }
+  ],
+  "totalSections": 5,
+  "totalCouplets": 261,
+  "totalMeanings": 261,
+  "emptyMeanings": 0,
+  "initialFlagCount": 108,
+  "unresolvedFlagCount": 33,
+  "uniqueFlagsCleared": 75,
+  "changedAnnotationsWithHistory": 75,
+  "status": "draft",
+  "poemTextChanged": false,
+  "productionTouched": false,
+  "sourceTextComparison": {
+    "source": "local Ganjoor JSON",
+    "sectionsCompared": 5,
+    "sectionsMatching": 5,
+    "coupletsCompared": 261,
+    "mismatches": 0
+  }
+}

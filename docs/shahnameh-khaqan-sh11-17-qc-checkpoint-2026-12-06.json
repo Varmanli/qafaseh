@@ -1,0 +1,66 @@
+{
+  "mission": "ممیزی مستقل محتوای شاهنامه",
+  "scope": {
+    "story": "Khaghan",
+    "sections": [
+      "shahname/khaghan/sh11",
+      "shahname/khaghan/sh12",
+      "shahname/khaghan/sh13",
+      "shahname/khaghan/sh14",
+      "shahname/khaghan/sh15",
+      "shahname/khaghan/sh16",
+      "shahname/khaghan/sh17"
+    ],
+    "orders": [253, 259],
+    "couplets": 593
+  },
+  "completedAt": "2026-12-06T02:50:26+03:30",
+  "database": {
+    "name": "qafaseh",
+    "host": "127.0.0.1",
+    "port": 5432,
+    "writeIsolation": "SERIALIZABLE",
+    "status": "local Draft only",
+    "productionTouched": false
+  },
+  "review": {
+    "allCoupletsRead": true,
+    "allMeaningsReviewed": true,
+    "allGlossaryReviewed": true,
+    "allNotesSourcesAndFlagsReviewed": true,
+    "allSummariesAndNarrativesReviewed": true,
+    "sourceTextCompared": true,
+    "sourceTextEdited": false,
+    "allStatusesRemainDraft": true,
+    "humanReviewRemaining": 3
+  },
+  "sections": [
+    {"order":253,"path":"shahname/khaghan/sh11","couplets":57,"drafts":57,"unique":57,"empty":0,"glossaryTerms":21,"notes":3,"flags":1,"sourceTextSha256":"079be36cabbacb014fe9e3f34c7c5c42fc0f6343fe7e9e4c565d2c2979146024","qc":"pass"},
+    {"order":254,"path":"shahname/khaghan/sh12","couplets":27,"drafts":27,"unique":27,"empty":0,"glossaryTerms":43,"notes":8,"flags":0,"sourceTextSha256":"8c26cbc1349d6f0704e6eff795fb3a0c2d0c4bfe2a6c145b349d403ff914f0de","qc":"pass"},
+    {"order":255,"path":"shahname/khaghan/sh13","couplets":44,"drafts":44,"unique":44,"empty":0,"glossaryTerms":47,"notes":6,"flags":0,"sourceTextSha256":"30bfc41479b1b922169c7a9e95d63ff35b475487a181477dc77bf8602c681804","qc":"pass"},
+    {"order":256,"path":"shahname/khaghan/sh14","couplets":247,"drafts":247,"unique":247,"empty":0,"glossaryTerms":129,"notes":19,"flags":2,"sourceTextSha256":"a00498dfd72a81694ee4bae06341e1557f33fc9894a9804120bd4652cc513322","qc":"pass"},
+    {"order":257,"path":"shahname/khaghan/sh15","couplets":131,"drafts":131,"unique":131,"empty":0,"glossaryTerms":36,"notes":8,"flags":0,"sourceTextSha256":"d5580b9a168d579703aad2e54692f0761c3ef407103faa4b8743dbc0904b1f4c","qc":"pass"},
+    {"order":258,"path":"shahname/khaghan/sh16","couplets":26,"drafts":26,"unique":26,"empty":0,"glossaryTerms":9,"notes":2,"flags":0,"sourceTextSha256":"997c72ae780c7b56f87928b76c867c3736a7f9af3fc4a6436eb801bfdf7057cc","qc":"pass"},
+    {"order":259,"path":"shahname/khaghan/sh17","couplets":61,"drafts":61,"unique":61,"empty":0,"glossaryTerms":23,"notes":5,"flags":0,"sourceTextSha256":"186a0cb9908aca4d370b1f6cb12f2a0c85839fe359fb6ae719c1a436654d4252","qc":"pass"}
+  ],
+  "changes": [
+    {"path":"shahname/khaghan/sh14","verse":53,"field":"meaning_draft.body","change":"Corrected the contextual sense of بگرد as around/roundabout, not dust; left original couplet unchanged.","reason":"The second hemistich says the army came around the fallen rampart; the earlier meaning inserted گردوغبار.","sources":["https://ganjoor.net/ferdousi/shahname/khaghan/sh14","https://fa.wikisource.org/wiki/شاهنامه/داستان_خاقان_چین_۴"]},
+    {"path":"shahname/khaghan/sh14","verse":209,"field":"meaning_draft.body+metadata","change":"Restricted meaning to the extant reading and made uncertainty explicit; removed unsupported claim that a verified Khaleghi-Motlagh variant says half the kingdom. Kept flag.","reason":"Ganjoor and Wikisource both show the same couplet; neither proves the asserted alternate reading.","sources":["https://ganjoor.net/ferdousi/shahname/khaghan/sh14","https://fa.wikisource.org/wiki/شاهنامه/داستان_خاقان_چین_۴"]},
+    {"path":"shahname/khaghan/sh14","verse":115,"field":"meaning_draft.metadata","change":"Kept reading and flag; replaced certainty of an obvious printed typo with a documented unresolved possibility.","reason":"The two checked online transcriptions both show زرم; no critical-edition collation was available to substantiate emendation to رزم.","sources":["https://ganjoor.net/ferdousi/shahname/khaghan/sh14","https://fa.wikisource.org/wiki/شاهنامه/داستان_خاقان_چین_۴"]}
+  ],
+  "humanReviewQueue": [
+    {"path":"shahname/khaghan/sh11","verse":35,"blockId":"shahnameh-ganjoor-d275703c5b53:b:88004:69-70","note":"مرد سند: ضبط گنجور؛ معنای دقیق/احتمال مرد بند یا اشارهٔ جغرافیایی نیازمند مقابله با تصحیح معتبر است."},
+    {"path":"shahname/khaghan/sh14","verse":115,"blockId":"shahnameh-ganjoor-d275703c5b53:b:88007:229-230","note":"زرم در متن‌های برخط بررسی‌شده است؛ احتمال رزم از بافت هست، اما تصحیح قطعی بدون مقابله با نسخه یا چاپ معتبر ممکن نیست."},
+    {"path":"shahname/khaghan/sh14","verse":209,"blockId":"shahnameh-ganjoor-d275703c5b53:b:88007:417-418","note":"نه برگیرم از رنج یک رنج بیش در گنجور و ویکی‌نبشته یکسان است؛ ارتباط با بیت بعد مبهم و نیازمند مقابله با تصحیح انتقادی است."}
+  ],
+  "transactionAndQc": {
+    "snapshotOptimisticChecksPassed": true,
+    "annotationHistoryWritten": 3,
+    "sectionAuditHistoryWritten": 7,
+    "allOriginalTextHashesStable": true,
+    "allMeaningDraftsPresentNonemptyUnique": true,
+    "metadataShapeValid": true,
+    "sectionSummaryNarrativePresent": true,
+    "verifiedAfterCommitInReadOnlyRepeatableRead": true
+  }
+}

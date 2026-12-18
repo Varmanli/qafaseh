@@ -1,0 +1,193 @@
+{
+  "mission": "ممیزی محتوای شاهنامه",
+  "date": "2026-12-06",
+  "database": "qafaseh@127.0.0.1:5432",
+  "editionId": "shahnameh-ganjoor-d275703c5b53",
+  "scope": {
+    "globalOrders": [
+      196,
+      197,
+      198
+    ],
+    "paths": [
+      "shahname/kkhosro/sh1",
+      "shahname/kkhosro/sh2",
+      "shahname/kkhosro/sh3"
+    ],
+    "sections": 3,
+    "couplets": 379
+  },
+  "audit": {
+    "sourceTextCompared": "Ganjoor kkhosro/sh1–sh3",
+    "coupletsRead": 379,
+    "meaningGlossaryNotesRead": 379,
+    "narrativeAndSummaryReviewed": true,
+    "originalPoemTextChanged": false,
+    "allSectionsRemainDraft": true
+  },
+  "changes": [
+    {
+      "path": "shahname/kkhosro/sh1",
+      "verse": 38,
+      "reason": "عبارت «ز پهلو به پهلو» به معنی از هر سو/ناحیه است، نه آمدن دوشادوش از شهر و پایتخت؛ تعبیر با شاهد دهخدا اصلاح شد.",
+      "history": true
+    },
+    {
+      "path": "shahname/kkhosro/sh3",
+      "verses": [
+        2,
+        42,
+        45,
+        50,
+        60,
+        115,
+        118,
+        124,
+        142,
+        167,
+        181,
+        200,
+        240
+      ],
+      "reasons": [
+        "افزودهٔ دبیران و شهر از معنی بیت ۲ حذف شد.",
+        "یادداشت مأموریت پلاشان از تعمیم بی‌شاهد به رخداد همین داستان محدود شد.",
+        "نسبت بیژن به رستم حذف شد؛ او پسر گیو و نوهٔ گودرز است.",
+        "زنار در این بافت به کمربند/نوار میان محدود شد.",
+        "معنی بیت دلیری رویارویی با تژاو را روشن و موجز کرد.",
+        "اختلاف «باژ/باد» مستند شد؛ معنی موقت و پرچم انسانی برای مقابله باقی ماند.",
+        "آوردن سر به بارگاه به تسلیم و فرمان‌پذیری معنا شد، نه آوردن سر بریده.",
+        "«شست» به معنی انگشت بزرگ دست اصلاح شد؛ شاهد مستقیم دهخدا پیوست شد.",
+        "ادعای آیین تاریخی قطعی حذف؛ معنی به نشانهٔ حرکت سپاه در این صحنه محدود شد.",
+        "«پرستارفش» با شاهد دهخدا (فش=پسوند تشبیه) به پرستارمانند تصحیح شد؛ نسخه‌بدل‌های نامستند حذف شدند.",
+        "یادداشت ارزشی بی‌شاهد حذف شد.",
+        "همسان‌گرفتن بغداد با بابل/تیسفون حذف شد.",
+        "مرجع «فرود سیاوش» روشن شد: فرود، پسر سیاوش."
+      ],
+      "history": true
+    }
+  ],
+  "sectionNarrativeSummary": {
+    "path": "shahname/kkhosro/sh3",
+    "summary": "پنج پیمان به شش پیمان اصلاح شد.",
+    "narrative": "پنج هدیه به شش هدیه اصلاح شد.",
+    "history": true
+  },
+  "reviewQueue": {
+    "initialVerseFlags": 0,
+    "remainingVerseFlags": 1,
+    "remainingSectionFlags": 1,
+    "remaining": [
+      {
+        "path": "shahname/kkhosro/sh3",
+        "verse": 115,
+        "reason": "خالقی‌مطلق جلد سوم ص ۲۹ «باد» دارد، متن گنجور «باژ»؛ اختلاف بر خوانش اثر می‌گذارد."
+      },
+      {
+        "path": "shahname/kkhosro/sh3",
+        "level": "section",
+        "reason": "پرچم بخش به‌سبب اختلاف نسخه‌ای بیت ۱۱۵."
+      }
+    ],
+    "ledgerBefore": 7559,
+    "ledgerAfter": 7561,
+    "source": "live qafaseh@127.0.0.1:5432"
+  },
+  "qc": {
+    "sections": [
+      {
+        "path": "shahname/kkhosro/sh1",
+        "globalOrder": 196,
+        "couplets": 58,
+        "draftMeanings": 58,
+        "empty": 0,
+        "published": 0,
+        "verseFlags": 0,
+        "sectionFlag": false,
+        "summary": true,
+        "narrative": true,
+        "glossaryTerms": 16,
+        "notes": 5
+      },
+      {
+        "path": "shahname/kkhosro/sh2",
+        "globalOrder": 197,
+        "couplets": 81,
+        "draftMeanings": 81,
+        "empty": 0,
+        "published": 0,
+        "verseFlags": 0,
+        "sectionFlag": false,
+        "summary": true,
+        "narrative": true,
+        "glossaryTerms": 16,
+        "notes": 5
+      },
+      {
+        "path": "shahname/kkhosro/sh3",
+        "globalOrder": 198,
+        "couplets": 240,
+        "draftMeanings": 240,
+        "empty": 0,
+        "published": 0,
+        "verseFlags": 1,
+        "sectionFlag": true,
+        "summary": true,
+        "narrative": true,
+        "glossaryTerms": 72,
+        "notes": 8
+      }
+    ],
+    "aggregate": {
+      "couplets": 379,
+      "distinctCoupletIds": 379,
+      "meaningDrafts": 379,
+      "distinctAnnotatedBlocks": 379,
+      "missingOrEmpty": 0,
+      "published": 0,
+      "sectionStatuses": "all draft",
+      "annotationHistoryRecords": 14,
+      "originalPoemTextChanged": false
+    },
+    "originalTextSha256": "8f2200d97fe1048ca1e50a2ae03f3783cd448d7f607eed4361471b65c92365cf"
+  },
+  "sources": [
+    {
+      "url": "https://ganjoor.net/ferdousi/shahname/kkhosro/sh1",
+      "title": "گنجور، کیخسرو، بخش ۱"
+    },
+    {
+      "url": "https://ganjoor.net/ferdousi/shahname/kkhosro/sh2",
+      "title": "گنجور، کیخسرو، بخش ۲"
+    },
+    {
+      "url": "https://ganjoor.net/ferdousi/shahname/kkhosro/sh3",
+      "title": "گنجور، کیخسرو، بخش ۳"
+    },
+    {
+      "url": "https://vajehyab.com/dehkhoda/%D9%BE%D9%87%D9%84%D9%88",
+      "title": "دهخدا، پهلو"
+    },
+    {
+      "url": "https://vajehyab.com/dehkhoda/%D9%81%D8%B4",
+      "title": "دهخدا، فش؛ «پرستارفش»"
+    },
+    {
+      "url": "https://vajehyab.com/dehkhoda/%D8%B4%D8%B3%D8%AA-4",
+      "title": "دهخدا، شست؛ انگشت بزرگ دست"
+    },
+    {
+      "url": "https://vajehyab.com/dehkhoda/%D9%85%D9%87%D8%B1%D9%87",
+      "title": "دهخدا، مهره در جام"
+    },
+    {
+      "url": "https://zozanage.com/download/pdf/shahnameh/khaleghi/Shahnameh-Khaleghi_Motlagh-jeld3-hiWord_ir.pdf#page=29",
+      "title": "خالقی‌مطلق، جلد سوم، ص ۲۹؛ بیت ۱۱۵"
+    },
+    {
+      "url": "https://iranlore.com/fa/lore/tazhav",
+      "title": "ایران‌نامه، تژاو"
+    }
+  ],
+  "note": "اصلاحات فقط در معنی و فرادادهٔ Draft بوده‌اند؛ شعر اصلی، Production و وضعیت انتشار دست‌نخورده است."
+}

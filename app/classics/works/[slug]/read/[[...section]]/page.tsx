@@ -19,6 +19,7 @@ import { ClassicalShell } from "@/components/classics/ClassicalShell";
 import { OriginalReader } from "@/components/classics/OriginalReader";
 import { OriginalContents } from "@/components/classics/OriginalContents";
 import { ReadingContentsDrawer } from "@/components/classics/ReadingContentsDrawer";
+import { ReaderCoverFullscreenButton } from "@/components/classics/ReaderCoverFullscreenButton";
 import { ReadingModeEntry } from "@/components/classics/reading-mode/ReadingModeEntry";
 import { getWorkBySlug } from "@/lib/classics/catalog";
 import { editionSection, editionSectionAvailability, sectionBlocks, sectionEditorialDraft, sectionHref, sectionMeaningDetails, sectionReaderContent } from "@/lib/classics/text/store";
@@ -28,15 +29,17 @@ import { canReadEditorialDraft, readingSections } from "@/lib/classics/text/read
 import "@/app/classics/homepage.css";
 import "@/app/classics/directory.css";
 import "@/app/classics/work-shell.css";
+import "yet-another-react-lightbox/styles.css";
 
 export const dynamic = "force-dynamic";
 // Text routes are deliberately absent from sitemaps until rights review is complete.
 export const metadata = { title: "مطالعهٔ متن اصلی | قفسه کهن", robots: { index: false, follow: false } };
 export default async function ReadPage({ params, searchParams }: {
-  params: Promise<{ slug: string; section?: string[] }>; searchParams: Promise<{ page?: string; preview?: string; draft?: string; reading?: string }>;
+  params: Promise<{ slug: string; section?: string[] }>; searchParams: Promise<{ page?: string; preview?: string; draft?: string; reading?: string; tab?: string }>;
 }) {
   const { slug, section } = await params;
   const query = await searchParams;
+  const narrativeTab = query.tab === "narrative" || query.reading === "narrative";
   const preview = typeof query.preview === "string" ? query.preview : undefined;
   const edition = await readingEdition(slug, preview);
   if (!edition) notFound();
@@ -57,23 +60,28 @@ export default async function ReadPage({ params, searchParams }: {
   const readingStorageKey = `classics-position:${readerUser?.id ?? "guest"}:${slug}`;
   const readerContent = current ? sectionReaderContent(current) : null;
   const editorialDraft = current && showEditorialDraft ? sectionEditorialDraft(current) : null;
+  const activeNarrative = editorialDraft?.narrative || readerContent?.narrative || "";
+  const linkedStorySlug = !activeNarrative && readerContent?.storySlug;
   const [meanings, characters, stories, focusSections] = await Promise.all([
     current ? sectionMeaningDetails(edition, current, showEditorialDraft) : Promise.resolve([]),
     slug === "shahnameh" ? readCharacters() : Promise.resolve([]),
-    slug === "shahnameh" ? readStories() : Promise.resolve([]),
+    slug === "shahnameh" && (canEdit || linkedStorySlug) ? readStories() : Promise.resolve([]),
     readingSections(edition, sections, slug, preview, query.draft),
   ]);
   const meaningMap = Object.fromEntries(meanings.map(item => [item.text_block_id, item]));
-  const activeNarrative = editorialDraft?.narrative || readerContent?.narrative || "";
   const activeSummary = editorialDraft?.summary || readerContent?.summary || "";
   const activeSources = editorialDraft?.sources ?? [];
-  const linkedStory = stories.find(story => story.slug === readerContent?.storySlug);
+  const linkedStory = stories.find(story => story.slug === linkedStorySlug);
   const relatedCharacters = characters.filter(character => readerContent?.characterIds.includes(character.id));
   const childSections = current ? sections.filter(section => section.parent_id === current.id) : [];
   const readable = sections.filter(s => s.has_text);
   const index = current ? readable.findIndex(s => s.id === current.id) : -1;
   const previous = index > 0 ? readable[index - 1] : undefined;
   const next = index >= 0 ? readable[index + 1] : undefined;
+  const adjacentHref = (sectionPath: string) => {
+    const href = sectionHref(slug, sectionPath, preview);
+    return narrativeTab ? `${href}${preview ? "&" : "?"}tab=narrative` : href;
+  };
   const textSearchHref = `/classics/works/${encodeURIComponent(slug)}/text-search${preview ? `?preview=${encodeURIComponent(preview)}` : ""}`;
   const readingModeEntry = <ReadingModeEntry slug={slug} edition={edition.id} title={workTitle} sections={focusSections} sectionId={current?.id}
       page={page} storageKey={`${readingStorageKey}:focus:${edition.id}${preview ? ":preview" : ""}${showEditorialDraft ? ":editorial" : ""}`} />;
@@ -103,18 +111,22 @@ export default async function ReadPage({ params, searchParams }: {
       {current && readerContent ? <>
         {readerContent.banner && <div className="reader-section-visual">
           <header className="reader-section-banner reader-section-cover">
-            <Image src={readerContent.banner} alt="" fill sizes="(max-width:800px) 95vw, 75vw" unoptimized />
-            {readerContent.bannerCaption ? <p className="reader-section-banner-caption">{readerContent.bannerCaption}</p> : null}
+            <figure className="reader-cover-art">
+              <Image src={readerContent.banner} alt="" fill sizes="(max-width:800px) 95vw, 75vw" unoptimized loading="eager" />
+              {readerContent.bannerCaption && <figcaption className="reader-section-banner-caption">{readerContent.bannerCaption}</figcaption>}
+            </figure>
+            <ReaderCoverFullscreenButton src={readerContent.banner} alt={readerContent.bannerCaption || current.title} />
             <div className="reader-cover-title">
-              <p>{workTitle}{slug === "shahnameh" ? " · فردوسی" : ""}</p>
-              <h1>{current.title}</h1>
+              <div className="reader-cover-heading">
+                <p>{workTitle}{slug === "shahnameh" ? " · فردوسی" : ""}</p>
+                <h1>{current.title}</h1>
+              </div>
               {readingModeEntry}
             </div>
-            <Link className="reader-cover-search" href={textSearchHref} aria-label="جست‌وجو در متن"><Search size={17} aria-hidden="true" /></Link>
             {contentsDrawer}
           </header>
         </div>}
-        <ReadingSectionTabs key={current.id} initialMode={query.reading === "narrative" ? "narrative" : undefined} text={<>
+        <ReadingSectionTabs key={current.id} initialMode={narrativeTab ? "narrative" : undefined} text={<>
       {current && !blocks.length && childSections.length ? <section className="reader-section-children"><h2>بخش‌های {current.title}</h2><p>برای خواندن متن و روایت، یکی از بخش‌ها را انتخاب کن.</p>{childSections.map(child => <Link key={child.id} href={sectionHref(slug,child.full_path,preview)}>{child.title}<span aria-hidden="true">←</span></Link>)}</section> : null}
       {current && (blocks.length > 0 || !childSections.length) ? <Suspense fallback={<ReaderLoading />}><OriginalReader>
         {!blocks.length ? <p>این بخش متن مستقلی ندارد؛ بخش‌های فهرست را دنبال کنید.</p> : blocks.slice(0, 200).map(b => <div key={b.id} id={`verse-${b.id}`} className={`original-block ${b.block_kind}`}>
@@ -132,7 +144,10 @@ export default async function ReadPage({ params, searchParams }: {
         } />
 {canEdit ? <SectionContentEditor key={current.id+page+readerContent.revision} sectionId={current.id} initial={readerContent} blocks={blocks.slice(0,200).filter(block=>block.block_kind==="couplet").map(block=>({blockId:block.id,label:block.hemistich_first || "بیت",body:meaningMap[block.id]?.body || ""}))} characters={characters.map(character=>({id:character.id,name:character.name}))} stories={stories.map(story=>({slug:story.slug,title:story.title}))} /> : null}
       </> : <ReaderWelcome storageKey={readingStorageKey} title={workTitle} sections={readable.map(section=>({id:section.id,title:section.title,href:sectionHref(slug,section.full_path)}))} />}
-      <nav aria-label="بخش‌های متن" className="reading-pagination">{previous && <Link href={sectionHref(slug, previous.full_path, preview)}>بخش قبل: {previous.title}</Link>}{next && <Link href={sectionHref(slug, next.full_path, preview)}>بخش بعد: {next.title}</Link>}</nav>
+      <nav aria-label="بخش‌های متن" className="reading-pagination reading-section-nav">
+        {previous && <Link href={adjacentHref(previous.full_path)}>بخش قبل: {previous.title}</Link>}
+        {next && <Link href={adjacentHref(next.full_path)}>بخش بعد: {next.title}</Link>}
+      </nav>
       {current ? <details id="edition-source" className="reading-source"><summary>نسخه و منبع متن</summary><p>{edition.title}{edition.editor ? ` — ${edition.editor}` : " — مصحح مشخص نشده"}</p><p>{edition.attribution}</p>{edition.source_url && <a href={edition.source_url} rel="noreferrer">منبع متن</a>}<p>مجوز: {edition.license ?? "مشخص نشده"}</p><p className="break-all" dir="ltr">{edition.source_revision}</p></details> : null}
       </div></div>
   </div>;

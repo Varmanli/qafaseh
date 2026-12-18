@@ -1,0 +1,171 @@
+{
+  "mission": "ممیزی محتوای شاهنامه",
+  "date": "2026-12-06",
+  "database": "qafaseh@127.0.0.1:5432",
+  "editionId": "shahnameh-ganjoor-d275703c5b53",
+  "scope": {
+    "firstOrder": 177,
+    "lastOrder": 180,
+    "sections": 4,
+    "fullPaths": [
+      "shahname/siavosh/sh5",
+      "shahname/siavosh/sh6",
+      "shahname/siavosh/sh7",
+      "shahname/siavosh/sh8"
+    ],
+    "couplets": 634
+  },
+  "audit": {
+    "textComparedAgainst": "Ganjoor section pages sh5–sh8",
+    "coupletsRead": 634,
+    "meaningGlossaryNotesRead": 634,
+    "narrativeAndSummaryReviewed": true,
+    "originalPoemTextChanged": false,
+    "metadataUpdatedInPlace": true
+  },
+  "changes": [
+    {
+      "path": "shahname/siavosh/sh7",
+      "verse": 62,
+      "action": "resolve_clear_toponym_flag",
+      "fields": [
+        "meaning_draft.metadata.glossary",
+        "meaning_draft.metadata.notes",
+        "meaning_draft.metadata.reviewNote",
+        "meaning_draft.metadata.needsHumanReview",
+        "meaning_draft.metadata.sources"
+      ],
+      "reason": "فهرست نام‌های فرارود، مدخل دهخدا و نقل ضبط خالقی مطلق در حاشیهٔ گنجور روشن می‌کنند که منظور بخاراست؛ واژه در متن گنجور «به خارا» جدا آمده و شعر اصلی دست‌نخورده ماند.",
+      "sources": [
+        {
+          "title": "لغت‌نامهٔ دهخدا، بخارا",
+          "url": "https://vajehyab.com/dehkhoda/%D8%A8%D8%AE%D8%A7%D8%B1%D8%A7"
+        },
+        {
+          "title": "گنجور، سیاوش بخش ۷؛ حاشیه نقل‌کننده ضبط چاپ خالقی مطلق",
+          "url": "https://ganjoor.net/ferdousi/shahname/siavosh/sh7"
+        },
+        {
+          "title": "جغرافیای شاهنامه: بخارا، سغد، سمرقند و چاچ",
+          "url": "https://jade-abresham.com/art-culture/literature/2747/"
+        }
+      ],
+      "historyStored": true
+    },
+    {
+      "path": "shahname/siavosh/sh8",
+      "verse": 199,
+      "action": "remove_unsupported_alternate_reading_retain_human_flag",
+      "fields": [
+        "meaning_draft.metadata.notes",
+        "meaning_draft.metadata.reviewNote",
+        "meaning_draft.metadata.sources"
+      ],
+      "reason": "گنجور و یک رونویسی دیگر گواه صورت متن‌اند اما معنی و نحو را حل نمی‌کنند؛ فرض تصحیف/خوانش جایگزین پیشین شاهد مستقیم نداشت و حذف شد. معنی فعلی موقت ماند.",
+      "sources": [
+        {
+          "title": "گنجور، سیاوش بخش ۸",
+          "url": "https://ganjoor.net/ferdousi/shahname/siavosh/sh8"
+        },
+        {
+          "title": "رونویسی شاهنامه، شاهد ضبط بیت (نه تصحیح انتقادی)",
+          "url": "https://iircf.com/wp-content/uploads/2019/12/shahnameh-topinearth.pdf#page=390"
+        }
+      ],
+      "historyStored": true
+    }
+  ],
+  "reviewQueue": {
+    "reviewedVerseFlags": 2,
+    "resolved": 1,
+    "remainingVerseFlags": 1,
+    "remainingSectionFlags": 1,
+    "remaining": [
+      {
+        "path": "shahname/siavosh/sh8",
+        "verse": 199,
+        "reason": "ابهام واقعی معنی و نحو؛ نیازمند مقابله با تصحیح انتقادی/نظر متخصص."
+      },
+      {
+        "path": "shahname/siavosh/sh8",
+        "level": "section",
+        "reason": "به‌دلیل پرچم بیت ۱۹۹ تا بررسی انسانی باز می‌ماند."
+      }
+    ],
+    "progressLedgerQueueBefore": 7559,
+    "after": 7559,
+    "queueSync": "docs/shahname-editorial-progress.json"
+  },
+  "qc": {
+    "sections": [
+      {
+        "path": "shahname/siavosh/sh5",
+        "globalOrder": 177,
+        "couplets": 144,
+        "draftMeanings": 144,
+        "emptyMeanings": 0,
+        "publishedMeanings": 0,
+        "verseFlags": 0,
+        "sectionFlag": false,
+        "narrative": true,
+        "summary": true,
+        "glossaryTerms": 34,
+        "notes": 13
+      },
+      {
+        "path": "shahname/siavosh/sh6",
+        "globalOrder": 178,
+        "couplets": 109,
+        "draftMeanings": 109,
+        "emptyMeanings": 0,
+        "publishedMeanings": 0,
+        "verseFlags": 0,
+        "sectionFlag": false,
+        "narrative": true,
+        "summary": true,
+        "glossaryTerms": 21,
+        "notes": 9
+      },
+      {
+        "path": "shahname/siavosh/sh7",
+        "globalOrder": 179,
+        "couplets": 159,
+        "draftMeanings": 159,
+        "emptyMeanings": 0,
+        "publishedMeanings": 0,
+        "verseFlags": 0,
+        "sectionFlag": false,
+        "narrative": true,
+        "summary": true,
+        "glossaryTerms": 30,
+        "notes": 11
+      },
+      {
+        "path": "shahname/siavosh/sh8",
+        "globalOrder": 180,
+        "couplets": 222,
+        "draftMeanings": 222,
+        "emptyMeanings": 0,
+        "publishedMeanings": 0,
+        "verseFlags": 1,
+        "sectionFlag": true,
+        "narrative": true,
+        "summary": true,
+        "glossaryTerms": 132,
+        "notes": 31
+      }
+    ],
+    "aggregate": {
+      "couplets": 634,
+      "distinctCoupletIds": 634,
+      "draftMeanings": 634,
+      "distinctAnnotatedBlocks": 634,
+      "missingOrEmptyMeanings": 0,
+      "publishedMeanings": 0,
+      "sectionStatus": "draft",
+      "annotationHistoriesForChangedItems": 2,
+      "originalPoemTextChanged": false
+    }
+  },
+  "note": "تمام تغییرهای معنی و یادداشت فقط در Draft ذخیره شدند؛ هیچ انتشار یا تغییر Production انجام نشد."
+}

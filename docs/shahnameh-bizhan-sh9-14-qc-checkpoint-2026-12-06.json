@@ -1,0 +1,23 @@
+{
+  "mission": "ممیزی مستقل محتوای شاهنامه",
+  "scope": {"story":"Bizhan","sections":["shahname/bizhan/sh9","shahname/bizhan/sh10","shahname/bizhan/sh11","shahname/bizhan/sh12","shahname/bizhan/sh13","shahname/bizhan/sh14"],"orders":[271,276],"couplets":421},
+  "completedAt": "2026-12-06T02:58:34+03:30",
+  "database": {"name":"qafaseh","host":"127.0.0.1","port":5432,"writeIsolation":"SERIALIZABLE","status":"local Draft only","productionTouched":false},
+  "review": {"allCoupletsRead":true,"allMeaningsReviewed":true,"allGlossaryReviewed":true,"allNotesSourcesAndFlagsReviewed":true,"allSummariesAndNarrativesReviewed":true,"sourceTextCompared":true,"sourceTextEdited":false,"allStatusesRemainDraft":true,"humanReviewRemaining":0},
+  "sections": [
+    {"order":271,"path":"shahname/bizhan/sh9","couplets":51,"drafts":51,"unique":51,"empty":0,"glossaryTerms":21,"notes":3,"flags":0,"sourceTextSha256":"d846f42eb14a74d22aef8b9252aa0d6c052e9abf9e21c832d81e0e4e0c478cad","qc":"pass"},
+    {"order":272,"path":"shahname/bizhan/sh10","couplets":129,"drafts":129,"unique":129,"empty":0,"glossaryTerms":32,"notes":7,"flags":0,"sourceTextSha256":"cb7f4d9858ca19adc0fb5653df93eae5cf2ccef6db439318a8d53900b08aa8fe","qc":"pass"},
+    {"order":273,"path":"shahname/bizhan/sh11","couplets":51,"drafts":51,"unique":51,"empty":0,"glossaryTerms":21,"notes":4,"flags":0,"sourceTextSha256":"5485af4cc18cec1f78c61955ee860e8e34cce2b45a3a3fe0893d8abca037da5c","qc":"pass"},
+    {"order":274,"path":"shahname/bizhan/sh12","couplets":35,"drafts":35,"unique":35,"empty":0,"glossaryTerms":8,"notes":2,"flags":0,"sourceTextSha256":"5d5b8610ef2af67f8072fbfc614a098d2064115f4e603c8f115ae4f6608901a4","qc":"pass"},
+    {"order":275,"path":"shahname/bizhan/sh13","couplets":78,"drafts":78,"unique":78,"empty":0,"glossaryTerms":25,"notes":3,"flags":0,"sourceTextSha256":"f080f0105772b43856ac3d26fadd0be0b36889a9b8e59eb4e5a5ffeea52001e4","qc":"pass"},
+    {"order":276,"path":"shahname/bizhan/sh14","couplets":77,"drafts":77,"unique":77,"empty":0,"glossaryTerms":88,"notes":11,"flags":0,"sourceTextSha256":"5bf23b6e646105293c6799e867208e4e8fb7a39cd1c493afde3c945a591c9225","qc":"pass"}
+  ],
+  "changes": [
+    {"path":"shahname/bizhan/sh9","verse":14,"field":"meaning_draft.body","reason":"The coupled lines say the warriors themselves open their silver belts and put on coarse merchant clothing; the previous meaning incorrectly made Rostam dress them.","source":"https://ganjoor.net/ferdousi/shahname/bizhan/sh9"},
+    {"path":"shahname/bizhan/sh10","verse":62,"field":"meaning_draft.body","reason":"Clarified that the heart is hopeful in God and free of fear; removed the misleading phrasing 'fear and abstinence from God'.","source":"https://ganjoor.net/ferdousi/shahname/bizhan/sh10"},
+    {"path":"shahname/bizhan/sh10","verse":108,"field":"meaning_draft.metadata.notes","reason":"Removed an unsupported comparison with the Akvan episode and kept the note on the stone's hyperbolic throw toward the Pleiades.","source":"https://ganjoor.net/ferdousi/shahname/bizhan/sh10"},
+    {"path":"shahname/bizhan/sh11","verse":39,"field":"meaning_draft.metadata.glossary","reason":"Added the missing glossary entry زوار = servant/caretaker, supported by Dehkhoda; retained the existing interpretation of Manijeh as Bizhan's caretaker.","sources":["https://ganjoor.net/ferdousi/shahname/bizhan/sh11","https://vajehyab.com/dehkhoda/زوار-4"]},
+    {"path":"shahname/bizhan/sh14","verse":10,"field":"meaning_draft.body+metadata.glossary","reason":"Aligned گرازان and دمان و دنان with Dehkhoda: proud/rambling gait; hurried and stately movement. Removed unsupported sense 'intoxicated'.","sources":["https://ganjoor.net/ferdousi/shahname/bizhan/sh14","https://vajehyab.com/dehkhoda/گرازان","https://vajehyab.com/dehkhoda/دنان"]}
+  ],
+  "transactionAndQc": {"snapshotOptimisticChecksPassed":true,"annotationHistoryWritten":5,"sectionAuditHistoryWritten":6,"allOriginalTextHashesStable":true,"allMeaningDraftsPresentNonemptyUnique":true,"metadataShapeValid":true,"sectionSummaryNarrativePresent":true,"verifiedAfterCommitInReadOnlyRepeatableRead":true}
+}

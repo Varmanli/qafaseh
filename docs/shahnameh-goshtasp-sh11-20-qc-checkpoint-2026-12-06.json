@@ -1,0 +1,601 @@
+{
+  "scope": "Goshtasp sh11–sh20",
+  "target": {
+    "db": "qafaseh",
+    "host": "127.0.0.1",
+    "port": 5432,
+    "ro": "on"
+  },
+  "checkedAt": "2026-12-06T00:09:25.732Z",
+  "totalSections": 10,
+  "totalCouplets": 383,
+  "totalAnnotations": 383,
+  "emptyMeanings": 0,
+  "changedAnnotationsWithHistory": 72,
+  "unresolvedFlagCount": 50,
+  "status": "draft",
+  "poemTextChanged": false,
+  "productionTouched": false,
+  "sections": [
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1537",
+      "path": "shahname/goshtasp/sh11",
+      "globalOrder": 393,
+      "couplets": 31,
+      "meanings": 31,
+      "emptyMeanings": 0,
+      "unresolvedFlags": [
+        {
+          "verse": 16,
+          "annotationId": "67d51052-34d4-44a0-be38-1cae2cbabcaa",
+          "reviewNote": "هویت و صورت نام «گرد گرامی» در بیت ۱۶ بازبینی شود."
+        },
+        {
+          "verse": 21,
+          "annotationId": "ff7f526a-7f9a-40cf-b93c-d4a5f03fe833",
+          "reviewNote": "مصداق جغرافیایی «خلخ» و ضبط «خلخی» با منابع تاریخی و نسخه‌ها بررسی شود."
+        },
+        {
+          "verse": 26,
+          "annotationId": "e2f75b82-51ba-464a-84c5-e09741c89520",
+          "reviewNote": "بیت ۲۶ از نظر ضبط، ارجاع «کجا» و نقش جادوگر مبهم است؛ بازبینی تخصصی لازم است."
+        }
+      ],
+      "changedAnnotationsWithHistory": 1,
+      "sourceTextSha256": "919afa07cba5006d2a6f1808983c4f9742ddfafb8d8075a6f55f348387ca70fa",
+      "summaryPresent": true,
+      "narrativePresent": true,
+      "status": "draft",
+      "qualityCheck": {
+        "status": "passed_with_review_flags",
+        "checkedAt": "2026-12-06T00:08:53.250Z",
+        "notesCount": 5,
+        "rawMarkdown": false,
+        "duplicateIds": false,
+        "allVersesCovered": true,
+        "expectedCouplets": 31,
+        "humanReviewCount": 3,
+        "providedMeanings": 31,
+        "glossaryWordCount": 28,
+        "sourceTextChanged": false,
+        "sourceTextCompared": true,
+        "summaryIndependent": true,
+        "reviewedDraftContent": true,
+        "exactBlockIdsVerified": true,
+        "reviewedGlossaryNotes": true,
+        "narrativeSelfContained": true,
+        "verifiedNonemptyDrafts": true,
+        "glossaryAndNotesIncluded": true,
+        "reviewedNarrativeSummary": true
+      }
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1538",
+      "path": "shahname/goshtasp/sh12",
+      "globalOrder": 394,
+      "couplets": 36,
+      "meanings": 36,
+      "emptyMeanings": 0,
+      "unresolvedFlags": [
+        {
+          "verse": 20,
+          "annotationId": "ca685de7-7a01-49db-b672-d0b2cb5f9102",
+          "reviewNote": "معنای لغوی «پزد» خون/جان است؛ نسبت دقیق عبارت «کجا زو گرفتی شهنشاه پزد» هنوز روشن نیست و نیازمند شرح تخصصی است."
+        },
+        {
+          "verse": 36,
+          "annotationId": "b92d07ee-0ec2-4fac-9d8f-587a9596da3e",
+          "reviewNote": "تعبیر پایانی با شرح‌های معتبر مقابله شود؛ معنی مرگ از سیاق و عنوان بخش به دست می‌آید."
+        }
+      ],
+      "changedAnnotationsWithHistory": 2,
+      "sourceTextSha256": "8f965a42616184043bcffadf440db455f53639584da197ba48634deb47e0fed1",
+      "summaryPresent": true,
+      "narrativePresent": true,
+      "status": "draft",
+      "qualityCheck": {
+        "status": "passed_with_review_flags",
+        "checkedAt": "2026-12-06T00:08:53.250Z",
+        "notesCount": 5,
+        "rawMarkdown": false,
+        "duplicateIds": false,
+        "allVersesCovered": true,
+        "expectedCouplets": 36,
+        "humanReviewCount": 2,
+        "providedMeanings": 36,
+        "glossaryWordCount": 28,
+        "sourceTextChanged": false,
+        "sourceTextCompared": true,
+        "summaryIndependent": true,
+        "reviewedDraftContent": true,
+        "exactBlockIdsVerified": true,
+        "reviewedGlossaryNotes": true,
+        "narrativeSelfContained": true,
+        "verifiedNonemptyDrafts": true,
+        "glossaryAndNotesIncluded": true,
+        "reviewedNarrativeSummary": true
+      }
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1539",
+      "path": "shahname/goshtasp/sh13",
+      "globalOrder": 395,
+      "couplets": 46,
+      "meanings": 46,
+      "emptyMeanings": 0,
+      "unresolvedFlags": [
+        {
+          "verse": 7,
+          "annotationId": "e0a15572-8713-41b5-ba86-8e7a5414041d",
+          "reviewNote": "ضبط یا ارجاعِ بیت در متن دقیقی مبهم است؛ معنی بر پایهٔ سیاق موقت است و باید با چاپ انتقادی/نسخه‌بدل مقابله شود."
+        },
+        {
+          "verse": 29,
+          "annotationId": "7704b273-d46f-4554-96b5-7a1bf6148755",
+          "reviewNote": "ضبط یا ارجاعِ بیت در متن دقیقی مبهم است؛ معنی بر پایهٔ سیاق موقت است و باید با چاپ انتقادی/نسخه‌بدل مقابله شود."
+        },
+        {
+          "verse": 39,
+          "annotationId": "7846dfb5-63db-43a5-b4c1-eca4cbbcff4f",
+          "reviewNote": "ضبط یا ارجاعِ بیت در متن دقیقی مبهم است؛ معنی بر پایهٔ سیاق موقت است و باید با چاپ انتقادی/نسخه‌بدل مقابله شود."
+        }
+      ],
+      "changedAnnotationsWithHistory": 8,
+      "sourceTextSha256": "3c148c1087d219bcbd97ff2d9f2a6fcc4ab5c4e6349ee36ff36f10aed9258a03",
+      "summaryPresent": true,
+      "narrativePresent": true,
+      "status": "draft",
+      "qualityCheck": {
+        "status": "passed_with_review_flags",
+        "checkedAt": "2026-12-06T00:08:53.250Z",
+        "notesCount": 8,
+        "allVersesCovered": true,
+        "expectedCouplets": 46,
+        "humanReviewCount": 3,
+        "providedMeanings": 46,
+        "glossaryWordCount": 11,
+        "sourceTextChanged": false,
+        "sourceTextCompared": true,
+        "reviewedDraftContent": true,
+        "exactBlockIdsVerified": true,
+        "reviewedGlossaryNotes": true,
+        "verifiedNonemptyDrafts": true,
+        "reviewedNarrativeSummary": true
+      }
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1540",
+      "path": "shahname/goshtasp/sh14",
+      "globalOrder": 396,
+      "couplets": 73,
+      "meanings": 73,
+      "emptyMeanings": 0,
+      "unresolvedFlags": [
+        {
+          "verse": 6,
+          "annotationId": "01ea5d21-fb09-4d44-9c3f-57c9055ec216",
+          "reviewNote": "ضبط یا ارجاعِ بیت در متن دقیقی دشوار است؛ این برگردان موقت است و نیازمند مقابله با چاپ انتقادی/نسخه‌بدل."
+        },
+        {
+          "verse": 11,
+          "annotationId": "3efe81ca-f65c-46b3-a861-b147fdaea15c",
+          "reviewNote": "ضبط یا ارجاعِ بیت در متن دقیقی دشوار است؛ این برگردان موقت است و نیازمند مقابله با چاپ انتقادی/نسخه‌بدل."
+        },
+        {
+          "verse": 12,
+          "annotationId": "2eec8f8a-1ddc-4ec8-ae83-1ef8a71c068e",
+          "reviewNote": "ضبط یا ارجاعِ بیت در متن دقیقی دشوار است؛ این برگردان موقت است و نیازمند مقابله با چاپ انتقادی/نسخه‌بدل."
+        },
+        {
+          "verse": 15,
+          "annotationId": "0a7092ca-d02b-4cd0-80a5-dc4def84496c",
+          "reviewNote": "ضبط یا ارجاعِ بیت در متن دقیقی دشوار است؛ این برگردان موقت است و نیازمند مقابله با چاپ انتقادی/نسخه‌بدل."
+        },
+        {
+          "verse": 23,
+          "annotationId": "adb36fb6-4aa8-43bb-a0d8-e5c0cec34e29",
+          "reviewNote": "ضبط یا ارجاعِ بیت در متن دقیقی دشوار است؛ این برگردان موقت است و نیازمند مقابله با چاپ انتقادی/نسخه‌بدل."
+        },
+        {
+          "verse": 26,
+          "annotationId": "423adfd4-cffc-4513-a0e3-50276d390feb",
+          "reviewNote": "ضبط یا ارجاعِ بیت در متن دقیقی دشوار است؛ این برگردان موقت است و نیازمند مقابله با چاپ انتقادی/نسخه‌بدل."
+        },
+        {
+          "verse": 36,
+          "annotationId": "2896efb4-8f34-44f1-9c33-200dcedbeea9",
+          "reviewNote": "ضبط یا ارجاعِ بیت در متن دقیقی دشوار است؛ این برگردان موقت است و نیازمند مقابله با چاپ انتقادی/نسخه‌بدل."
+        },
+        {
+          "verse": 38,
+          "annotationId": "7d9f2a85-ebfd-477c-9aac-508651253aac",
+          "reviewNote": "ضبط یا ارجاعِ بیت در متن دقیقی دشوار است؛ این برگردان موقت است و نیازمند مقابله با چاپ انتقادی/نسخه‌بدل."
+        },
+        {
+          "verse": 48,
+          "annotationId": "964c6a06-0e2e-4c56-abc6-e2db8d89f922",
+          "reviewNote": "ضبط یا ارجاعِ بیت در متن دقیقی دشوار است؛ این برگردان موقت است و نیازمند مقابله با چاپ انتقادی/نسخه‌بدل."
+        },
+        {
+          "verse": 55,
+          "annotationId": "36a469cb-26cc-459e-8842-78ce11d2e996",
+          "reviewNote": "ضبط یا ارجاعِ بیت در متن دقیقی دشوار است؛ این برگردان موقت است و نیازمند مقابله با چاپ انتقادی/نسخه‌بدل."
+        },
+        {
+          "verse": 63,
+          "annotationId": "26c484d9-8baa-4971-9127-e96b652f8c1a",
+          "reviewNote": "ضبط یا ارجاعِ بیت در متن دقیقی دشوار است؛ این برگردان موقت است و نیازمند مقابله با چاپ انتقادی/نسخه‌بدل."
+        },
+        {
+          "verse": 66,
+          "annotationId": "590e0baf-d9bd-4a7d-a059-f050d0c28955",
+          "reviewNote": "ضبط یا ارجاعِ بیت در متن دقیقی دشوار است؛ این برگردان موقت است و نیازمند مقابله با چاپ انتقادی/نسخه‌بدل."
+        }
+      ],
+      "changedAnnotationsWithHistory": 29,
+      "sourceTextSha256": "8da20d92da7fa591f8a62289dcfb64f0d438fd24d1b842c413acaf911e4ee4e4",
+      "summaryPresent": true,
+      "narrativePresent": true,
+      "status": "draft",
+      "qualityCheck": {
+        "status": "passed_with_review_flags",
+        "checkedAt": "2026-12-06T00:08:53.250Z",
+        "notesCount": 1,
+        "allVersesCovered": true,
+        "expectedCouplets": 73,
+        "humanReviewCount": 12,
+        "providedMeanings": 73,
+        "glossaryWordCount": 20,
+        "sourceTextChanged": false,
+        "sourceTextCompared": true,
+        "reviewedDraftContent": true,
+        "exactBlockIdsVerified": true,
+        "reviewedGlossaryNotes": true,
+        "verifiedNonemptyDrafts": true,
+        "reviewedNarrativeSummary": true
+      }
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1541",
+      "path": "shahname/goshtasp/sh15",
+      "globalOrder": 397,
+      "couplets": 30,
+      "meanings": 30,
+      "emptyMeanings": 0,
+      "unresolvedFlags": [
+        {
+          "verse": 4,
+          "annotationId": "8349e5aa-0cdc-4e67-b22c-d109c5b23d00",
+          "reviewNote": "گوای: گواه؛ ضبط متن گنجور «وکرد» است و پیوستگی آن با «ایزدش» از نظر نسخه‌شناختی نیازمند بررسی است."
+        },
+        {
+          "verse": 12,
+          "annotationId": "915dce5a-f32f-4b88-9f93-3bcf455201d5",
+          "reviewNote": "این بیت از توان و جایگاه شاهانهٔ برادران یاد می‌کند؛ مرجع دقیق «برادرش» در روایت نیازمند مقابله با نسخه است."
+        },
+        {
+          "verse": 19,
+          "annotationId": "e5716fe7-f284-45c0-8aed-b7451c71b705",
+          "reviewNote": "سر شمردن: در این بافت احتمالاً بانگ و غوغای هراس‌آلود کردن؛ تعبیر مبهم و نیازمند بازبینی."
+        },
+        {
+          "verse": 20,
+          "annotationId": "398c9e3a-4bd3-49fc-836d-4b5fb535a2ad",
+          "reviewNote": "آویختن: در این بافت گرفتار آمدن/به دار یا چنگ دشمن افتادن؛ نیازمند بررسی نسخه‌ای."
+        },
+        {
+          "verse": 26,
+          "annotationId": "3237d18f-0fdf-4c97-aecd-794e98265ab3",
+          "reviewNote": "مرجع «که من سوی لهراسپ نامه نوشت» به عهد و مکاتبهٔ شاهانه اشاره دارد؛ نسبت دقیق نامه با وعدهٔ بعدی روشن‌سازی می‌خواهد."
+        }
+      ],
+      "changedAnnotationsWithHistory": 1,
+      "sourceTextSha256": "5f3fa9d7e8249643a2c1bc8794430d7a05ee4c3a893574ff2fc7fc138d88cb84",
+      "summaryPresent": true,
+      "narrativePresent": true,
+      "status": "draft",
+      "qualityCheck": {
+        "status": "passed_with_review_flags",
+        "checkedAt": "2026-12-06T00:08:53.250Z",
+        "notesCount": 1,
+        "allVersesCovered": true,
+        "expectedCouplets": 30,
+        "humanReviewCount": 5,
+        "providedMeanings": 30,
+        "glossaryWordCount": 34,
+        "sourceTextChanged": false,
+        "sourceTextCompared": true,
+        "reviewedDraftContent": true,
+        "exactBlockIdsVerified": true,
+        "reviewedGlossaryNotes": true,
+        "verifiedNonemptyDrafts": true,
+        "reviewedNarrativeSummary": true
+      }
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1542",
+      "path": "shahname/goshtasp/sh16",
+      "globalOrder": 398,
+      "couplets": 48,
+      "meanings": 48,
+      "emptyMeanings": 0,
+      "unresolvedFlags": [
+        {
+          "verse": 1,
+          "annotationId": "d1193df4-1e1c-47fa-a420-557daeed3835",
+          "reviewNote": "اورنگ: تخت شاهی؛ «با سهم و تن» ضبطی دشوار و در توصیف هیبت و توان جسمانی اوست."
+        },
+        {
+          "verse": 8,
+          "annotationId": "87fd0f2c-b9d4-44a9-b3b6-82928193a1ba",
+          "reviewNote": "«آگنده‌خو» ضبط دشواری است؛ در این بافت اسب چابک و پرتوان مراد است."
+        }
+      ],
+      "changedAnnotationsWithHistory": 1,
+      "sourceTextSha256": "83c37a603688c622af47ee3d93713902ab9dbed1f0b656b8c4c39e67b648f29f",
+      "summaryPresent": true,
+      "narrativePresent": true,
+      "status": "draft",
+      "qualityCheck": {
+        "status": "passed_with_review_flags",
+        "checkedAt": "2026-12-06T00:08:53.250Z",
+        "notesCount": 1,
+        "allVersesCovered": true,
+        "expectedCouplets": 48,
+        "humanReviewCount": 2,
+        "providedMeanings": 48,
+        "glossaryWordCount": 42,
+        "sourceTextChanged": false,
+        "sourceTextCompared": true,
+        "reviewedDraftContent": true,
+        "exactBlockIdsVerified": true,
+        "reviewedGlossaryNotes": true,
+        "verifiedNonemptyDrafts": true,
+        "reviewedNarrativeSummary": true
+      }
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1543",
+      "path": "shahname/goshtasp/sh17",
+      "globalOrder": 399,
+      "couplets": 33,
+      "meanings": 33,
+      "emptyMeanings": 0,
+      "unresolvedFlags": [
+        {
+          "verse": 16,
+          "annotationId": "08791a12-0f5c-4b16-b54a-f0cc7894e421",
+          "reviewNote": "تعبیر/ضبط این بیت مبهم است؛ برای بازبینی انسانی علامت‌گذاری شد."
+        },
+        {
+          "verse": 17,
+          "annotationId": "a2ccbf28-8435-4783-8728-e1a3f658e510",
+          "reviewNote": "تعبیر/ضبط این بیت مبهم است؛ برای بازبینی انسانی علامت‌گذاری شد."
+        },
+        {
+          "verse": 22,
+          "annotationId": "2d7848ea-6a40-4b16-a907-956e3887a7e9",
+          "reviewNote": "تعبیر/ضبط این بیت مبهم است؛ برای بازبینی انسانی علامت‌گذاری شد."
+        },
+        {
+          "verse": 23,
+          "annotationId": "a1c2832e-0135-4444-8e29-988990202632",
+          "reviewNote": "تعبیر/ضبط این بیت مبهم است؛ برای بازبینی انسانی علامت‌گذاری شد."
+        },
+        {
+          "verse": 27,
+          "annotationId": "def9d792-acf6-4961-bb8f-7b8f18117368",
+          "reviewNote": "تعبیر/ضبط این بیت مبهم است؛ برای بازبینی انسانی علامت‌گذاری شد."
+        },
+        {
+          "verse": 33,
+          "annotationId": "675592ae-9399-4f71-908e-65de7f6416d5",
+          "reviewNote": "تعبیر/ضبط این بیت مبهم است؛ برای بازبینی انسانی علامت‌گذاری شد."
+        }
+      ],
+      "changedAnnotationsWithHistory": 5,
+      "sourceTextSha256": "e7ffc5085741dcc98b4ab0d30fb4d6b3f573dcdfcd97172e3c8b3f4a6beca11a",
+      "summaryPresent": true,
+      "narrativePresent": true,
+      "status": "draft",
+      "qualityCheck": {
+        "status": "passed_with_review_flags",
+        "checkedAt": "2026-12-06T00:08:53.250Z",
+        "notesCount": 33,
+        "allVersesCovered": true,
+        "expectedCouplets": 33,
+        "humanReviewCount": 6,
+        "providedMeanings": 33,
+        "glossaryWordCount": 15,
+        "sourceTextChanged": false,
+        "sourceTextCompared": true,
+        "reviewedDraftContent": true,
+        "exactBlockIdsVerified": true,
+        "reviewedGlossaryNotes": true,
+        "verifiedNonemptyDrafts": true,
+        "reviewedNarrativeSummary": true
+      }
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1544",
+      "path": "shahname/goshtasp/sh18",
+      "globalOrder": 400,
+      "couplets": 22,
+      "meanings": 22,
+      "emptyMeanings": 0,
+      "unresolvedFlags": [
+        {
+          "verse": 3,
+          "annotationId": "1be7455f-2118-449c-b871-2c3d0b9739df",
+          "reviewNote": "تعبیر/ضبط این بیت مبهم است؛ برای بازبینی انسانی علامت‌گذاری شد."
+        },
+        {
+          "verse": 4,
+          "annotationId": "20c1ef2a-cb1f-42ad-a5e2-71ddc77c2ccd",
+          "reviewNote": "تعبیر/ضبط این بیت مبهم است؛ برای بازبینی انسانی علامت‌گذاری شد."
+        },
+        {
+          "verse": 6,
+          "annotationId": "884c4c94-401f-416e-93db-2df153ee526c",
+          "reviewNote": "تعبیر/ضبط این بیت مبهم است؛ برای بازبینی انسانی علامت‌گذاری شد."
+        },
+        {
+          "verse": 16,
+          "annotationId": "2d556cd1-c98b-4cb9-ac56-87376094085d",
+          "reviewNote": "تعبیر/ضبط این بیت مبهم است؛ برای بازبینی انسانی علامت‌گذاری شد."
+        }
+      ],
+      "changedAnnotationsWithHistory": 2,
+      "sourceTextSha256": "3198a3fe7a5d493978e62b09923697a704afd2080055030c30f61a60222381f8",
+      "summaryPresent": true,
+      "narrativePresent": true,
+      "status": "draft",
+      "qualityCheck": {
+        "status": "passed_with_review_flags",
+        "checkedAt": "2026-12-06T00:08:53.250Z",
+        "notesCount": 22,
+        "allVersesCovered": true,
+        "expectedCouplets": 22,
+        "humanReviewCount": 4,
+        "providedMeanings": 22,
+        "glossaryWordCount": 9,
+        "sourceTextChanged": false,
+        "sourceTextCompared": true,
+        "reviewedDraftContent": true,
+        "exactBlockIdsVerified": true,
+        "reviewedGlossaryNotes": true,
+        "verifiedNonemptyDrafts": true,
+        "reviewedNarrativeSummary": true
+      }
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1545",
+      "path": "shahname/goshtasp/sh19",
+      "globalOrder": 401,
+      "couplets": 34,
+      "meanings": 34,
+      "emptyMeanings": 0,
+      "unresolvedFlags": [
+        {
+          "verse": 1,
+          "annotationId": "b5c842de-b19f-47d4-8387-fefeb2a744bd",
+          "reviewNote": "ضبط، ترکیب یا گزارش تاریخی این بیت با متن دقیق دشوار است؛ با نسخه/چاپ انتقادی مقابله شود."
+        },
+        {
+          "verse": 3,
+          "annotationId": "659049a9-07a3-40d8-a0a3-69ded1e257f1",
+          "reviewNote": "ضبط، ترکیب یا گزارش تاریخی این بیت با متن دقیق دشوار است؛ با نسخه/چاپ انتقادی مقابله شود."
+        },
+        {
+          "verse": 17,
+          "annotationId": "4f03b077-b506-40b9-aa6f-ef9b507bda9f",
+          "reviewNote": "ضبط، ترکیب یا گزارش تاریخی این بیت با متن دقیق دشوار است؛ با نسخه/چاپ انتقادی مقابله شود."
+        },
+        {
+          "verse": 22,
+          "annotationId": "ca939c57-7536-4e51-add6-a03270ccc10e",
+          "reviewNote": "ضبط، ترکیب یا گزارش تاریخی این بیت با متن دقیق دشوار است؛ با نسخه/چاپ انتقادی مقابله شود."
+        },
+        {
+          "verse": 27,
+          "annotationId": "b95f6002-516c-40fd-933c-586512df545c",
+          "reviewNote": "ضبط، ترکیب یا گزارش تاریخی این بیت با متن دقیق دشوار است؛ با نسخه/چاپ انتقادی مقابله شود."
+        },
+        {
+          "verse": 33,
+          "annotationId": "44533072-9e62-4e75-a58e-e5784e46f299",
+          "reviewNote": "ضبط، ترکیب یا گزارش تاریخی این بیت با متن دقیق دشوار است؛ با نسخه/چاپ انتقادی مقابله شود."
+        },
+        {
+          "verse": 34,
+          "annotationId": "93dcbff3-dc15-42da-b0ee-f203ed8f5556",
+          "reviewNote": "ضبط، ترکیب یا گزارش تاریخی این بیت با متن دقیق دشوار است؛ با نسخه/چاپ انتقادی مقابله شود."
+        }
+      ],
+      "changedAnnotationsWithHistory": 11,
+      "sourceTextSha256": "3cf31c97ef56f27a9e715555e029e6d97e2c63ea4c21fb61b2184269df5a8168",
+      "summaryPresent": true,
+      "narrativePresent": true,
+      "status": "draft",
+      "qualityCheck": {
+        "status": "passed_with_review_flags",
+        "checkedAt": "2026-12-06T00:08:53.250Z",
+        "notesCount": 0,
+        "allVersesCovered": true,
+        "expectedCouplets": 34,
+        "humanReviewCount": 7,
+        "providedMeanings": 34,
+        "glossaryWordCount": 13,
+        "sourceTextChanged": false,
+        "sourceTextCompared": true,
+        "reviewedDraftContent": true,
+        "exactBlockIdsVerified": true,
+        "reviewedGlossaryNotes": true,
+        "verifiedNonemptyDrafts": true,
+        "reviewedNarrativeSummary": true
+      }
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1546",
+      "path": "shahname/goshtasp/sh20",
+      "globalOrder": 402,
+      "couplets": 30,
+      "meanings": 30,
+      "emptyMeanings": 0,
+      "unresolvedFlags": [
+        {
+          "verse": 4,
+          "annotationId": "448aa990-6cca-472a-97fd-34e016abf449",
+          "reviewNote": "ضبط، ترکیب یا گزارش تاریخی این بیت با متن دقیق دشوار است؛ با نسخه/چاپ انتقادی مقابله شود."
+        },
+        {
+          "verse": 5,
+          "annotationId": "643cdacb-2ce8-4ddb-9501-fa376926cb82",
+          "reviewNote": "ضبط، ترکیب یا گزارش تاریخی این بیت با متن دقیق دشوار است؛ با نسخه/چاپ انتقادی مقابله شود."
+        },
+        {
+          "verse": 7,
+          "annotationId": "4b15aee2-1dae-4c62-a465-4b2c04df2e66",
+          "reviewNote": "ضبط، ترکیب یا گزارش تاریخی این بیت با متن دقیق دشوار است؛ با نسخه/چاپ انتقادی مقابله شود."
+        },
+        {
+          "verse": 11,
+          "annotationId": "c93988a6-df46-4a07-b439-ace6d7a21ea4",
+          "reviewNote": "ضبط، ترکیب یا گزارش تاریخی این بیت با متن دقیق دشوار است؛ با نسخه/چاپ انتقادی مقابله شود."
+        },
+        {
+          "verse": 13,
+          "annotationId": "77a08506-5398-4655-943d-08fd6d6703b0",
+          "reviewNote": "ضبط، ترکیب یا گزارش تاریخی این بیت با متن دقیق دشوار است؛ با نسخه/چاپ انتقادی مقابله شود."
+        },
+        {
+          "verse": 30,
+          "annotationId": "cdf7e477-1620-417f-a603-9d4cc8e89055",
+          "reviewNote": "ضبط، ترکیب یا گزارش تاریخی این بیت با متن دقیق دشوار است؛ با نسخه/چاپ انتقادی مقابله شود."
+        }
+      ],
+      "changedAnnotationsWithHistory": 12,
+      "sourceTextSha256": "29883bdab8c8b14b797758db50abea05e111322d523a14ae5d5c62834a4e6246",
+      "summaryPresent": true,
+      "narrativePresent": true,
+      "status": "draft",
+      "qualityCheck": {
+        "status": "passed_with_review_flags",
+        "checkedAt": "2026-12-06T00:08:53.250Z",
+        "notesCount": 3,
+        "allVersesCovered": true,
+        "expectedCouplets": 30,
+        "humanReviewCount": 6,
+        "providedMeanings": 30,
+        "glossaryWordCount": 19,
+        "sourceTextChanged": false,
+        "sourceTextCompared": true,
+        "reviewedDraftContent": true,
+        "exactBlockIdsVerified": true,
+        "reviewedGlossaryNotes": true,
+        "verifiedNonemptyDrafts": true,
+        "reviewedNarrativeSummary": true
+      }
+    }
+  ]
+}

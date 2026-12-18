@@ -1,0 +1,3941 @@
+{
+  "project": "قفسه کهن — بازطراحی بنرهای شاهنامه V3",
+  "updatedAt": "2026-12-10",
+  "status": "local-connected-through-banner-857",
+  "approval": "کاربر ادامهٔ اصلاحات V3.1 را پس از بررسی پنج نمونه و گزارش ممیزی درخواست کرده است؛ بنرهای تازه Local/Draft می‌مانند و Production تغییر نمی‌کند.",
+  "productionDeployment": false,
+  "editionId": "shahnameh-ganjoor-d275703c5b53",
+  "target": {
+    "eligibleTextSections": 857,
+    "completed": 857,
+    "remaining": 0,
+    "batchSize": 10
+  },
+  "completedBatches": [
+    {
+      "batch": 1,
+      "globalOrder": [
+        2,
+        11
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1321",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1322",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1323",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1324",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1325",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1326",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1327",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1328",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1329",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1330"
+      ],
+      "verseBlocks": 161,
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-01/contact-sheet.webp",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-01/asset-manifest.json",
+      "backupManifest": "artifacts/shahnameh-v3-backups/pre-v3-batch-01-2026-12-03/manifest.json",
+      "report": "docs/shahnameh-v3-batches/batch-01-review-2026-12-03.md",
+      "routePaths": [
+        "shahname/aghaz/sh1",
+        "shahname/aghaz/sh2",
+        "shahname/aghaz/sh3",
+        "shahname/aghaz/sh4",
+        "shahname/aghaz/sh5",
+        "shahname/aghaz/sh6",
+        "shahname/aghaz/sh7",
+        "shahname/aghaz/sh8",
+        "shahname/aghaz/sh9",
+        "shahname/aghaz/sh10"
+      ],
+      "assetPaths": [
+        "public/classics/artwork/sections/shahnameh-01.webp",
+        "public/classics/artwork/sections/shahnameh-02.webp",
+        "public/classics/artwork/sections/shahnameh-03.webp",
+        "public/classics/artwork/sections/shahnameh-04.webp",
+        "public/classics/artwork/sections/shahnameh-05.webp",
+        "public/classics/artwork/sections/shahnameh-06.webp",
+        "public/classics/artwork/sections/shahnameh-07.webp",
+        "public/classics/artwork/sections/shahnameh-08.webp",
+        "public/classics/artwork/sections/shahnameh-09.webp",
+        "public/classics/artwork/sections/shahnameh-10.webp"
+      ],
+      "qc": {
+        "dimensions": "1920x960",
+        "format": "WebP",
+        "localMappingVerified": true,
+        "contactSheetReviewed": true,
+        "localBackupCreated": true,
+        "production": "not deployed"
+      }
+    },
+    {
+      "batch": 2,
+      "globalOrder": [
+        12,
+        25
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1331",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1332",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1335",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1336",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1337",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1338",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1339",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1341",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1342",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1343"
+      ],
+      "verseBlocks": 339,
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-02/source-verses.json",
+      "artDirection": "artifacts/shahnameh-v3-review/batch-02/art-direction.md",
+      "prompts": "artifacts/shahnameh-v3-review/batch-02/generation-log.md",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-02/contact-sheet.webp",
+      "handReview": "artifacts/shahnameh-v3-review/batch-02/hand-anatomy-review.webp",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-02/asset-manifest.json",
+      "backupManifest": "artifacts/shahnameh-v3-backups/pre-v3-batch-02-2026-12-03/manifest.json",
+      "report": "docs/shahnameh-v3-batches/batch-02-review-2026-12-03.md",
+      "routePaths": [
+        "shahname/aghaz/sh11",
+        "shahname/aghaz/sh12",
+        "shahname/qmars/sh1",
+        "shahname/qmars/sh2",
+        "shahname/hushang/sh1",
+        "shahname/hushang/sh2",
+        "shahname/hushang/sh3",
+        "shahname/tahmoores/sh1",
+        "shahname/jamshid/sh1",
+        "shahname/jamshid/sh2"
+      ],
+      "assetPaths": [
+        "public/classics/artwork/sections/shahnameh-11.webp",
+        "public/classics/artwork/sections/shahnameh-12.webp",
+        "public/classics/artwork/sections/shahnameh-13.webp",
+        "public/classics/artwork/sections/shahnameh-14.webp",
+        "public/classics/artwork/sections/shahnameh-15.webp",
+        "public/classics/artwork/sections/shahnameh-16.webp",
+        "public/classics/artwork/sections/shahnameh-17.webp",
+        "public/classics/artwork/sections/shahnameh-18.webp",
+        "public/classics/artwork/sections/shahnameh-19.webp",
+        "public/classics/artwork/sections/shahnameh-20.webp"
+      ],
+      "generationAttempts": 18,
+      "qc": {
+        "contactSheetReviewed": true,
+        "handCropsReviewed": true,
+        "dimensions": "1920x960",
+        "format": "WebP",
+        "mappingVerified": true,
+        "backupCreatedBeforeReplacement": true,
+        "localRoutes": 2,
+        "assetHeadRequests": 10,
+        "allLocalAssetRequests": 200,
+        "production": "not deployed"
+      }
+    },
+    {
+      "batch": 3,
+      "globalOrder": [
+        26,
+        36
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1344",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1345",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1346",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1347",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1348",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1349",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1350",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1351",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1352",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1353"
+      ],
+      "verseBlocks": 350,
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-03/source-verses.json",
+      "artDirection": "artifacts/shahnameh-v3-review/batch-03/art-direction.md",
+      "prompts": "artifacts/shahnameh-v3-review/batch-03/generation-log.md",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-03/contact-sheet.webp",
+      "handReview": "artifacts/shahnameh-v3-review/batch-03/hand-anatomy-review.webp",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-03/asset-manifest.json",
+      "qualityScores": "artifacts/shahnameh-v3-review/batch-03/quality-scores.json",
+      "backupManifest": "artifacts/shahnameh-v3-backups/pre-v3-batch-03-2026-12-03/manifest.json",
+      "report": "docs/shahnameh-v3-batches/batch-03-review-2026-12-03.md",
+      "routePaths": [
+        "shahname/jamshid/sh3",
+        "shahname/zahak/sh8"
+      ],
+      "assetPaths": [
+        "public/classics/artwork/sections/shahnameh-21.webp",
+        "public/classics/artwork/sections/shahnameh-22.webp",
+        "public/classics/artwork/sections/shahnameh-23.webp",
+        "public/classics/artwork/sections/shahnameh-24.webp",
+        "public/classics/artwork/sections/shahnameh-25.webp",
+        "public/classics/artwork/sections/shahnameh-26.webp",
+        "public/classics/artwork/sections/shahnameh-27.webp",
+        "public/classics/artwork/sections/shahnameh-28.webp",
+        "public/classics/artwork/sections/shahnameh-29.webp",
+        "public/classics/artwork/sections/shahnameh-30.webp"
+      ],
+      "generationAttempts": 10,
+      "qc": {
+        "contactSheetReviewed": true,
+        "handCropsReviewed": true,
+        "fullSizeViewed": true,
+        "dimensions": "1920x960",
+        "format": "WebP",
+        "mappingVerified": true,
+        "backupCreatedBeforeReplacement": true,
+        "localRoutes": 2,
+        "assetHeadRequests": 10,
+        "allLocalAssetRequests": 200,
+        "production": "not deployed"
+      }
+    },
+    {
+      "batch": 4,
+      "globalOrder": [
+        37,
+        47
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1354",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1355",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1356",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1357",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1358",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1359",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1360",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1361",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1362",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1363"
+      ],
+      "verseBlocks": 494,
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-04/source-verses.json",
+      "artDirection": "artifacts/shahnameh-v3-review/batch-04/art-direction.md",
+      "prompts": "artifacts/shahnameh-v3-review/batch-04/generation-log.md",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-04/contact-sheet.webp",
+      "handReview": "artifacts/shahnameh-v3-review/batch-04/hand-anatomy-review.webp",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-04/asset-manifest.json",
+      "qualityScores": "artifacts/shahnameh-v3-review/batch-04/quality-scores.json",
+      "backupManifest": "artifacts/shahnameh-v3-backups/pre-v3-batch-04-2026-12-03/manifest.json",
+      "report": "docs/shahnameh-v3-batches/batch-04-review-2026-12-03.md",
+      "routePaths": [
+        "shahname/zahak/sh9",
+        "shahname/fereydoon/sh6"
+      ],
+      "assetPaths": [
+        "public/classics/artwork/sections/shahnameh-31.webp",
+        "public/classics/artwork/sections/shahnameh-32.webp",
+        "public/classics/artwork/sections/shahnameh-33.webp",
+        "public/classics/artwork/sections/shahnameh-34.webp",
+        "public/classics/artwork/sections/shahnameh-35.webp",
+        "public/classics/artwork/sections/shahnameh-36.webp",
+        "public/classics/artwork/sections/shahnameh-37.webp",
+        "public/classics/artwork/sections/shahnameh-38.webp",
+        "public/classics/artwork/sections/shahnameh-39.webp",
+        "public/classics/artwork/sections/shahnameh-40.webp"
+      ],
+      "generationAttempts": 17,
+      "qc": {
+        "contactSheetReviewed": true,
+        "handCropsReviewed": true,
+        "fullSizeViewed": true,
+        "dimensions": "1920x960",
+        "format": "WebP",
+        "mappingVerified": true,
+        "preExistingTargets": 0,
+        "rollbackSnapshotsCreated": 10,
+        "localRoutes": 2,
+        "assetHeadRequests": 10,
+        "allLocalAssetRequests": 200,
+        "production": "not deployed"
+      }
+    },
+    {
+      "batch": 5,
+      "globalOrder": [
+        48,
+        57
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1364",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1365",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1366",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1367",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1368",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1369",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1370",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1371",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1372",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1373"
+      ],
+      "verseBlocks": 431,
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-05/source-verses.json",
+      "artDirection": "artifacts/shahnameh-v3-review/batch-05/art-direction.md",
+      "prompts": "artifacts/shahnameh-v3-review/batch-05/generation-log.md",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-05/contact-sheet.webp",
+      "handReview": "artifacts/shahnameh-v3-review/batch-05/hand-anatomy-review.webp",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-05/asset-manifest.json",
+      "qualityScores": "artifacts/shahnameh-v3-review/batch-05/quality-scores.json",
+      "backupManifest": "artifacts/shahnameh-v3-backups/pre-v3-batch-05-2026-12-03/manifest.json",
+      "report": "docs/shahnameh-v3-batches/batch-05-review-2026-12-03.md",
+      "routePaths": [
+        "shahname/fereydoon/sh7",
+        "shahname/fereydoon/sh16"
+      ],
+      "assetPaths": [
+        "public/classics/artwork/sections/shahnameh-41.webp",
+        "public/classics/artwork/sections/shahnameh-42.webp",
+        "public/classics/artwork/sections/shahnameh-43.webp",
+        "public/classics/artwork/sections/shahnameh-44.webp",
+        "public/classics/artwork/sections/shahnameh-45.webp",
+        "public/classics/artwork/sections/shahnameh-46.webp",
+        "public/classics/artwork/sections/shahnameh-47.webp",
+        "public/classics/artwork/sections/shahnameh-48.webp",
+        "public/classics/artwork/sections/shahnameh-49.webp",
+        "public/classics/artwork/sections/shahnameh-50.webp"
+      ],
+      "generationAttempts": 13,
+      "qc": {
+        "contactSheetReviewed": true,
+        "handCropsReviewed": true,
+        "fullSizeViewed": true,
+        "dimensions": "1920x960",
+        "format": "WebP",
+        "mappingVerified": true,
+        "preExistingTargets": 0,
+        "rollbackSnapshotsCreated": 10,
+        "localRoutes": 2,
+        "assetHeadRequests": 10,
+        "allLocalAssetRequests": 10,
+        "production": "not deployed"
+      }
+    },
+    {
+      "batch": 6,
+      "globalOrder": [
+        58,
+        68
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1374",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1375",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1376",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1377",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1378",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1379",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1380",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1381",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1382",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1383"
+      ],
+      "verseBlocks": 582,
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-06/source-verses.json",
+      "artDirection": "artifacts/shahnameh-v3-review/batch-06/art-direction.md",
+      "prompts": "artifacts/shahnameh-v3-review/batch-06/generation-log.md",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-06/contact-sheet.webp",
+      "handReview": "artifacts/shahnameh-v3-review/batch-06/hand-anatomy-review.webp",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-06/asset-manifest.json",
+      "qualityScores": "artifacts/shahnameh-v3-review/batch-06/quality-scores.json",
+      "backupManifest": "artifacts/shahnameh-v3-backups/pre-v3-batch-06-2026-12-03/manifest.json",
+      "report": "docs/shahnameh-v3-batches/batch-06-review-2026-12-03.md",
+      "routePaths": [
+        "shahname/fereydoon/sh17",
+        "shahname/manoochehr/sh6"
+      ],
+      "assetPaths": [
+        "public/classics/artwork/sections/shahname-51.webp",
+        "public/classics/artwork/sections/shahname-52.webp",
+        "public/classics/artwork/sections/shahname-53.webp",
+        "public/classics/artwork/sections/shahname-54.webp",
+        "public/classics/artwork/sections/shahname-55.webp",
+        "public/classics/artwork/sections/shahname-56.webp",
+        "public/classics/artwork/sections/shahname-57.webp",
+        "public/classics/artwork/sections/shahname-58.webp",
+        "public/classics/artwork/sections/shahname-59.webp",
+        "public/classics/artwork/sections/shahname-60.webp"
+      ],
+      "generationAttempts": 14,
+      "qc": {
+        "contactSheetReviewed": true,
+        "handCropsReviewed": true,
+        "fullSizeViewed": true,
+        "dimensions": "1920x960",
+        "format": "WebP",
+        "mappingVerified": true,
+        "preExistingTargets": 0,
+        "rollbackSnapshotsCreated": 10,
+        "localRoutes": 2,
+        "assetHeadRequests": 10,
+        "allLocalAssetRequests": 10,
+        "production": "not deployed"
+      }
+    },
+    {
+      "batch": 7,
+      "globalOrder": [
+        69,
+        78
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1384",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1385",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1386",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1387",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1388",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1389",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1390",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1391",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1392",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1393"
+      ],
+      "verseBlocks": 702,
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-07/source-verses.json",
+      "artDirection": "artifacts/shahnameh-v3-review/batch-07/art-direction.md",
+      "prompts": "artifacts/shahnameh-v3-review/batch-07/generation-log.md",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-07/contact-sheet.webp",
+      "handReview": "artifacts/shahnameh-v3-review/batch-07/hand-anatomy-review.webp",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-07/asset-manifest.json",
+      "qualityScores": "artifacts/shahnameh-v3-review/batch-07/quality-scores.json",
+      "backupManifest": "artifacts/shahnameh-v3-backups/pre-v3-batch-07-2026-12-03/manifest.json",
+      "report": "docs/shahnameh-v3-batches/batch-07-review-2026-12-03.md",
+      "routePaths": [
+        "shahname/manoochehr/sh7",
+        "shahname/manoochehr/sh16"
+      ],
+      "assetPaths": [
+        "public/classics/artwork/sections/shahname-61.webp",
+        "public/classics/artwork/sections/shahname-62.webp",
+        "public/classics/artwork/sections/shahname-63.webp",
+        "public/classics/artwork/sections/shahname-64.webp",
+        "public/classics/artwork/sections/shahname-65.webp",
+        "public/classics/artwork/sections/shahname-66.webp",
+        "public/classics/artwork/sections/shahname-67.webp",
+        "public/classics/artwork/sections/shahname-68.webp",
+        "public/classics/artwork/sections/shahname-69.webp",
+        "public/classics/artwork/sections/shahname-70.webp"
+      ],
+      "generationAttempts": 15,
+      "qc": {
+        "contactSheetReviewed": true,
+        "handCropsReviewed": true,
+        "fullSizeViewed": true,
+        "dimensions": "1920x960",
+        "format": "WebP",
+        "mappingVerified": true,
+        "preExistingTargets": 0,
+        "rollbackSnapshotsCreated": 10,
+        "localRoutes": 2,
+        "assetHeadRequests": 10,
+        "allLocalAssetRequests": 10,
+        "production": "not deployed"
+      }
+    },
+    {
+      "batch": 8,
+      "globalOrder": [
+        79,
+        88
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1394",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1395",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1396",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1397",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1398",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1399",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1400",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1401",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1402",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1403"
+      ],
+      "verseBlocks": 436,
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-08/source-verses.json",
+      "artDirection": "artifacts/shahnameh-v3-review/batch-08/art-direction.md",
+      "prompts": "artifacts/shahnameh-v3-review/batch-08/generation-log.md",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-08/contact-sheet.webp",
+      "handReview": "artifacts/shahnameh-v3-review/batch-08/hand-anatomy-review.webp",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-08/asset-manifest.json",
+      "qualityScores": "artifacts/shahnameh-v3-review/batch-08/quality-scores.json",
+      "backupManifest": "artifacts/shahnameh-v3-backups/pre-v3-batch-08-2026-12-03/manifest.json",
+      "report": "docs/shahnameh-v3-batches/batch-08-review-2026-12-03.md",
+      "routePaths": [
+        "shahname/manoochehr/sh17",
+        "shahname/manoochehr/sh26"
+      ],
+      "assetPaths": [
+        "public/classics/artwork/sections/shahname-71.webp",
+        "public/classics/artwork/sections/shahname-72.webp",
+        "public/classics/artwork/sections/shahname-73.webp",
+        "public/classics/artwork/sections/shahname-74.webp",
+        "public/classics/artwork/sections/shahname-75.webp",
+        "public/classics/artwork/sections/shahname-76.webp",
+        "public/classics/artwork/sections/shahname-77.webp",
+        "public/classics/artwork/sections/shahname-78.webp",
+        "public/classics/artwork/sections/shahname-79.webp",
+        "public/classics/artwork/sections/shahname-80.webp"
+      ],
+      "generationAttempts": 18,
+      "qc": {
+        "contactSheetReviewed": true,
+        "handCropsReviewed": true,
+        "fullSizeViewed": true,
+        "dimensions": "1920x960",
+        "format": "WebP",
+        "mappingVerified": true,
+        "preExistingTargets": 0,
+        "rollbackSnapshotsCreated": 10,
+        "localRoutes": 2,
+        "assetHeadRequests": 10,
+        "allLocalAssetRequests": 10,
+        "production": "not deployed"
+      }
+    },
+    {
+      "batch": 15,
+      "globalOrder": [
+        156,
+        165
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1464",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1465",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1466",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1467",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1468",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1469",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1470",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1471",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1472",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1473"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-15/source-verses.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-15/contact-sheet.webp",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-15/asset-manifest.json",
+      "report": "artifacts/shahnameh-v3-review/batch-15/review-log.md",
+      "routePaths": [
+        "shahname/sohrab/sh6",
+        "shahname/sohrab/sh7",
+        "shahname/sohrab/sh8",
+        "shahname/sohrab/sh9",
+        "shahname/sohrab/sh10",
+        "shahname/sohrab/sh11",
+        "shahname/sohrab/sh12",
+        "shahname/sohrab/sh13",
+        "shahname/sohrab/sh14",
+        "shahname/sohrab/sh15"
+      ],
+      "assetPaths": [
+        "public/classics/artwork/sections/shahname-141.webp",
+        "public/classics/artwork/sections/shahname-142.webp",
+        "public/classics/artwork/sections/shahname-143.webp",
+        "public/classics/artwork/sections/shahname-144.webp",
+        "public/classics/artwork/sections/shahname-145.webp",
+        "public/classics/artwork/sections/shahname-146.webp",
+        "public/classics/artwork/sections/shahname-147.webp",
+        "public/classics/artwork/sections/shahname-148.webp",
+        "public/classics/artwork/sections/shahname-149.webp",
+        "public/classics/artwork/sections/shahname-150.webp"
+      ],
+      "qc": {
+        "dimensions": "1920x960",
+        "format": "WebP",
+        "visualReview": "passed 10/10",
+        "localMappingVerified": true,
+        "contactSheetReviewed": true,
+        "localBackupCreated": true,
+        "production": "not deployed"
+      }
+    },
+    {
+      "batch": 16,
+      "globalOrder": [
+        166,
+        176
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1474",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1475",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1476",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1477",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1478",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1479",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1480",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1481",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1482",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1483"
+      ],
+      "verseBlocks": 1760,
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-16/source-verses.json",
+      "artDirection": "artifacts/shahnameh-v3-review/batch-16/art-direction.md",
+      "generationPrompts": "artifacts/shahnameh-v3-review/batch-16/generation-prompts.md",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-16/contact-sheet.webp",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-16/asset-manifest.json",
+      "report": "artifacts/shahnameh-v3-review/batch-16/review-log.md",
+      "assetPaths": [
+        "public\\classics\\artwork\\sections\\shahname-151.webp",
+        "public\\classics\\artwork\\sections\\shahname-152.webp",
+        "public\\classics\\artwork\\sections\\shahname-153.webp",
+        "public\\classics\\artwork\\sections\\shahname-154.webp",
+        "public\\classics\\artwork\\sections\\shahname-155.webp",
+        "public\\classics\\artwork\\sections\\shahname-156.webp",
+        "public\\classics\\artwork\\sections\\shahname-157.webp",
+        "public\\classics\\artwork\\sections\\shahname-158.webp",
+        "public\\classics\\artwork\\sections\\shahname-159.webp",
+        "public\\classics\\artwork\\sections\\shahname-160.webp"
+      ],
+      "qc": {
+        "dimensions": "1920x960",
+        "format": "WebP",
+        "visualReview": "passed 10/10",
+        "characterConsistency": "Rostam/Sohrab compared to references; Siavash anchored in #159 and carried into #160",
+        "localMappingVerified": true,
+        "contactSheetReviewed": true,
+        "sourcePngsPreserved": true,
+        "production": "not deployed"
+      }
+    },
+    {
+      "batch": 17,
+      "globalOrder": [
+        177,
+        186
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1484",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1485",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1486",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1487",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1488",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1489",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1490",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1491",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1492",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1493"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-17/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-17/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-17/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-17/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "10 selected images and local contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 18,
+      "globalOrder": [
+        187,
+        197
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1494",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1495",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1496",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1497",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1498",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1499",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1500",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1501",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1502",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87954"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-18/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-18/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-18/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-18/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "selected images and local contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 19,
+      "globalOrder": [
+        198,
+        208
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87955",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1503",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87956",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87957",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87958",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87959",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87960",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87961",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87962",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87963"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-19/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-19/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-19/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-19/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "selected images and local contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 20,
+      "globalOrder": [
+        209,
+        218
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87964",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87965",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87966",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87967",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87968",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87969",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87970",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87971",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87972",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87973"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-20/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-20/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-20/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-20/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "selected images and local contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 21,
+      "globalOrder": [
+        219,
+        229
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87974",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87975",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87976",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87977",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87978",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87979",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1504",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87980",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87981",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87982"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-21/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-21/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-21/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-21/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "final contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 22,
+      "globalOrder": [
+        230,
+        239
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87983",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87984",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87985",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87986",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87987",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87988",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87989",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87990",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87991",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87992"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-22/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-22/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-22/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-22/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "selected images and final contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 23,
+      "globalOrder": [
+        240,
+        250
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87993",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87994",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1505",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87995",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87996",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87997",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87998",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:87999",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88000",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88001"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-23/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-23/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-23/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-23/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "selected images and final contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 24,
+      "globalOrder": [
+        251,
+        261
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88002",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88003",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88004",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88005",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88006",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88007",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88008",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88009",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88010",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1506"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-24/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-24/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-24/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-24/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "selected images and final contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 25,
+      "globalOrder": [
+        263,
+        272
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1507",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88011",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88012",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88013",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88014",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88015",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88016",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88017",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88018",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88019"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-25/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-25/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-25/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-25/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "selected images and final contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 26,
+      "globalOrder": [
+        273,
+        283
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88020",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88021",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88022",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88023",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1508",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88024",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88025",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88026",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88027",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88028"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-26/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-26/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-26/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-26/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "selected images and final contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 27,
+      "globalOrder": [
+        284,
+        293
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88029",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88030",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88031",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88032",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88033",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88034",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88035",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88036",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88037",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88038"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-27/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-27/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-27/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-27/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "selected images and final contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 28,
+      "globalOrder": [
+        294,
+        303
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88039",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88040",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88041",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88042",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88043",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88044",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88045",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88046",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88047",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88048"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-28/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-28/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-28/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-28/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "selected images and final contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 29,
+      "globalOrder": [
+        304,
+        313
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88049",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88050",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88051",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88052",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88053",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88054",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88055",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88056",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88057",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88058"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-29/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-29/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-29/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-29/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "selected images and final contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 30,
+      "globalOrder": [
+        314,
+        324
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88059",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88060",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1509",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88061",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88062",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88063",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88064",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88065",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88066",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88067"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-30/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-30/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-30/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-30/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "selected images and final contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 31,
+      "globalOrder": [
+        325,
+        334
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88068",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88069",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88070",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88071",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88072",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88073",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88074",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88075",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88076",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88077"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-31/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-31/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-31/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-31/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "selected images and final contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 32,
+      "globalOrder": [
+        335,
+        344
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88078",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88079",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88080",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88081",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88082",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88083",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88084",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88085",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88086",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88087"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-32/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-32/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-32/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-32/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "selected images and final contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 33,
+      "globalOrder": [
+        345,
+        354
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88088",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88089",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88090",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88091",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88092",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88093",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88094",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88095",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88096",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88097"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-33/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-33/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-33/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-33/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "selected images and final contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 34,
+      "globalOrder": [
+        355,
+        365
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88098",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88099",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88100",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88101",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88102",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88103",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88104",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88105",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:88106",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1510"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-34/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-34/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-34/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-34/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "selected images and final contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 35,
+      "globalOrder": [
+        366,
+        375
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1511",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1512",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1513",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1514",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1515",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1516",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1517",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1518",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1519",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1520"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-35/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-35/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-35/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-35/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "style-corrected contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 36,
+      "globalOrder": [
+        376,
+        386
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1521",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1522",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1523",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1524",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1525",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1526",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1527",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1528",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1529",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1530"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-36/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-36/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-36/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-36/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 37,
+      "globalOrder": [
+        387,
+        396
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1531",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1532",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1533",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1534",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1535",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1536",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1537",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1538",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1539",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1540"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-37/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-37/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-37/contact-revised.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-37/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 38,
+      "globalOrder": [
+        397,
+        406
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1541",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1542",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1543",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1544",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1545",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1546",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1547",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1548",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1549",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1550"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-38/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-38/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-38/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-38/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 39,
+      "globalOrder": [
+        407,
+        417
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1551",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1552",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1553",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1554",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1555",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1556",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1557",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1558",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1559",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1560"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-39/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-39/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-39/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-39/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 40,
+      "globalOrder": [
+        418,
+        427
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1561",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1562",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1563",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1564",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1565",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1566",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1567",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1568",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1569",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1570"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-40/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-40/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-40/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-40/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 41,
+      "globalOrder": [
+        428,
+        438
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1571",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1572",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1573",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1574",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1575",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1576",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1577",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1578",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1579",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1580"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-41/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-41/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-41/contact-draft.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-41/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 42,
+      "globalOrder": [
+        439,
+        448
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1581",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1582",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1583",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1584",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1585",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1586",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1587",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1588",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1589",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1590"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-42/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-42/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-42/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-42/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 43,
+      "globalOrder": [
+        449,
+        458
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1591",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1592",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1593",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1594",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1595",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1596",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1597",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1598",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1599",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1600"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-43/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-43/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-43/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-43/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 44,
+      "globalOrder": [
+        459,
+        469
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1601",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1602",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1603",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1604",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1605",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1606",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1607",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1608",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1609",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1610"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-44/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-44/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-44/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-44/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 45,
+      "globalOrder": [
+        470,
+        481
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1611",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1612",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1613",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1614",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1615",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1616",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1617",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1618",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1619",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1620"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-45/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-45/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-45/contact-draft.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-45/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 46,
+      "globalOrder": [
+        482,
+        493
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1621",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1622",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1623",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1624",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1625",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1626",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1627",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1628",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1629",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1630"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-46/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-46/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-46/contact-draft.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-46/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 47,
+      "globalOrder": [
+        494,
+        504
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1631",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1632",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1633",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1634",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1635",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1636",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1637",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1638",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1639",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1640"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-47/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-47/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-47/contact-draft.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-47/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 48,
+      "globalOrder": [
+        505,
+        514
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1641",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1642",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1643",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1644",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1645",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1646",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1647",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1648",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1649",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1650"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-48/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-48/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-48/contact-draft.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-48/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 49,
+      "globalOrder": [
+        515,
+        524
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1651",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1652",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1653",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1654",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1655",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1656",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1657",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1658",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1659",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1660"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-49/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-49/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-49/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-49/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 50,
+      "globalOrder": [
+        525,
+        534
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1661",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1662",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1663",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1664",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1665",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1666",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1667",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1668",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1669",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1670"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-50/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-50/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-50/contact.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-50/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 51,
+      "globalOrder": [
+        535,
+        544
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1671",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1672",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1673",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1674",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1675",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1676",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1677",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1678",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1679",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1680"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-51/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-51/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-51/contact.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-51/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 52,
+      "globalOrder": [
+        545,
+        555
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1681",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1682",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1683",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1684",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1685",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1686",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1687",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1688",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1689",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1690"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-52/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-52/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-52/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-52/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 53,
+      "globalOrder": [
+        556,
+        565
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1691",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1692",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1693",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1694",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1695",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1696",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1697",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1698",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1699",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1700"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-53/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-53/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-53/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-53/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 54,
+      "globalOrder": [
+        566,
+        576
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1701",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1702",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1703",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1704",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1705",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1706",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1707",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1708",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1709",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1710"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-54/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-54/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-54/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-54/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 55,
+      "globalOrder": [
+        577,
+        586
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1711",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1712",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1713",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1714",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1715",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1716",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1717",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1718",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1719",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1720"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-55/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-55/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-55/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-55/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 56,
+      "globalOrder": [
+        587,
+        601
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1721",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1722",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1723",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1724",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1725",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1726",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1727",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1728",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1729",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1730"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-56/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-56/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-56/contact.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-56/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 57,
+      "globalOrder": [
+        603,
+        614
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1731",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1732",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1733",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1734",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1735",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1736",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1737",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1738",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1739",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1740"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-57/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-57/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-57/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-57/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 58,
+      "globalOrder": [
+        615,
+        626
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1741",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1742",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1743",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1744",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1745",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1746",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1747",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1748",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1750",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1751"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-58/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-58/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-58/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-58/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 59,
+      "globalOrder": [
+        628,
+        638
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1752",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1753",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1754",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1755",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1756",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1757",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1758",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1759",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1760",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1761"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-59/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-59/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-59/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-59/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 60,
+      "globalOrder": [
+        639,
+        649
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1762",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1763",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1764",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1765",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1766",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1767",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1768",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1769",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1770",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1771"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-60/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-60/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-60/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-60/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 61,
+      "globalOrder": [
+        650,
+        659
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1772",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1773",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1774",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1775",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1776",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1777",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1778",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1779",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1780",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1781"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-61/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-61/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-61/contact-final.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-61/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 62,
+      "globalOrder": [
+        660,
+        669
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1782",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1783",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1784",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1785",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1786",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1787",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1788",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1789",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1790",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1791"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-62/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-62/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-62/contact.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-62/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 63,
+      "globalOrder": [
+        670,
+        679
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1792",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1793",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1794",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1795",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1796",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1797",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1798",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1799",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1800",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1801"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-63/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-63/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-63/contact.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-63/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 64,
+      "globalOrder": [
+        680,
+        689
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1802",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1803",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1804",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1805",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1806",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1807",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1808",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1809",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1810",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1811"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-64/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-64/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-64/contact.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-64/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 65,
+      "globalOrder": [
+        690,
+        701
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1812",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1813",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1814",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1815",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1816",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1817",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1818",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1819",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1820",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1821"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-65/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-65/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-65/contact.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-65/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 66,
+      "globalOrder": [
+        703,
+        712
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1822",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1823",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1824",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1825",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1826",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1827",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1828",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1829",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1830",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1831"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-66/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-66/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-66/contact.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-66/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 0,
+        "production": false
+      }
+    },
+    {
+      "batch": 67,
+      "globalOrder": [
+        713,
+        722
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1832",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1833",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151724",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151725",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151726",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151727",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151728",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151729",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151730",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151731"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-67/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-67/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-67/contact.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-67/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 0,
+        "production": false
+      }
+    },
+    {
+      "batch": 68,
+      "globalOrder": [
+        723,
+        732
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151732",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151733",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151734",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151735",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151736",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151737",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151738",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151739",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151740",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151741"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-68/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-68/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-68/contact.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-68/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 69,
+      "globalOrder": [
+        733,
+        742
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151742",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151743",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151744",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151745",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151746",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151747",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151748",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151749",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151750",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151751"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-69/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-69/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-69/contact.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-69/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 70,
+      "globalOrder": [
+        743,
+        752
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151752",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151753",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151754",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151755",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151756",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151757",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151758",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151759",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151760",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151761"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-70/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-70/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-70/contact.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-70/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 71,
+      "globalOrder": [
+        753,
+        762
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151762",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151763",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151764",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151765",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151766",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151767",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151768",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151769",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151770",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151771"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-71/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-71/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-71/contact.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-71/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 72,
+      "globalOrder": [
+        763,
+        772
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151772",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151773",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151774",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151775",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151776",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151777",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151778",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151779",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151780",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151781"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-72/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-72/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-72/contact.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-72/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 73,
+      "globalOrder": [
+        773,
+        782
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151782",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151783",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151784",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151785",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151786",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151787",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151788",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151789",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151790",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151791"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-73/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-73/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-73/contact.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-73/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 74,
+      "globalOrder": [
+        783,
+        792
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151792",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151793",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151794",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151795",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151796",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151797",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151798",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151799",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151800",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151801"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-74/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-74/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-74/contact.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-74/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 75,
+      "globalOrder": [
+        793,
+        803
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151802",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:151803",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1834",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1835",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:52170",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:52171",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:52172",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:52173",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:52174",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:52175"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-75/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-75/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-75/contact.webp",
+      "localRouteQa": "artifacts/shahnameh-v3-review/batch-75/local-route-qa.json",
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "restrained-style contact sheet reviewed",
+        "localMappingVerified": true,
+        "localRouteChecks": 20,
+        "production": false
+      }
+    },
+    {
+      "batch": 76,
+      "globalOrder": [
+        804,
+        814
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:52176",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:52177",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1836",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1837",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1838",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1839",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1840",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1841",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1842",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1843"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-76/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-76/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-76/contact.webp",
+      "report": "artifacts/shahnameh-v3-review/batch-76/review-log.md",
+      "assetPaths": [
+        "public/classics/artwork/sections/shahname-751.webp",
+        "public/classics/artwork/sections/shahname-752.webp",
+        "public/classics/artwork/sections/shahname-753.webp",
+        "public/classics/artwork/sections/shahname-754.webp",
+        "public/classics/artwork/sections/shahname-755.webp",
+        "public/classics/artwork/sections/shahname-756.webp",
+        "public/classics/artwork/sections/shahname-757.webp",
+        "public/classics/artwork/sections/shahname-758.webp",
+        "public/classics/artwork/sections/shahname-759.webp",
+        "public/classics/artwork/sections/shahname-760.webp"
+      ],
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "contact sheet reviewed; local routes and image responses verified",
+        "localMappingVerified": true,
+        "production": false,
+        "localRouteChecks": 10
+      }
+    },
+    {
+      "batch": 77,
+      "globalOrder": [
+        815,
+        824
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1844",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1845",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1846",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1847",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1848",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1849",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1850",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1851",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1852",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1853"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-77/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-77/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-77/contact.webp",
+      "report": "artifacts/shahnameh-v3-review/batch-77/review-log.md",
+      "assetPaths": [
+        "public/classics/artwork/sections/shahname-761.webp",
+        "public/classics/artwork/sections/shahname-762.webp",
+        "public/classics/artwork/sections/shahname-763.webp",
+        "public/classics/artwork/sections/shahname-764.webp",
+        "public/classics/artwork/sections/shahname-765.webp",
+        "public/classics/artwork/sections/shahname-766.webp",
+        "public/classics/artwork/sections/shahname-767.webp",
+        "public/classics/artwork/sections/shahname-768.webp",
+        "public/classics/artwork/sections/shahname-769.webp",
+        "public/classics/artwork/sections/shahname-770.webp"
+      ],
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "contact sheet reviewed; local routes and image responses verified",
+        "localMappingVerified": true,
+        "localRouteChecks": 10,
+        "production": false
+      }
+    },
+    {
+      "batch": 78,
+      "globalOrder": [
+        825,
+        834
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1854",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1855",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1856",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1857",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1858",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1859",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1860",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1861",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1862",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1863"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-78/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-78/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-78/contact.webp",
+      "report": "artifacts/shahnameh-v3-review/batch-78/review-log.md",
+      "assetPaths": [
+        "public/classics/artwork/sections/shahname-771.webp",
+        "public/classics/artwork/sections/shahname-772.webp",
+        "public/classics/artwork/sections/shahname-773.webp",
+        "public/classics/artwork/sections/shahname-774.webp",
+        "public/classics/artwork/sections/shahname-775.webp",
+        "public/classics/artwork/sections/shahname-776.webp",
+        "public/classics/artwork/sections/shahname-777.webp",
+        "public/classics/artwork/sections/shahname-778.webp",
+        "public/classics/artwork/sections/shahname-779.webp",
+        "public/classics/artwork/sections/shahname-780.webp"
+      ],
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "contact sheet reviewed; local routes and image responses verified",
+        "localMappingVerified": true,
+        "localRouteChecks": 10,
+        "production": false
+      }
+    },
+    {
+      "batch": 79,
+      "globalOrder": [
+        835,
+        844
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1864",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1865",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1866",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1867",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1868",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1869",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1870",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1871",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1872",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1873"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-79/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-79/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-79/contact.webp",
+      "report": "artifacts/shahnameh-v3-review/batch-79/review-log.md",
+      "assetPaths": [
+        "public/classics/artwork/sections/shahname-781.webp",
+        "public/classics/artwork/sections/shahname-782.webp",
+        "public/classics/artwork/sections/shahname-783.webp",
+        "public/classics/artwork/sections/shahname-784.webp",
+        "public/classics/artwork/sections/shahname-785.webp",
+        "public/classics/artwork/sections/shahname-786.webp",
+        "public/classics/artwork/sections/shahname-787.webp",
+        "public/classics/artwork/sections/shahname-788.webp",
+        "public/classics/artwork/sections/shahname-789.webp",
+        "public/classics/artwork/sections/shahname-790.webp"
+      ],
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "contact sheet reviewed; local routes and image responses verified",
+        "localMappingVerified": true,
+        "localRouteChecks": 10,
+        "production": false
+      }
+    },
+    {
+      "batch": 80,
+      "globalOrder": [
+        845,
+        854
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1874",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1875",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1876",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1877",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1878",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1879",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1880",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1881",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1882",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1883"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-80/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-80/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-80/contact.webp",
+      "report": "artifacts/shahnameh-v3-review/batch-80/review-log.md",
+      "assetPaths": [
+        "public/classics/artwork/sections/shahname-791.webp",
+        "public/classics/artwork/sections/shahname-792.webp",
+        "public/classics/artwork/sections/shahname-793.webp",
+        "public/classics/artwork/sections/shahname-794.webp",
+        "public/classics/artwork/sections/shahname-795.webp",
+        "public/classics/artwork/sections/shahname-796.webp",
+        "public/classics/artwork/sections/shahname-797.webp",
+        "public/classics/artwork/sections/shahname-798.webp",
+        "public/classics/artwork/sections/shahname-799.webp",
+        "public/classics/artwork/sections/shahname-800.webp"
+      ],
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "contact sheet reviewed; local routes and image responses verified",
+        "localMappingVerified": true,
+        "localRouteChecks": 10,
+        "production": false
+      }
+    },
+    {
+      "batch": 81,
+      "globalOrder": [
+        855,
+        864
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1884",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1885",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1886",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1887",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1888",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1889",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1890",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1891",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1892",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1893"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-81/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-81/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-81/contact.webp",
+      "report": "artifacts/shahnameh-v3-review/batch-81/review-log.md",
+      "assetPaths": [
+        "public/classics/artwork/sections/shahname-801.webp",
+        "public/classics/artwork/sections/shahname-802.webp",
+        "public/classics/artwork/sections/shahname-803.webp",
+        "public/classics/artwork/sections/shahname-804.webp",
+        "public/classics/artwork/sections/shahname-805.webp",
+        "public/classics/artwork/sections/shahname-806.webp",
+        "public/classics/artwork/sections/shahname-807.webp",
+        "public/classics/artwork/sections/shahname-808.webp",
+        "public/classics/artwork/sections/shahname-809.webp",
+        "public/classics/artwork/sections/shahname-810.webp"
+      ],
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "contact sheet reviewed; local routes and image responses verified",
+        "localMappingVerified": true,
+        "localRouteChecks": 10,
+        "production": false
+      }
+    },
+    {
+      "batch": 82,
+      "globalOrder": [
+        865,
+        874
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1894",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1895",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1896",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1897",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1898",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1899",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1900",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1901",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1902",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1903"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-82/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-82/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-82/contact.webp",
+      "report": "artifacts/shahnameh-v3-review/batch-82/review-log.md",
+      "assetPaths": [
+        "public/classics/artwork/sections/shahname-811.webp",
+        "public/classics/artwork/sections/shahname-812.webp",
+        "public/classics/artwork/sections/shahname-813.webp",
+        "public/classics/artwork/sections/shahname-814.webp",
+        "public/classics/artwork/sections/shahname-815.webp",
+        "public/classics/artwork/sections/shahname-816.webp",
+        "public/classics/artwork/sections/shahname-817.webp",
+        "public/classics/artwork/sections/shahname-818.webp",
+        "public/classics/artwork/sections/shahname-819.webp",
+        "public/classics/artwork/sections/shahname-820.webp"
+      ],
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "contact sheet reviewed; local routes and image responses verified",
+        "localMappingVerified": true,
+        "localRouteChecks": 10,
+        "production": false
+      }
+    },
+    {
+      "batch": 83,
+      "globalOrder": [
+        875,
+        885
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1904",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1905",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1906",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1907",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1908",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1909",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1910",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1911",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1912",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1913"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-83/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-83/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-83/contact.webp",
+      "report": "artifacts/shahnameh-v3-review/batch-83/review-log.md",
+      "assetPaths": [
+        "public/classics/artwork/sections/shahname-821.webp",
+        "public/classics/artwork/sections/shahname-822.webp",
+        "public/classics/artwork/sections/shahname-823.webp",
+        "public/classics/artwork/sections/shahname-824.webp",
+        "public/classics/artwork/sections/shahname-825.webp",
+        "public/classics/artwork/sections/shahname-826.webp",
+        "public/classics/artwork/sections/shahname-827.webp",
+        "public/classics/artwork/sections/shahname-828.webp",
+        "public/classics/artwork/sections/shahname-829.webp",
+        "public/classics/artwork/sections/shahname-830.webp"
+      ],
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "contact sheet reviewed; local routes and image responses verified",
+        "localMappingVerified": true,
+        "localRouteChecks": 10,
+        "production": false
+      }
+    },
+    {
+      "batch": 84,
+      "globalOrder": [
+        886,
+        900
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1914",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1915",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1916",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1917",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1918",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1919",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1920",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1921",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1922",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1923"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-84/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-84/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-84/contact.webp",
+      "report": "artifacts/shahnameh-v3-review/batch-84/review-log.md",
+      "assetPaths": [
+        "public/classics/artwork/sections/shahname-831.webp",
+        "public/classics/artwork/sections/shahname-832.webp",
+        "public/classics/artwork/sections/shahname-833.webp",
+        "public/classics/artwork/sections/shahname-834.webp",
+        "public/classics/artwork/sections/shahname-835.webp",
+        "public/classics/artwork/sections/shahname-836.webp",
+        "public/classics/artwork/sections/shahname-837.webp",
+        "public/classics/artwork/sections/shahname-838.webp",
+        "public/classics/artwork/sections/shahname-839.webp",
+        "public/classics/artwork/sections/shahname-840.webp"
+      ],
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "contact sheet reviewed; local routes and image responses verified",
+        "localMappingVerified": true,
+        "localRouteChecks": 10,
+        "production": false
+      }
+    },
+    {
+      "batch": 85,
+      "globalOrder": [
+        902,
+        911
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1924",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1925",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1926",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1927",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1928",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1929",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1930",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1931",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1932",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1933"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-85/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-85/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-85/contact.webp",
+      "report": "artifacts/shahnameh-v3-review/batch-85/review-log.md",
+      "assetPaths": [
+        "public/classics/artwork/sections/shahname-841.webp",
+        "public/classics/artwork/sections/shahname-842.webp",
+        "public/classics/artwork/sections/shahname-843.webp",
+        "public/classics/artwork/sections/shahname-844.webp",
+        "public/classics/artwork/sections/shahname-845.webp",
+        "public/classics/artwork/sections/shahname-846.webp",
+        "public/classics/artwork/sections/shahname-847.webp",
+        "public/classics/artwork/sections/shahname-848.webp",
+        "public/classics/artwork/sections/shahname-849.webp",
+        "public/classics/artwork/sections/shahname-850.webp"
+      ],
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "contact sheet reviewed; local routes and image responses verified",
+        "localMappingVerified": true,
+        "localRouteChecks": 10,
+        "production": false
+      }
+    },
+    {
+      "batch": 86,
+      "globalOrder": [
+        912,
+        918
+      ],
+      "sectionIds": [
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1934",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1935",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1936",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1937",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1938",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1939",
+        "shahnameh-ganjoor-d275703c5b53:s:poem:1940"
+      ],
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-86/local-verses.json",
+      "assetManifest": "artifacts/shahnameh-v3-review/batch-86/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-86/contact.webp",
+      "report": "artifacts/shahnameh-v3-review/batch-86/review-log.md",
+      "assetPaths": [
+        "public/classics/artwork/sections/shahname-851.webp",
+        "public/classics/artwork/sections/shahname-852.webp",
+        "public/classics/artwork/sections/shahname-853.webp",
+        "public/classics/artwork/sections/shahname-854.webp",
+        "public/classics/artwork/sections/shahname-855.webp",
+        "public/classics/artwork/sections/shahname-856.webp",
+        "public/classics/artwork/sections/shahname-857.webp"
+      ],
+      "qc": {
+        "dimensions": "1728x864",
+        "format": "WebP",
+        "visualReview": "contact sheet reviewed; local routes and image responses verified",
+        "localMappingVerified": true,
+        "localRouteChecks": 7,
+        "production": false
+      }
+    }
+  ],
+  "next": {
+    "batch": 21,
+    "afterGlobalOrder": 218,
+    "startSection": {
+      "globalOrder": 219,
+      "id": "shahnameh-ganjoor-d275703c5b53:s:poem:87974",
+      "title": "بخش ۲۰ - نامهٔ سوگ و خشم کیخسرو بر کشته شدن فرود، سپردن سپاه به فریبرز و بند کردن طوس",
+      "path": "shahname/forood/sh20"
+    },
+    "instruction": "متن ده بخش و مراجع شخصیت‌ها را بخوان؛ از تصویر ۲۰۱ ادامه بده."
+  },
+  "notes": [
+    "از پنج نمونهٔ اولیه، نمونهٔ ۱ و ۲ پس از QC در بخش‌های سازگار استفاده شدند؛ تصویر کاوه با پس‌زمینهٔ برفی و نمونه‌های ناسازگار متصل نشدند.",
+    "بنرهای ۴۱ تا ۵۰ پیش از دستهٔ ۵ وجود نداشتند؛ هر ده تصویر برای rollback snapshot شدند.",
+    "در دستهٔ ۵ سه ساخت برفی/تکراری رد و جایگزین شدند.",
+    "بنرهای ۵۱ تا ۶۰ پیش از دستهٔ ۶ وجود نداشتند؛ هر ده تصویر برای rollback snapshot شدند.",
+    "در دستهٔ ۶ چهار ساخت اولیه به‌سبب تکرار تالار/ایوان یا پس‌زمینهٔ برفی رد و جایگزین شدند.",
+    "نسبت مشترک بنر ۲:۱ است.",
+    "هیچ deploy یا انتشار Production انجام نشده است.",
+    "بنرهای ۶۱ تا ۷۰ پیش از دستهٔ ۷ وجود نداشتند؛ هر ده تصویر به همراه SHA-256 برای rollback snapshot شدند.",
+    "در دستهٔ ۷ پنج ساخت نامتناسب/برفی رد و جایگزین شدند.",
+    "بنرهای ۷۱ تا ۸۰ پیش از دستهٔ ۸ وجود نداشتند؛ هر ده تصویر به همراه SHA-256 برای rollback snapshot شدند.",
+    "در دستهٔ ۸ یک نسخهٔ پیشگویی تکراری و یک نسخهٔ پاسخ معماها کنار گذاشته شد؛ تصاویر جایگزین پس از QC متصل شدند.",
+    "ممیزی V3.1 بنرهای ۵۴ تا ۹۰ انجام شد: گروه A=۱، گروه B=۳۵، گروه C=۱؛ گزارش و پنج جفت قبل/بعد در artifacts/shahnameh-v3-review/v3.1-audit ثبت شدند.",
+    "دستهٔ ۹ فقط در مرحلهٔ آماده‌سازی است و متصل یا نصب نشده است.",
+    "کاربر بازبینی را از داستان فریدون به بعد گسترش داد و بازطراحی بنر ۲۶ را الزامی کرد؛ نسخهٔ V3.1 بنر ۲۶ فقط Draft است و فایل قبلی حفظ شده است.",
+    "نسبت بنر ۲:۱ بر اساس انتخاب کاربر حفظ می‌شود؛ هیچ تغییر UI یا Production مجاز نیست."
+  ],
+  "v31LocalRevisionBatches": [
+    {
+      "batch": 4,
+      "bannerRange": [
+        31,
+        40
+      ],
+      "revisedBanners": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        40
+      ],
+      "retainedAfterReview": [
+        31,
+        32,
+        39
+      ],
+      "reviewLog": "artifacts/shahnameh-v3-review/v3.1-audit/v31-batch04-revisions.md",
+      "manifest": "artifacts/shahnameh-v3-review/v3.1-audit/v31-batch04-revisions.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/v3.1-audit/v31-batch04-revisions-before-after.webp",
+      "status": "visual-qc-passed-local-draft",
+      "connectedToSite": false,
+      "production": false,
+      "backupManifest": "artifacts/shahnameh-v3-backups/v31-pre-revisions-batch-04-2026-12-03/manifest.json"
+    },
+    {
+      "batch": 5,
+      "bannerRange": [
+        41,
+        50
+      ],
+      "revisedBanners": [
+        41,
+        42,
+        44,
+        45,
+        47,
+        49,
+        50
+      ],
+      "retainedAfterReview": [
+        43,
+        46,
+        48
+      ],
+      "reviewLog": "artifacts/shahnameh-v3-review/v3.1-audit/v31-batch05-revisions.md",
+      "manifest": "artifacts/shahnameh-v3-review/v3.1-audit/v31-batch05-revisions.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/v3.1-audit/v31-batch05-revisions-before-after.webp",
+      "backupManifest": "artifacts/shahnameh-v3-backups/v31-pre-revisions-batch-05-2026-12-03/manifest.json",
+      "status": "visual-qc-passed-local-draft",
+      "connectedToSite": false,
+      "production": false
+    },
+    {
+      "batch": 6,
+      "bannerRange": [
+        51,
+        60
+      ],
+      "revisedBanners": [
+        51,
+        53,
+        55,
+        57,
+        58,
+        59,
+        60
+      ],
+      "retainedAfterReview": [
+        52,
+        54,
+        56
+      ],
+      "reviewLog": "artifacts/shahnameh-v3-review/v3.1-audit/v31-batch06-revisions.md",
+      "manifest": "artifacts/shahnameh-v3-review/v3.1-audit/v31-batch06-revisions.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/v3.1-audit/v31-batch06-revisions-before-after.webp",
+      "backupManifest": "artifacts/shahnameh-v3-backups/v31-pre-revisions-batch-06-2026-12-03/manifest.json",
+      "status": "visual-qc-passed-local-draft",
+      "connectedToSite": false,
+      "production": false,
+      "qc": {
+        "dimensionsVerified": true,
+        "generatedAssetHashesVerified": true,
+        "sourceBackupsVerified": true,
+        "comparisonSheetReviewed": true,
+        "characterBibleUpdated": true,
+        "connectedToSite": false,
+        "production": false
+      }
+    },
+    {
+      "batch": 7,
+      "bannerRange": [
+        61,
+        70
+      ],
+      "revisedBanners": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      "retainedAfterReview": [],
+      "reviewLog": "artifacts/shahnameh-v3-review/v3.1-audit/v31-batch07-revisions.md",
+      "manifest": "artifacts/shahnameh-v3-review/v3.1-audit/v31-batch07-revisions.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/v3.1-audit/v31-batch07-revisions-before-after.webp",
+      "backupManifest": "artifacts/shahnameh-v3-backups/v31-pre-revisions-batch-07-2026-12-03/manifest.json",
+      "status": "visual-qc-passed-local-draft",
+      "connectedToSite": false,
+      "production": false,
+      "qc": {
+        "dimensionsVerified": true,
+        "generatedAssetHashesVerified": true,
+        "sourceBackupsVerified": true,
+        "comparisonSheetReviewed": true,
+        "characterBibleUpdated": true,
+        "connectedToSite": false,
+        "production": false
+      }
+    },
+    {
+      "batch": 8,
+      "bannerRange": [
+        71,
+        80
+      ],
+      "revisedBanners": [
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "retainedAfterReview": [],
+      "reviewLog": "artifacts/shahnameh-v3-review/v3.1-audit/v31-batch08-revisions.md",
+      "manifest": "artifacts/shahnameh-v3-review/v3.1-audit/v31-batch08-revisions.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/v3.1-audit/v31-batch08-revisions-before-after.webp",
+      "backupManifest": "artifacts/shahnameh-v3-backups/v31-pre-revisions-batch-08-2026-12-03/manifest.json",
+      "status": "visual-qc-passed-local-draft",
+      "connectedToSite": false,
+      "production": false,
+      "qc": {
+        "dimensionsVerified": true,
+        "generatedAssetHashesVerified": true,
+        "sourceBackupsVerified": true,
+        "comparisonSheetReviewed": true,
+        "characterBibleUpdated": true,
+        "connectedToSite": false,
+        "production": false
+      }
+    },
+    {
+      "batch": 9,
+      "bannerRange": [
+        81,
+        90
+      ],
+      "revisedBanners": [
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "retainedAfterReview": [],
+      "reviewLog": "artifacts/shahnameh-v3-review/v3.1-audit/v31-batch09-revisions.md",
+      "manifest": "artifacts/shahnameh-v3-review/v3.1-audit/v31-batch09-revisions.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/v3.1-audit/v31-batch09-revisions-before-after.webp",
+      "backupManifest": "artifacts/shahnameh-v3-backups/v31-pre-revisions-batch-09-2026-12-03/manifest.json",
+      "status": "visual-qc-passed-local-draft",
+      "connectedToSite": false,
+      "production": false,
+      "qc": {
+        "dimensionsVerified": true,
+        "generatedAssetHashesVerified": true,
+        "sourceBackupsVerified": true,
+        "comparisonSheetReviewed": true,
+        "visualQcFinal": true,
+        "connectedToSite": false,
+        "production": false
+      }
+    },
+    {
+      "batch": 10,
+      "bannerRange": [
+        91,
+        100
+      ],
+      "generatedBanners": [
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
+      ],
+      "reviewLog": "artifacts/shahnameh-v3-review/batch-10/review-log.md",
+      "manifest": "artifacts/shahnameh-v3-review/batch-10/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-10/contact-sheet.webp",
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-10/source-verses.json",
+      "localSourceVerses": "artifacts/shahnameh-v3-review/batch-10/local-source-verses.json",
+      "status": "visual-qc-passed-local-draft",
+      "qc": {
+        "dimensionsVerified": true,
+        "generatedAssetHashesVerified": true,
+        "sourceTextReviewedOnGanjoor": true,
+        "comparisonSheetReviewed": true,
+        "visualQcFinal": true,
+        "previousLocalBannersAvailable": false,
+        "previousBannerBackupRequired": false,
+        "localSectionIdMappingVerified": false,
+        "connectedToSite": false,
+        "production": false
+      },
+      "connectedToSite": false,
+      "production": false
+    },
+    {
+      "batch": 11,
+      "bannerRange": [
+        101,
+        110
+      ],
+      "generatedBanners": [
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+      ],
+      "reviewLog": "artifacts/shahnameh-v3-review/batch-11/review-log.md",
+      "manifest": "artifacts/shahnameh-v3-review/batch-11/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-11/contact-sheet.webp",
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-11/source-verses.json",
+      "status": "visual-qc-passed-local-draft",
+      "qc": {
+        "dimensionsVerified": true,
+        "generatedAssetHashesVerified": true,
+        "generatedSourceBackupsVerified": true,
+        "sourceTextReviewedOnGanjoor": true,
+        "comparisonSheetReviewed": true,
+        "visualQcFinal": true,
+        "previousLocalBannersAvailable": false,
+        "previousBannerBackupRequired": false,
+        "localSectionIdMappingVerified": false,
+        "connectedToSite": false,
+        "production": false
+      },
+      "connectedToSite": false,
+      "production": false
+    },
+    {
+      "batch": 12,
+      "bannerRange": [
+        111,
+        120
+      ],
+      "generatedBanners": [
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "reviewLog": "artifacts/shahnameh-v3-review/batch-12/review-log.md",
+      "manifest": "artifacts/shahnameh-v3-review/batch-12/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-12/contact-sheet.webp",
+      "sourceVerses": "artifacts/shahnameh-v3-review/batch-12/source-verses.json",
+      "status": "visual-qc-passed-local-draft",
+      "qc": {
+        "dimensionsVerified": true,
+        "generatedAssetHashesVerified": true,
+        "generatedSourceBackupsVerified": true,
+        "sourceTextReviewedOnGanjoor": true,
+        "comparisonSheetReviewed": true,
+        "visualQcFinal": true,
+        "previousLocalBannersAvailable": false,
+        "previousBannerBackupRequired": false,
+        "localSectionIdMappingVerified": false,
+        "connectedToSite": false,
+        "production": false
+      },
+      "connectedToSite": false,
+      "production": false
+    }
+  ],
+  "nextBatchCheckpoint": {
+    "batch": null,
+    "bannerRange": [],
+    "nextBanner": null,
+    "status": "complete",
+    "nextGlobalOrder": 919,
+    "production": false
+  },
+  "localDraftBatches": [
+    {
+      "batch": 13,
+      "bannerRange": [
+        121,
+        130
+      ],
+      "status": "local-connected",
+      "manifest": "artifacts/shahnameh-v3-review/batch-13/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-13/contact-sheet.webp",
+      "connectedToSite": true,
+      "production": false
+    },
+    {
+      "batch": 14,
+      "bannerRange": [
+        131,
+        140
+      ],
+      "status": "local-connected",
+      "manifest": "artifacts/shahnameh-v3-review/batch-14/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-14/contact-sheet.webp",
+      "connectedToSite": true,
+      "production": false
+    },
+    {
+      "batch": 15,
+      "bannerRange": [
+        141,
+        150
+      ],
+      "status": "local-connected",
+      "manifest": "artifacts/shahnameh-v3-review/batch-15/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-15/contact-sheet.webp",
+      "connectedToSite": true,
+      "production": false
+    },
+    {
+      "batch": 16,
+      "bannerRange": [
+        151,
+        160
+      ],
+      "status": "local-connected",
+      "manifest": "artifacts/shahnameh-v3-review/batch-16/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-16/contact-sheet.webp",
+      "connectedToSite": true,
+      "production": false
+    },
+    {
+      "batch": 17,
+      "bannerRange": [
+        161,
+        170
+      ],
+      "status": "local-connected",
+      "manifest": "artifacts/shahnameh-v3-review/batch-17/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-17/contact-final.webp",
+      "connectedToSite": true,
+      "production": false
+    },
+    {
+      "batch": 18,
+      "bannerRange": [
+        171,
+        180
+      ],
+      "status": "local-connected",
+      "manifest": "artifacts/shahnameh-v3-review/batch-18/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-18/contact-final.webp",
+      "connectedToSite": true,
+      "production": false
+    },
+    {
+      "batch": 19,
+      "bannerRange": [
+        181,
+        190
+      ],
+      "status": "local-connected",
+      "manifest": "artifacts/shahnameh-v3-review/batch-19/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-19/contact-final.webp",
+      "connectedToSite": true,
+      "production": false
+    },
+    {
+      "batch": 20,
+      "bannerRange": [
+        191,
+        200
+      ],
+      "status": "local-connected",
+      "manifest": "artifacts/shahnameh-v3-review/batch-20/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-20/contact-final.webp",
+      "connectedToSite": true,
+      "production": false
+    },
+    {
+      "batch": 76,
+      "bannerRange": [
+        751,
+        760
+      ],
+      "status": "local-connected",
+      "manifest": "artifacts/shahnameh-v3-review/batch-76/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-76/contact.webp",
+      "connectedToSite": true,
+      "production": false
+    },
+    {
+      "batch": 77,
+      "bannerRange": [
+        761,
+        770
+      ],
+      "status": "local-connected",
+      "manifest": "artifacts/shahnameh-v3-review/batch-77/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-77/contact.webp",
+      "connectedToSite": true,
+      "production": false
+    },
+    {
+      "batch": 78,
+      "bannerRange": [
+        771,
+        780
+      ],
+      "status": "local-connected",
+      "manifest": "artifacts/shahnameh-v3-review/batch-78/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-78/contact.webp",
+      "connectedToSite": true,
+      "production": false
+    },
+    {
+      "batch": 79,
+      "bannerRange": [
+        781,
+        790
+      ],
+      "status": "local-connected",
+      "manifest": "artifacts/shahnameh-v3-review/batch-79/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-79/contact.webp",
+      "connectedToSite": true,
+      "production": false
+    },
+    {
+      "batch": 80,
+      "bannerRange": [
+        791,
+        800
+      ],
+      "status": "local-connected",
+      "manifest": "artifacts/shahnameh-v3-review/batch-80/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-80/contact.webp",
+      "connectedToSite": true,
+      "production": false
+    },
+    {
+      "batch": 81,
+      "bannerRange": [
+        801,
+        810
+      ],
+      "status": "local-connected",
+      "manifest": "artifacts/shahnameh-v3-review/batch-81/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-81/contact.webp",
+      "connectedToSite": true,
+      "production": false
+    },
+    {
+      "batch": 82,
+      "bannerRange": [
+        811,
+        820
+      ],
+      "status": "local-connected",
+      "manifest": "artifacts/shahnameh-v3-review/batch-82/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-82/contact.webp",
+      "connectedToSite": true,
+      "production": false
+    },
+    {
+      "batch": 83,
+      "bannerRange": [
+        821,
+        830
+      ],
+      "status": "local-connected",
+      "manifest": "artifacts/shahnameh-v3-review/batch-83/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-83/contact.webp",
+      "connectedToSite": true,
+      "production": false
+    },
+    {
+      "batch": 84,
+      "bannerRange": [
+        831,
+        840
+      ],
+      "status": "local-connected",
+      "manifest": "artifacts/shahnameh-v3-review/batch-84/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-84/contact.webp",
+      "connectedToSite": true,
+      "production": false
+    },
+    {
+      "batch": 85,
+      "bannerRange": [
+        841,
+        850
+      ],
+      "status": "local-connected",
+      "manifest": "artifacts/shahnameh-v3-review/batch-85/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-85/contact.webp",
+      "connectedToSite": true,
+      "production": false
+    },
+    {
+      "batch": 86,
+      "bannerRange": [
+        851,
+        857
+      ],
+      "status": "local-connected",
+      "manifest": "artifacts/shahnameh-v3-review/batch-86/asset-manifest.json",
+      "contactSheet": "artifacts/shahnameh-v3-review/batch-86/contact.webp",
+      "connectedToSite": true,
+      "production": false
+    }
+  ],
+  "localConnectionBatches": [
+    {
+      "batch": 9,
+      "bannerRange": [
+        81,
+        90
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-09/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/local-connection-81-140.json"
+    },
+    {
+      "batch": 10,
+      "bannerRange": [
+        91,
+        100
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-10/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/local-connection-81-140.json"
+    },
+    {
+      "batch": 11,
+      "bannerRange": [
+        101,
+        110
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-11/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/local-connection-81-140.json"
+    },
+    {
+      "batch": 12,
+      "bannerRange": [
+        111,
+        120
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-12/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/local-connection-81-140.json"
+    },
+    {
+      "batch": 13,
+      "bannerRange": [
+        121,
+        130
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-13/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/local-connection-81-140.json"
+    },
+    {
+      "batch": 14,
+      "bannerRange": [
+        131,
+        140
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-14/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/local-connection-81-140.json"
+    },
+    {
+      "batch": 15,
+      "bannerRange": [
+        141,
+        150
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-15/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-15/asset-manifest.json"
+    },
+    {
+      "batch": 16,
+      "bannerRange": [
+        151,
+        160
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-16/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-16/review-log.md"
+    },
+    {
+      "batch": 17,
+      "bannerRange": [
+        161,
+        170
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-17/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-17/local-route-qa.json"
+    },
+    {
+      "batch": 18,
+      "bannerRange": [
+        171,
+        180
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-18/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-18/local-route-qa.json"
+    },
+    {
+      "batch": 19,
+      "bannerRange": [
+        181,
+        190
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-19/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-19/local-route-qa.json"
+    },
+    {
+      "batch": 20,
+      "bannerRange": [
+        191,
+        200
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-20/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-20/local-route-qa.json"
+    },
+    {
+      "batch": 65,
+      "bannerRange": [
+        641,
+        650
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-65/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-65/local-route-qa.json"
+    },
+    {
+      "batch": 66,
+      "bannerRange": [
+        651,
+        660
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-66/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-66/local-route-qa.json"
+    },
+    {
+      "batch": 67,
+      "bannerRange": [
+        661,
+        670
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-67/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-67/local-route-qa.json"
+    },
+    {
+      "batch": 68,
+      "bannerRange": [
+        671,
+        680
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-68/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-68/local-route-qa.json"
+    },
+    {
+      "batch": 69,
+      "bannerRange": [
+        681,
+        690
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-69/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-69/local-route-qa.json"
+    },
+    {
+      "batch": 70,
+      "bannerRange": [
+        691,
+        700
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-70/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-70/local-route-qa.json"
+    },
+    {
+      "batch": 71,
+      "bannerRange": [
+        701,
+        710
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-71/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-71/local-route-qa.json"
+    },
+    {
+      "batch": 72,
+      "bannerRange": [
+        711,
+        720
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-72/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-72/local-route-qa.json"
+    },
+    {
+      "batch": 73,
+      "bannerRange": [
+        721,
+        730
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-73/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-73/local-route-qa.json"
+    },
+    {
+      "batch": 74,
+      "bannerRange": [
+        731,
+        740
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-74/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-74/local-route-qa.json"
+    },
+    {
+      "batch": 75,
+      "bannerRange": [
+        741,
+        750
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-75/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-75/local-route-qa.json"
+    },
+    {
+      "batch": 76,
+      "bannerRange": [
+        751,
+        760
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-76/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-76/local-route-qa.json"
+    },
+    {
+      "batch": 77,
+      "bannerRange": [
+        761,
+        770
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-77/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-77/local-route-qa.json"
+    },
+    {
+      "batch": 78,
+      "bannerRange": [
+        771,
+        780
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-78/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-78/local-route-qa.json"
+    },
+    {
+      "batch": 79,
+      "bannerRange": [
+        781,
+        790
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-79/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-79/local-route-qa.json"
+    },
+    {
+      "batch": 80,
+      "bannerRange": [
+        791,
+        800
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-80/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-80/local-route-qa.json"
+    },
+    {
+      "batch": 81,
+      "bannerRange": [
+        801,
+        810
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-81/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-81/local-route-qa.json"
+    },
+    {
+      "batch": 82,
+      "bannerRange": [
+        811,
+        820
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-82/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-82/local-route-qa.json"
+    },
+    {
+      "batch": 83,
+      "bannerRange": [
+        821,
+        830
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-83/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-83/local-route-qa.json"
+    },
+    {
+      "batch": 84,
+      "bannerRange": [
+        831,
+        840
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-84/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-84/local-route-qa.json"
+    },
+    {
+      "batch": 85,
+      "bannerRange": [
+        841,
+        850
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-85/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-85/local-route-qa.json"
+    },
+    {
+      "batch": 86,
+      "bannerRange": [
+        851,
+        857
+      ],
+      "status": "local-connected",
+      "connectedToSite": true,
+      "production": false,
+      "manifest": "artifacts/shahnameh-v3-review/batch-86/asset-manifest.json",
+      "localConnectionReport": "artifacts/shahnameh-v3-review/batch-86/local-route-qa.json"
+    }
+  ],
+  "styleCorrections": [
+    {
+      "date": "2026-12-07",
+      "bannerRange": [
+        321,
+        330
+      ],
+      "status": "local-connected-and-verified",
+      "review": "artifacts/shahnameh-v3-review/style-correction-2026-12-07/contact-321-330.webp",
+      "backupManifest": "artifacts/shahnameh-v3-review/style-correction-2026-12-07/revision-321-330.json",
+      "routeQa": "artifacts/shahnameh-v3-review/style-correction-2026-12-07/route-qa-321-330.json",
+      "production": false
+    },
+    {
+      "date": "2026-12-07",
+      "banners": [
+        331,
+        332,
+        333,
+        334,
+        335,
+        336,
+        337,
+        339,
+        340
+      ],
+      "unchanged": [
+        338
+      ],
+      "status": "local-connected-and-verified",
+      "review": "artifacts/shahnameh-v3-review/style-correction-2026-12-07/contact-331-340.webp",
+      "backupManifest": "artifacts/shahnameh-v3-review/style-correction-2026-12-07/revision-331-340.json",
+      "routeQa": "artifacts/shahnameh-v3-review/style-correction-2026-12-07/route-qa-331-340.json",
+      "production": false
+    }
+  ],
+  "finalVerification": {
+    "complete": true,
+    "mappedSections": 857,
+    "uniqueAssets": 857,
+    "localFileDimensionFormatChecks": 857,
+    "localWebpHeadRequests": 857,
+    "recentPageRouteChecks": {
+      "passed": 107,
+      "total": 107
+    },
+    "report": "artifacts/shahnameh-v3-review/final-qa-2026-12-10.json",
+    "production": false
+  }
+}

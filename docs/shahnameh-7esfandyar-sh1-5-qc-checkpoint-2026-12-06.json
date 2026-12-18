@@ -1,0 +1,259 @@
+{
+  "scope": "7esfandyar sh1–sh5",
+  "target": {
+    "db": "qafaseh",
+    "host": "127.0.0.1",
+    "port": 5432,
+    "ro": "on"
+  },
+  "checkedAt": "2026-12-06T00:23:14.305Z",
+  "sections": [
+    {
+      "path": "shahname/7esfandyar/sh1",
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1560",
+      "globalOrder": 417,
+      "couplets": 24,
+      "meanings": 24,
+      "emptyMeanings": 0,
+      "initialFlagCount": 2,
+      "unresolvedFlags": [],
+      "uniqueFlagsCleared": 2,
+      "changedAnnotationsWithHistory": 2,
+      "poemTextSha256": "e541ddb4e0193bdf78a579ebf58a89f51d1e32e23ca182d34c794eda699c3039",
+      "status": "draft",
+      "qualityCheck": {
+        "status": "passed",
+        "checkedAt": "2026-12-06T00:22:37.504Z",
+        "allVersesCovered": true,
+        "expectedCouplets": 24,
+        "humanReviewCount": 0,
+        "providedMeanings": 24,
+        "sourceTextChanged": false,
+        "sourceTextCompared": true,
+        "reviewedDraftContent": true,
+        "exactBlockIdsVerified": true,
+        "reviewedGlossaryNotes": true,
+        "verifiedNonemptyDrafts": true,
+        "reviewedNarrativeSummary": true
+      }
+    },
+    {
+      "path": "shahname/7esfandyar/sh2",
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1561",
+      "globalOrder": 418,
+      "couplets": 74,
+      "meanings": 74,
+      "emptyMeanings": 0,
+      "initialFlagCount": 24,
+      "unresolvedFlags": [
+        {
+          "verse": 8,
+          "annotationId": "489cf33b-3119-4e55-88b0-ed8b759dad4e",
+          "reviewNote": "تعبیر واژگانی/تصویری محل تردید است؛ برای بازبینی انسانی."
+        },
+        {
+          "verse": 46,
+          "annotationId": "08b29c11-95dc-4350-9e41-c78e1163a95e",
+          "reviewNote": "تعبیر واژگانی/تصویری محل تردید است؛ برای بازبینی انسانی."
+        },
+        {
+          "verse": 57,
+          "annotationId": "bb31fc19-e041-4e49-8a11-4e8e295df50d",
+          "reviewNote": "تعبیر واژگانی/تصویری محل تردید است؛ برای بازبینی انسانی."
+        },
+        {
+          "verse": 58,
+          "annotationId": "56824bfa-6050-407c-861c-48c6748f34fb",
+          "reviewNote": "تعبیر واژگانی/تصویری محل تردید است؛ برای بازبینی انسانی."
+        }
+      ],
+      "uniqueFlagsCleared": 20,
+      "changedAnnotationsWithHistory": 20,
+      "poemTextSha256": "97a2ef02310042c996031dff483f8bde4cf3edc618df010a903995be646c484e",
+      "status": "draft",
+      "qualityCheck": {
+        "status": "passed_with_review_flags",
+        "checkedAt": "2026-12-06T00:22:37.504Z",
+        "allVersesCovered": true,
+        "expectedCouplets": 74,
+        "humanReviewCount": 4,
+        "providedMeanings": 74,
+        "sourceTextChanged": false,
+        "sourceTextCompared": true,
+        "reviewedDraftContent": true,
+        "exactBlockIdsVerified": true,
+        "reviewedGlossaryNotes": true,
+        "verifiedNonemptyDrafts": true,
+        "reviewedNarrativeSummary": true
+      }
+    },
+    {
+      "path": "shahname/7esfandyar/sh3",
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1562",
+      "globalOrder": 419,
+      "couplets": 27,
+      "meanings": 27,
+      "emptyMeanings": 0,
+      "initialFlagCount": 10,
+      "unresolvedFlags": [
+        {
+          "verse": 1,
+          "annotationId": "454675f0-8857-46fc-a7df-ec55b099ef64",
+          "reviewNote": "تصویر، واژه یا ساخت نحوی این بیت نیازمند مقابله با شرح/نسخهٔ معتبر است."
+        }
+      ],
+      "uniqueFlagsCleared": 9,
+      "changedAnnotationsWithHistory": 9,
+      "poemTextSha256": "840b1295ab08d416c327c244950e8d70b2e3c870265999a21345f382ed295b3f",
+      "status": "draft",
+      "qualityCheck": {
+        "status": "passed_with_review_flags",
+        "checkedAt": "2026-12-06T00:22:37.504Z",
+        "allVersesCovered": true,
+        "expectedCouplets": 27,
+        "humanReviewCount": 1,
+        "providedMeanings": 27,
+        "sourceTextChanged": false,
+        "sourceTextCompared": true,
+        "reviewedDraftContent": true,
+        "exactBlockIdsVerified": true,
+        "reviewedGlossaryNotes": true,
+        "verifiedNonemptyDrafts": true,
+        "reviewedNarrativeSummary": true
+      }
+    },
+    {
+      "path": "shahname/7esfandyar/sh4",
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1563",
+      "globalOrder": 420,
+      "couplets": 49,
+      "meanings": 49,
+      "emptyMeanings": 0,
+      "initialFlagCount": 25,
+      "unresolvedFlags": [
+        {
+          "verse": 6,
+          "annotationId": "5fa11e51-1c1c-4a80-a93c-36c11d5a1730",
+          "reviewNote": "تصویر، واژه یا ساخت نحوی این بیت نیازمند مقابله با شرح/نسخهٔ معتبر است."
+        },
+        {
+          "verse": 26,
+          "annotationId": "a44abb02-6c5e-45fa-97a9-8c0284eca00f",
+          "reviewNote": "تصویر، واژه یا ساخت نحوی این بیت نیازمند مقابله با شرح/نسخهٔ معتبر است."
+        },
+        {
+          "verse": 32,
+          "annotationId": "604f6c1a-0248-476e-a1bf-f24f755ca7bc",
+          "reviewNote": "تصویر، واژه یا ساخت نحوی این بیت نیازمند مقابله با شرح/نسخهٔ معتبر است."
+        },
+        {
+          "verse": 34,
+          "annotationId": "87974b21-d67a-461c-8c0d-28d413ee2c4c",
+          "reviewNote": "تصویر، واژه یا ساخت نحوی این بیت نیازمند مقابله با شرح/نسخهٔ معتبر است."
+        },
+        {
+          "verse": 37,
+          "annotationId": "836d0375-b396-46ef-8d90-e892798bdc31",
+          "reviewNote": "تصویر، واژه یا ساخت نحوی این بیت نیازمند مقابله با شرح/نسخهٔ معتبر است."
+        }
+      ],
+      "uniqueFlagsCleared": 20,
+      "changedAnnotationsWithHistory": 20,
+      "poemTextSha256": "291342a58ba28e8ec1f3c320bc4a9ad3720504226d0ab5bb049433728a53c95f",
+      "status": "draft",
+      "qualityCheck": {
+        "status": "passed_with_review_flags",
+        "checkedAt": "2026-12-06T00:22:37.504Z",
+        "allVersesCovered": true,
+        "expectedCouplets": 49,
+        "humanReviewCount": 5,
+        "providedMeanings": 49,
+        "sourceTextChanged": false,
+        "sourceTextCompared": true,
+        "reviewedDraftContent": true,
+        "exactBlockIdsVerified": true,
+        "reviewedGlossaryNotes": true,
+        "verifiedNonemptyDrafts": true,
+        "reviewedNarrativeSummary": true
+      }
+    },
+    {
+      "path": "shahname/7esfandyar/sh5",
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1564",
+      "globalOrder": 421,
+      "couplets": 58,
+      "meanings": 58,
+      "emptyMeanings": 0,
+      "initialFlagCount": 6,
+      "unresolvedFlags": [
+        {
+          "verse": 6,
+          "annotationId": "4db542e8-034e-41a4-918c-b442d5c89ac8",
+          "reviewNote": "آهنج: در این ترکیب کهن دشوار است؛ «نر اژدها» به اژدهای عظیم و سهمگین اشاره دارد."
+        },
+        {
+          "verse": 13,
+          "annotationId": "cf09536b-cb9d-449f-afd9-915cfdc68360",
+          "reviewNote": "نام در گرد آوردن: بدنام شدن؛ مصراع نیازمند مقابلهٔ لغوی است."
+        },
+        {
+          "verse": 35,
+          "annotationId": "de7ecfce-c62f-4316-8e14-885947114cc4",
+          "reviewNote": "گرگسار در وصف زنِ زشت‌چهره سخن می‌گوید؛ ترکیب «جادویها نوشت» مبهم و نسخه‌حساس است."
+        },
+        {
+          "verse": 43,
+          "annotationId": "e68cca6c-678e-4155-8b50-9936433e649b",
+          "reviewNote": "آژیر: هوشیاری و احتیاط؛ «جادو آژیر داشتن» از نظر ضبط دشوار است."
+        },
+        {
+          "verse": 51,
+          "annotationId": "310c8e00-26aa-4169-a68b-730c03c1609f",
+          "reviewNote": "مصراع دوم در متن گنجور دشوار و احتمالاً اغراق در شدت ضربه است."
+        },
+        {
+          "verse": 58,
+          "annotationId": "5fd95c06-d005-4ef6-bfbf-0387723160bc",
+          "reviewNote": "پایان این بخش در متن، وضعیت گرگسار را به شکلی مبهم و استعاری بازمی‌نماید؛ نیازمند بررسی."
+        }
+      ],
+      "uniqueFlagsCleared": 0,
+      "changedAnnotationsWithHistory": 0,
+      "poemTextSha256": "9f45cff146b6b83ecda940d0bfe366107ea66c2ba69f055bcefed1235c192a24",
+      "status": "draft",
+      "qualityCheck": {
+        "status": "passed_with_review_flags",
+        "checkedAt": "2026-12-06T00:22:37.504Z",
+        "allVersesCovered": true,
+        "expectedCouplets": 58,
+        "humanReviewCount": 6,
+        "providedMeanings": 58,
+        "sourceTextChanged": false,
+        "sourceTextCompared": true,
+        "reviewedDraftContent": true,
+        "exactBlockIdsVerified": true,
+        "reviewedGlossaryNotes": true,
+        "verifiedNonemptyDrafts": true,
+        "reviewedNarrativeSummary": true
+      }
+    }
+  ],
+  "totalSections": 5,
+  "totalCouplets": 232,
+  "totalMeanings": 232,
+  "emptyMeanings": 0,
+  "initialFlagCount": 67,
+  "unresolvedFlagCount": 16,
+  "uniqueFlagsCleared": 51,
+  "changedAnnotationsWithHistory": 51,
+  "sourceTextComparison": {
+    "source": "local Ganjoor JSON",
+    "sectionsCompared": 5,
+    "sectionsMatching": 5,
+    "coupletsCompared": 232,
+    "mismatches": 0
+  },
+  "status": "draft",
+  "poemTextChanged": false,
+  "productionTouched": false
+}

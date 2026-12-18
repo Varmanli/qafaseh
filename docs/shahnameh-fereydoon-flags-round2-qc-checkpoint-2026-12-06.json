@@ -1,0 +1,358 @@
+{
+  "date": "2026-12-06",
+  "task": "Independent second pass of all live verse flags and section-level flags for Fereydoon sh1–sh20",
+  "database": {
+    "name": "qafaseh",
+    "host": "127.0.0.1",
+    "port": 5432,
+    "editionId": "shahnameh-ganjoor-d275703c5b53"
+  },
+  "qc": {
+    "sections": 20,
+    "blocks": 898,
+    "unique_blocks": 898,
+    "drafts": 898,
+    "empty": 0,
+    "audited": 41,
+    "verse_flags": 34,
+    "section_flags": 15,
+    "published": 0,
+    "nondraft": 0,
+    "missing_narrative_summary": 0
+  },
+  "reviewedVerseFlags": 41,
+  "resolvedFlags": [
+    {
+      "path": "sh2",
+      "v": 29,
+      "reason": "دهخدا همان بیت را به عنوان شاهد نقل می‌کند؛ «تا مشک بوید» دعای دوام خوشبویی/فرمانروایی است."
+    },
+    {
+      "path": "sh6",
+      "v": 25,
+      "reason": "دهخدا کبست را برابر حنظل و پژوهش گیاهان شاهنامه میوهٔ آن را بسیار تلخ و سمی می‌شناسد."
+    },
+    {
+      "path": "sh9",
+      "v": 12,
+      "reason": "دهخدا رای‌زن را مشاور می‌داند؛ معنی و نحو موجود روشن بود."
+    },
+    {
+      "path": "sh11",
+      "v": 10,
+      "reason": "دهخدا عین مصراع و ترکیب شوخ‌مرد را با معنای گستاخ/بی‌شرم نقل می‌کند؛ ادعای ضبط‌های بی‌منبع از واژه‌نامه حذف شد."
+    },
+    {
+      "path": "sh14",
+      "v": 2,
+      "reason": "دهخدا برای پهلو=شهر عین بیت منوچهر را شاهد می‌آورد."
+    },
+    {
+      "path": "sh16",
+      "v": 7,
+      "reason": "دهخدا مهره در جام را ابزار جنگی/اعلام سواری شاه توضیح می‌دهد و کاربرد آن را روی پیل ذکر می‌کند."
+    },
+    {
+      "path": "sh20",
+      "v": 6,
+      "reason": "دهخدا و معین برگستوان را پوشش جنگی اسب می‌شناسند؛ «بیفگند» با «بتاخت» با بازافکندن سازگار است."
+    }
+  ],
+  "refinedButRetainedFlag": {
+    "path": "shahname/fereydoon/sh20",
+    "verse": 70,
+    "change": "meaning narrowed; exact ritual and enclitic pronoun retained for human review"
+  },
+  "remainingFlags": [
+    {
+      "path": "shahname/fereydoon/sh1",
+      "verse": 6,
+      "reason": "معنای «ز یاقوت جام» و نسبت آن به جام یا شراب نیازمند بررسی است."
+    },
+    {
+      "path": "shahname/fereydoon/sh1",
+      "verse": 30,
+      "reason": "مرجع جهاندار، فریدون یا آفریدگار، نیازمند بررسی است."
+    },
+    {
+      "path": "shahname/fereydoon/sh1",
+      "verse": 48,
+      "reason": "معنی عبارت و ادعاهای مربوط به ضبط‌های دیگر نیازمند بررسی نسخهٔ معتبر است."
+    },
+    {
+      "path": "shahname/fereydoon/sh2",
+      "verse": 1,
+      "reason": "مرجع سال‌ها و زمان دقیق تولد سه فرزند نیازمند بررسی است."
+    },
+    {
+      "path": "shahname/fereydoon/sh2",
+      "verse": 26,
+      "reason": "تعبیر «کهترم چون شمن» نیازمند بررسی واژگانی است."
+    },
+    {
+      "path": "shahname/fereydoon/sh2",
+      "verse": 32,
+      "reason": "معنی و ساخت نحوی مصراع دوم نیازمند بررسی متخصص است."
+    },
+    {
+      "path": "shahname/fereydoon/sh3",
+      "verse": 5,
+      "reason": "مقصود از «ز دختر اندازه گیرم» نیازمند بررسی است."
+    },
+    {
+      "path": "shahname/fereydoon/sh3",
+      "verse": 7,
+      "reason": "معنی مقایسه و ساخت مصراع نخست با بیت قبل نیازمند بررسی است."
+    },
+    {
+      "path": "shahname/fereydoon/sh3",
+      "verse": 30,
+      "reason": "معنی ترکیب «خرد خیره کرده ابر خواسته» نیازمند بررسی متخصص است."
+    },
+    {
+      "path": "shahname/fereydoon/sh4",
+      "verse": 16,
+      "reason": "ساخت و معنای دقیق مصراع نخست نیازمند بررسی متخصص است."
+    },
+    {
+      "path": "shahname/fereydoon/sh5",
+      "verse": 1,
+      "reason": "مرجع نهفته در آغاز این بخش نیازمند بررسی است."
+    },
+    {
+      "path": "shahname/fereydoon/sh6",
+      "verse": 10,
+      "reason": "مقصود و ساخت مصراع دوم نیازمند بررسی است."
+    },
+    {
+      "path": "shahname/fereydoon/sh6",
+      "verse": 45,
+      "reason": "معنی «بزرگ آمدت تیره بیدار خرد» نیازمند بررسی متخصص است."
+    },
+    {
+      "path": "shahname/fereydoon/sh6",
+      "verse": 74,
+      "reason": "تعبیر ناپارسا بر تن خویش نیازمند بررسی شرح معتبر است."
+    },
+    {
+      "path": "shahname/fereydoon/sh6",
+      "verse": 79,
+      "reason": "جهت پوزش و خطاب فریدون نیازمند بررسی متخصص است."
+    },
+    {
+      "path": "shahname/fereydoon/sh6",
+      "verse": 104,
+      "reason": "هویت گویندهٔ مثل و نسبت آن به فریدون نیازمند بررسی است."
+    },
+    {
+      "path": "shahname/fereydoon/sh7",
+      "verse": 21,
+      "reason": "فاعل و معنی دقیق عبارت «ندیدند کین اندر آیین خویش» و نسبت آن با بیت قبل به بررسی شرح معتبر نیاز دارد."
+    },
+    {
+      "path": "shahname/fereydoon/sh7",
+      "verse": 33,
+      "reason": "معنای «جانی شود بی‌بها» و مرجع فاعل «نهد پر خرد» به شرح معتبر نیاز دارد؛ ترجمهٔ کنونی موقت است."
+    },
+    {
+      "path": "shahname/fereydoon/sh8",
+      "verse": 4,
+      "reason": "معنای دقیق «سنگی» در این بافت و برداشت‌های دیگر نیازمند شرح معتبر است؛ منبع کلی ثبت‌شده مشخصات قابل بررسی ندارد."
+    },
+    {
+      "path": "shahname/fereydoon/sh11",
+      "verse": 27,
+      "reason": "ضبط «نزدر» در مصراع دوم («سر شاه را نزدر تاج دید») نیازمند بازبینی نسخه‌شناختی است (نه اندر / در خور). مقایسه با نسخهٔ منتشرشدهٔ مسکو نشان‌دهندهٔ ضبطی متفاوت است؛ صحت تفسیر این ضبط همچنان نیازمند بررسی متخصص است."
+    },
+    {
+      "path": "shahname/fereydoon/sh12",
+      "verse": 20,
+      "reason": "ریشه‌شناسی نام منوچهر نیازمند بررسی منبع معتبر است."
+    },
+    {
+      "path": "shahname/fereydoon/sh12",
+      "verse": 38,
+      "reason": "برداشت دقیق مصراع دوم نیازمند بررسی شرح معتبر است."
+    },
+    {
+      "path": "shahname/fereydoon/sh13",
+      "verse": 21,
+      "reason": "معنی دقیق و ریشهٔ بوش نیازمند بررسی فرهنگ معتبر است."
+    },
+    {
+      "path": "shahname/fereydoon/sh13",
+      "verse": 28,
+      "reason": "مقصود از «چون نوند» نیازمند بررسی است."
+    },
+    {
+      "path": "shahname/fereydoon/sh13",
+      "verse": 79,
+      "reason": "مرجع «مرد جوان» نیازمند بررسی متخصص است."
+    },
+    {
+      "path": "shahname/fereydoon/sh13",
+      "verse": 95,
+      "reason": "تفسیر مقایسه در مصراع نخست نیازمند بررسی است."
+    },
+    {
+      "path": "shahname/fereydoon/sh13",
+      "verse": 122,
+      "reason": "معنی دقیق تصویر کیمیا در این بیت نیازمند بررسی شرح معتبر است."
+    },
+    {
+      "path": "shahname/fereydoon/sh13",
+      "verse": 126,
+      "reason": "معنی «اختر جوانه نبود» نیازمند بررسی متخصص است."
+    },
+    {
+      "path": "shahname/fereydoon/sh15",
+      "verse": 10,
+      "reason": "مقدار دقیق زمان و معنای «دو بهره» نیازمند بررسی شرح معتبر است."
+    },
+    {
+      "path": "shahname/fereydoon/sh17",
+      "verse": 15,
+      "reason": "فاعل و معنی تصویر مصراع دوم نیازمند بررسی است."
+    },
+    {
+      "path": "shahname/fereydoon/sh18",
+      "verse": 15,
+      "reason": "تعبیر کیمیا ساختن برای سلم نیازمند بررسی متخصص است."
+    },
+    {
+      "path": "shahname/fereydoon/sh18",
+      "verse": 16,
+      "reason": "مرجع فاعل و پیوند دو بیت نیازمند بررسی است."
+    },
+    {
+      "path": "shahname/fereydoon/sh18",
+      "verse": 22,
+      "reason": "معنی شوخ‌روی و نسبت آن با وصف فرستاده در ابیات پیش نیازمند بررسی است."
+    },
+    {
+      "path": "shahname/fereydoon/sh20",
+      "verse": 70,
+      "reason": "معنای دقیق رسم «زنار خونین» و مرجع ضمیر «ش» در «بستش میان» نیازمند شرح معتبر است؛ معنی به بیان محتاطانه اصلاح شد."
+    }
+  ],
+  "remainingSectionFlags": [
+    "shahname/fereydoon/sh1",
+    "shahname/fereydoon/sh2",
+    "shahname/fereydoon/sh3",
+    "shahname/fereydoon/sh4",
+    "shahname/fereydoon/sh5",
+    "shahname/fereydoon/sh6",
+    "shahname/fereydoon/sh7",
+    "shahname/fereydoon/sh8",
+    "shahname/fereydoon/sh11",
+    "shahname/fereydoon/sh12",
+    "shahname/fereydoon/sh13",
+    "shahname/fereydoon/sh15",
+    "shahname/fereydoon/sh17",
+    "shahname/fereydoon/sh18",
+    "shahname/fereydoon/sh20"
+  ],
+  "queueReconciliation": {
+    "before": 2,
+    "after": 49,
+    "verseEntries": 34,
+    "sectionEntries": 15,
+    "totalQueueNow": 7559,
+    "scope": "only Fereydoon sh1–sh20 replaced from live DB"
+  },
+  "changes": [
+    {
+      "path": "sh2",
+      "v": 29,
+      "reason": "دهخدا همان بیت را به عنوان شاهد نقل می‌کند؛ «تا مشک بوید» دعای دوام خوشبویی/فرمانروایی است."
+    },
+    {
+      "path": "sh6",
+      "v": 25,
+      "reason": "دهخدا کبست را برابر حنظل و پژوهش گیاهان شاهنامه میوهٔ آن را بسیار تلخ و سمی می‌شناسد."
+    },
+    {
+      "path": "sh9",
+      "v": 12,
+      "reason": "دهخدا رای‌زن را مشاور می‌داند؛ معنی و نحو موجود روشن بود."
+    },
+    {
+      "path": "sh11",
+      "v": 10,
+      "reason": "دهخدا عین مصراع و ترکیب شوخ‌مرد را با معنای گستاخ/بی‌شرم نقل می‌کند؛ ادعای ضبط‌های بی‌منبع از واژه‌نامه حذف شد."
+    },
+    {
+      "path": "sh14",
+      "v": 2,
+      "reason": "دهخدا برای پهلو=شهر عین بیت منوچهر را شاهد می‌آورد."
+    },
+    {
+      "path": "sh16",
+      "v": 7,
+      "reason": "دهخدا مهره در جام را ابزار جنگی/اعلام سواری شاه توضیح می‌دهد و کاربرد آن را روی پیل ذکر می‌کند."
+    },
+    {
+      "path": "sh20",
+      "v": 6,
+      "reason": "دهخدا و معین برگستوان را پوشش جنگی اسب می‌شناسند؛ «بیفگند» با «بتاخت» با بازافکندن سازگار است."
+    },
+    {
+      "path": "sh20",
+      "v": 70,
+      "reason": "meaning narrowed, review retained"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://vajehyab.com/dehkhoda/%D9%85%D8%B4%DA%A9-4",
+      "title": "دهخدا، مشک؛ شاهد بیت فریدون ۲:۲۹"
+    },
+    {
+      "url": "https://vajehyab.com/dehkhoda/%D8%AD%D9%86%D8%B8%D9%84",
+      "title": "دهخدا، حنظل؛ برابر کبست"
+    },
+    {
+      "url": "https://www.iranboom.ir/hakime-tos/shahnameh/4944-gol-o-giah-dar-shahname-ferodsi.html",
+      "title": "گل و گیاه در شاهنامه؛ کبست/حنظل"
+    },
+    {
+      "url": "https://vajehyab.com/dehkhoda/%D8%B1%D8%A7%DB%8C-%D8%B2%D9%86",
+      "title": "دهخدا، رای‌زن"
+    },
+    {
+      "url": "https://vajehyab.com/dehkhoda/%D8%B4%D9%88%D8%AE",
+      "title": "دهخدا، شوخ؛ شاهد بیت فریدون ۱۱:۱۰"
+    },
+    {
+      "url": "https://vajehyab.com/dehkhoda/%D9%BE%D9%87%D9%84%D9%88",
+      "title": "دهخدا، پهلو=شهر؛ شاهد بیت فریدون ۱۴:۲"
+    },
+    {
+      "url": "https://vajehyab.com/dehkhoda/%D9%85%D9%87%D8%B1%D9%87",
+      "title": "دهخدا، مهره در جام"
+    },
+    {
+      "url": "https://vajehyab.com/dehkhoda/%D8%A8%D8%B1%DA%AF%D8%B3%D8%AA%D9%88%D8%A7%D9%86",
+      "title": "دهخدا، برگستوان"
+    },
+    {
+      "url": "https://vajehyab.com/moein/%D8%A8%D8%B1%DA%AF%D8%B3%D8%AA%D9%88%D8%A7%D9%86",
+      "title": "فرهنگ معین، برگستوان"
+    },
+    {
+      "url": "https://ganjoor.net/ferdousi/shahname/fereydoon/sh20",
+      "title": "گنجور، متن و سیاق فریدون ۲۰"
+    }
+  ],
+  "qcAssertions": {
+    "allBlocksUnique": true,
+    "allDraftsNonempty": true,
+    "allAnnotationsHaveRound2History": true,
+    "allSectionsDraft": true,
+    "narrativeAndSummaryPresent": true,
+    "originalPoemBlocksModified": 0,
+    "publishedMeanings": 0
+  },
+  "publication": "all remain Draft; no publication or Production operation",
+  "approval": "content review complete for this second-pass scope; mission-wide QC still required"
+}

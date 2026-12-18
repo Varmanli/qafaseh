@@ -1,0 +1,29 @@
+{
+  "batch":"hamavaran8-12-20261206",
+  "editionId":"shahnameh-ganjoor-d275703c5b53",
+  "sections":[
+    {"path":"shahname/hamavaran/sh8","globalOrder":145,"couplets":46,"drafts":46,"flags":0},
+    {"path":"shahname/hamavaran/sh9","globalOrder":146,"couplets":39,"drafts":39,"flags":0},
+    {"path":"shahname/hamavaran/sh10","globalOrder":147,"couplets":80,"drafts":80,"flags":1,"unresolvedFlags":[6]},
+    {"path":"shahname/hamavaran/sh11","globalOrder":148,"couplets":68,"drafts":68,"flags":1,"unresolvedFlags":[12]},
+    {"path":"shahname/hamavaran/sh12","globalOrder":149,"couplets":21,"drafts":21,"flags":0}
+  ],
+  "totals":{"sections":5,"couplets":254,"drafts":254,"missingOrEmpty":0,"duplicates":0,"meaningBodyEdits":3,"resolvedFlags":1,"addedFlags":1,"unresolvedFlags":2},
+  "edits":[
+    {"path":"shahname/hamavaran/sh8","verse":40,"reason":"normalized separation of پرهاب to پرها به in meaning; source poem retained; explanatory reading corroborated by IranLore","source":"https://iranlore.com/fa/lore/kay-kavus-s-eagles"},
+    {"path":"shahname/hamavaran/sh10","verse":3,"reason":"corrected mistaken reading of ننگ as ناموس; glossary narrowed to disgrace/battle context","source":"https://vajehyab.com/dehkhoda/%D9%86%D9%86%DA%AF"},
+    {"path":"shahname/hamavaran/sh10","verse":6,"reason":"made meaning cautious and added human-review flag for variant به بند/به پند","source":"https://daena.org/wp-content/uploads/2025/07/Shahname02.pdf#page=119"}
+  ],
+  "otherUpdates":[
+    {"path":"shahname/hamavaran/sh8","field":"narrative","reason":"corrected spacing typo یکتاهستند"},
+    {"path":"shahname/hamavaran/sh10","field":"narrative","reason":"disclosed textual variant corresponding to verse 6 flag"},
+    {"path":"shahname/hamavaran/sh11","field":"annotation and narrative","reason":"removed unsupported claim of more authoritative reading; retained Shadruvan/Shavaran flag and named both readings"}
+  ],
+  "unresolvedFlags":[
+    {"path":"shahname/hamavaran/sh10","verse":6,"issue":"به بند/به پند; exact verse meaning uncertain; human collation needed"},
+    {"path":"shahname/hamavaran/sh11","verse":12,"issue":"شادروان/شاوران; repeated roster evidence but no critical-edition adjudication"}
+  ],
+  "transaction":"committed",
+  "postCommitQC":{"sourceCoupletsMatch":true,"oneNonemptyDraftPerCouplet":true,"duplicateDrafts":0,"missingOrEmpty":0,"statuses":"all 5 remain draft","narrativeSummaryQC":true,"sourceTextSamplesUnchanged":true},
+  "updatedAt":"2026-12-06"
+}

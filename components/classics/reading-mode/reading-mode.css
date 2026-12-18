@@ -253,7 +253,7 @@ html:has(.focus-reader[open]) {
   gap: .2em 1.2em;
 }
 
-.focus-reader-layout[data-work="shahnameh"] .focus-reader-original-text.is-shahnameh,
+.focus-reader-layout[data-work="shahnameh"] .focus-reader-original-text,
 .focus-reader-layout[data-work="shahnameh"] .focus-reader-prose {
   display: block;
   margin-block: .7em 1em;
@@ -269,48 +269,79 @@ html:has(.focus-reader[open]) {
   text-align: justify;
   text-align-last: start;
 }
-.focus-reader-layout[data-work="shahnameh"] .focus-reader-verse {
-  padding-inline-start: 2rem;
-  overflow-x: auto;
-  scrollbar-width: thin;
-  scrollbar-color: var(--reader-line) transparent;
+@media (width > 760px) {
+  [data-numbers="true"] .focus-reader-original-text.has-ornaments .focus-reader-verse {
+    padding-inline-start: 2rem;
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--reader-line) transparent;
+  }
+  [data-numbers="true"] .focus-reader-original-text.has-ornaments .focus-reader-number {
+    inset-block-start: 50%;
+    display: grid;
+    place-items: center;
+    width: 1.6em;
+    min-height: 1.6em;
+    transform: translateY(-50%);
+    text-align: center;
+  }
+  .focus-reader-original-text.has-ornaments .focus-reader-verse details > summary {
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--reader-line) transparent;
+  }
+  .focus-reader-original-text.has-ornaments .focus-reader-couplet {
+    grid-template-columns: minmax(0, 1fr) 22px minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(24px, 5vw, 56px);
+    white-space: nowrap;
+  }
+  .focus-reader-original-text.has-ornaments .focus-reader-couplet > span {
+    min-width: max-content;
+    white-space: nowrap;
+  }
+  .focus-reader-original-text.has-ornaments .focus-reader-couplet > span:first-child {
+    justify-self: end;
+    text-align: left;
+  }
+  .focus-reader-original-text.has-ornaments .focus-reader-couplet > span:last-child {
+    justify-self: start;
+    text-align: right;
+  }
+  .focus-reader-verse-ornament {
+    display: block;
+    justify-self: center;
+    color: var(--reader-accent);
+  }
 }
-.focus-reader-layout[data-work="shahnameh"] .focus-reader-number {
-  inset-block-start: 50%;
-  display: grid;
-  place-items: center;
-  width: 1.6em;
-  min-height: 1.6em;
-  transform: translateY(-50%);
-  text-align: center;
-}
-.focus-reader-layout[data-work="shahnameh"] .focus-reader-verse details > summary {
-  overflow-x: auto;
-  scrollbar-width: thin;
-  scrollbar-color: var(--reader-line) transparent;
-}
-.focus-reader-layout[data-work="shahnameh"] .focus-reader-couplet {
-  grid-template-columns: minmax(0, 1fr) 22px minmax(0, 1fr);
-  align-items: center;
-  gap: clamp(24px, 5vw, 56px);
-  white-space: nowrap;
-}
-.focus-reader-layout[data-work="shahnameh"] .focus-reader-couplet > span {
-  min-width: max-content;
-  white-space: nowrap;
-}
-.focus-reader-layout[data-work="shahnameh"] .focus-reader-couplet > span:first-child {
-  justify-self: end;
-  text-align: left;
-}
-.focus-reader-layout[data-work="shahnameh"] .focus-reader-couplet > span:last-child {
-  justify-self: start;
-  text-align: right;
-}
-.focus-reader-verse-ornament {
-  display: block;
-  justify-self: center;
-  color: var(--reader-accent);
+
+@media (max-width: 760px) {
+  .focus-reader-original-text.has-ornaments .focus-reader-verse {
+    margin-block: 0;
+    padding-block: .6em;
+  }
+
+  .focus-reader-original-text.has-ornaments .focus-reader-verse + .focus-reader-verse {
+    border-block-start: 1px solid color-mix(in srgb, var(--reader-line) 60%, transparent);
+  }
+
+  [data-numbers="true"] .focus-reader-original-text.has-ornaments .focus-reader-verse {
+    padding-inline: 1.5em;
+  }
+
+  .focus-reader-original-text.has-ornaments .focus-reader-number {
+    inset-block-start: calc((.6 + var(--reading-spacing) / 2) * var(--reading-size));
+    transform: translateY(-50%);
+    min-inline-size: 2em;
+  }
+
+  .focus-reader-original-text.has-ornaments .focus-reader-couplet {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .1em;
+    text-wrap: balance;
+  }
+
+  .focus-reader-verse-ornament { display: none; }
 }
 
 .focus-reader-verse summary {
@@ -446,9 +477,6 @@ html:has(.focus-reader[open]) {
   .focus-reader-couplet { grid-template-columns: minmax(0, 1fr); }
   .focus-reader-verse { margin-block-end: .85em; }
   .focus-reader-section-heading { margin-block-end: 1.15rem; }
-  .focus-reader-layout[data-work="shahnameh"] .focus-reader-couplet {
-    grid-template-columns: minmax(0, 1fr) 22px minmax(0, 1fr);
-  }
 }
 .focus-reader-image-frame{position:relative;overflow:hidden;border-radius:12px;background:transparent}
 .focus-reader-figure>div>img{display:block;width:100%;height:auto;max-height:72vh;aspect-ratio:auto;object-fit:contain}

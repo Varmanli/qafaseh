@@ -2,7 +2,6 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { EditableHomeRegion } from "./HomeCustomization";
 import { homeText, homeLinks, type HomeCustomization } from "@/lib/classics/home-customization";
-import { LITERARY_REFERENCES } from "@/lib/classics/catalog";
 
 export function ClassicalHomeFooter({ customization = {} }: { customization?: HomeCustomization }) {
   const t = (key: string) => homeText(customization, "footer", key);
@@ -23,17 +22,6 @@ export function ClassicalHomeFooter({ customization = {} }: { customization?: Ho
             <nav className="home-footer-categories" aria-label="تالارهای ادبی در پانوشت">
               {menu("categories").map(link => <Link key={link.href + link.label} href={link.href}>{link.label}</Link>)}
             </nav>
-          </div>
-          <div>
-            <h2>{t("sourcesTitle")}</h2>
-            <ul className="home-footer-sources">
-              {LITERARY_REFERENCES.map(reference => (
-                <li key={reference.id}>
-                  <span>{t(`${reference.id}.title`)}</span>
-                  <small>{t(`${reference.id}.author`)}</small>
-                </li>
-              ))}
-            </ul>
           </div>
         </div>
         <div className="home-footer-bottom">

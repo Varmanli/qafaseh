@@ -1,0 +1,754 @@
+{
+  "project": "قفسه کهن — بنرهای اختصاصی شاهنامه",
+  "updatedAt": "2026-12-06",
+  "editionId": "shahnameh-ganjoor-d275703c5b53",
+  "totalTextBearingSections": 857,
+  "completedBannerCount": 200,
+  "remainingBannerCount": 657,
+  "percentComplete": 23.3,
+  "totalOptimizedBytes": 97959438,
+  "averageImageBytes": 489797,
+  "lastCompleted": {
+    "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:87973",
+    "fullPath": "shahname/forood/sh19",
+    "globalOrder": 218,
+    "title": "بخش ۱۹ - شبیخون پیران بر سپاه مست ایرانیان، کشتار لشکر و نفرین کیخسرو بر طوس"
+  },
+  "nextSection": {
+    "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:87974",
+    "fullPath": "shahname/forood/sh20",
+    "globalOrder": 219,
+    "title": "بخش ۲۰ - نامهٔ سوگ و خشم کیخسرو بر کشته شدن فرود، سپردن سپاه به فریبرز و بند کردن طوس"
+  },
+  "latestBatch": {
+    "batchNumber": 16,
+    "sectionsCompleted": 10,
+    "qualityControl": "Banners 151-160 visually reviewed; WebP/1920x960 validated; exact local section mappings and SHA-256 verified; Local only, no Production changes."
+  },
+  "referenceImages": [
+    "codex-clipboard-5061fdc5-29e2-4551-a612-fd09dd06fd0e.png"
+  ],
+  "sharedPrompt": "Cinematic, epic, semi-realistic ancient Iranian narrative scene, 2:1 and 1728x864 WebP; natural character identities, restrained decoration, accurate section events, no text, logo or watermark.",
+  "characterReferenceGuide": {
+    "کیومرث": {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1335",
+      "traits": "پادشاه سالخورده با ریش نقره‌ای بلند، چهرهٔ آفتاب‌سوخته، ردای پوست پلنگ و پوشش سادهٔ کوهستانی.",
+      "reference": "/public/classics/artwork/sections/shahnameh-13.webp"
+    },
+    "هوشنگ": {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1336",
+      "traits": "مرد جوان ایرانی با موی تیرهٔ موج‌دار تا شانه، بی‌ریش یا ریش کوتاه، ردای پوست ساده و نوار برنزی/زرین.",
+      "reference": "/public/classics/artwork/sections/shahnameh-14.webp"
+    },
+    "تهمورث": {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1341",
+      "traits": "شاه ایرانی نیرومند و خویشتن‌دار؛ تصویر آغازین در صحنهٔ مهار دیوان، بدون نشان‌های غربی.",
+      "reference": "/public/classics/artwork/sections/shahnameh-18.webp"
+    },
+    "جمشید": {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1342",
+      "traits": "شاه جوان ایرانی با موی تیره، تاج زرین و جامهٔ شاهانهٔ نقش‌دار.",
+      "reference": "/public/classics/artwork/sections/shahnameh-19.webp"
+    },
+    "ضحاک": {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1344",
+      "traits": "شاهزاده/شاه ایرانی با موی تیرهٔ موج‌دار تا شانه، ریش کوتاه، تاج و جامهٔ سنگین نقش‌دار؛ از بخش ۲۱ دو مار سیاه از شانه‌ها برآمده‌اند.",
+      "reference": "/public/classics/artwork/sections/shahnameh-21.webp"
+    },
+    "فریدون": {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1351",
+      "traits": "جوان ایرانی با موی تیرهٔ موج‌دار تا شانه، چهرهٔ بی‌ریش، جامهٔ یشمی/آبی با حاشیهٔ برنزی؛ در بخش‌های کودکی و جوانی متناسب با سن تغییر می‌کند.",
+      "reference": "/public/classics/artwork/sections/shahnameh-28.webp"
+    },
+    "فرانک": {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1349",
+      "traits": "بانوی ایرانی با موهای تیرهٔ موج‌دار و پوشش سبز یشمی/آبی با نقش‌دوزی زرین؛ چهرهٔ مادری آرام و مصمم.",
+      "reference": "/public/classics/artwork/sections/shahnameh-26.webp"
+    },
+    "برمایه": {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1349",
+      "traits": "گاو افسانه‌ای بزرگ با پوشش خال‌دار کرم و شاه‌بلوطی و شاخ‌های بلند؛ مادری آرام و محافظ.",
+      "reference": "/public/classics/artwork/sections/shahnameh-26.webp"
+    },
+    "کاوه": {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1352",
+      "traits": "آهنگر ایرانی میانسال، تنومند، ریش تیره و دستار ساده؛ پیش‌بند چرمی آهنگری‌اش را بر نیزه به درفش بدل می‌کند.",
+      "reference": "/public/classics/artwork/sections/shahnameh-29.webp"
+    }
+  },
+  "sections": [
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1321",
+      "fullPath": "shahname/aghaz/sh1",
+      "order": 1,
+      "globalOrder": 2,
+      "title": "بخش ۱ - آغاز کتاب",
+      "concept": "Invocation to the unknowable creator; ordered heavens, sun, moon, stars, and wisdom as a gift, represented symbolically without depicting God.",
+      "scenePrompt": "Ancient Persian celestial arch, cosmic rosette, open illuminated manuscript, sun, moon and stars over jade mountains and a river; contemplative and reverent.",
+      "characters": [],
+      "output": "/public/classics/artwork/sections/shahnameh-01.webp",
+      "dimensions": "1920x768",
+      "bytes": 505000,
+      "connection": "Mapped by exact section ID in lib/classics/text/section-banners.json; replaces legacy generic section artwork and preserves explicit custom reader images.",
+      "qualityControl": "Generated with built-in image_gen from the attached style reference; optimized to WebP; no text or watermark."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1322",
+      "fullPath": "shahname/aghaz/sh2",
+      "order": 2,
+      "globalOrder": 3,
+      "title": "بخش ۲ - ستایشِ خرد",
+      "concept": "Wisdom as humanity's foremost gift, guide, safeguard, and clear eye for life's path.",
+      "scenePrompt": "Contemplative carved scholar, eye-shaped arch, central insight flame, measured balances, ordered paths, books and an Iranian garden.",
+      "characters": [],
+      "output": "/public/classics/artwork/sections/shahnameh-02.webp",
+      "dimensions": "1920x768",
+      "bytes": 514784,
+      "connection": "Mapped by exact section ID in lib/classics/text/section-banners.json; replaces legacy generic section artwork and preserves explicit custom reader images.",
+      "qualityControl": "Generated with built-in image_gen; optimized to WebP; no text or watermark."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1323",
+      "fullPath": "shahname/aghaz/sh3",
+      "order": 3,
+      "globalOrder": 4,
+      "title": "بخش ۳ - گفتار اَندر آفرینشِ عالم",
+      "concept": "Four elements, rotating heavens, stars, mountains, springs, plants, and animals in ordered creation.",
+      "scenePrompt": "Four carved elemental forms converging beneath a turning celestial dome; mountains, rivers, new plants and small animals.",
+      "characters": [],
+      "output": "/public/classics/artwork/sections/shahnameh-03.webp",
+      "dimensions": "1920x768",
+      "bytes": 535030,
+      "connection": "Mapped by exact section ID in lib/classics/text/section-banners.json; replaces legacy generic section artwork and preserves explicit custom reader images.",
+      "qualityControl": "Generated with built-in image_gen; optimized to WebP; no text or watermark."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1324",
+      "fullPath": "shahname/aghaz/sh4",
+      "order": 4,
+      "globalOrder": 5,
+      "title": "بخش ۴ - گفتار اَندر آفرینشِ مَردُم",
+      "concept": "Humanity as upright, articulate, rational, and responsible within the created world.",
+      "scenePrompt": "A dignified upright human relief with an open hand and lamp of discernment; peaceful animals, trees and mountains; no deity or Adam/Eve iconography.",
+      "characters": [
+        "Humanity (symbolic)"
+      ],
+      "output": "/public/classics/artwork/sections/shahnameh-04.webp",
+      "dimensions": "1920x800",
+      "bytes": 500250,
+      "connection": "Mapped by exact section ID in lib/classics/text/section-banners.json; replaces legacy generic section artwork and preserves explicit custom reader images.",
+      "qualityControl": "Generated with built-in image_gen; optimized to WebP; no text or watermark."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1325",
+      "fullPath": "shahname/aghaz/sh5",
+      "order": 5,
+      "globalOrder": 6,
+      "title": "بخش ۵ - گفتار اندر آفرینشِ آفتاب",
+      "concept": "The sun's ordered course bringing light to mountains, rivers, and gardens.",
+      "scenePrompt": "Monumental carved sun rising behind ancient mountains, its rays illuminating a river and garden; no protagonist.",
+      "characters": [],
+      "output": "/public/classics/artwork/sections/shahnameh-05.webp",
+      "dimensions": "1920x768",
+      "bytes": 466636,
+      "connection": "Mapped by exact section ID in lib/classics/text/section-banners.json; replaces legacy generic section artwork and preserves explicit custom reader images.",
+      "qualityControl": "Generated with built-in image_gen; optimized to WebP; no text or watermark."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1326",
+      "fullPath": "shahname/aghaz/sh6",
+      "order": 6,
+      "globalOrder": 7,
+      "title": "بخش ۶ - در آفرینشِ ماه",
+      "concept": "The moon's ordered waxing and waning in relation to the sun.",
+      "scenePrompt": "Ivory moon relief with a carved sequence from crescent through full moon and back, clouds and jade night mountains.",
+      "characters": [],
+      "output": "/public/classics/artwork/sections/shahnameh-06.webp",
+      "dimensions": "1920x768",
+      "bytes": 427848,
+      "connection": "Mapped by exact section ID in lib/classics/text/section-banners.json; replaces legacy generic section artwork and preserves explicit custom reader images.",
+      "qualityControl": "Generated with built-in image_gen; optimized to WebP; no text or watermark."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1327",
+      "fullPath": "shahname/aghaz/sh7",
+      "order": 7,
+      "globalOrder": 8,
+      "title": "بخش ۷ - گفتار اندر ستایش پیغمبر",
+      "concept": "The poem's metaphor of the Prophet's household as a vessel of guidance crossing a stormy sea.",
+      "scenePrompt": "A dignified Persian carved vessel carrying subtle silhouettes on turquoise waves beneath a break in storm clouds; no sacred portrait.",
+      "characters": [
+        "Prophet and household (allusive, not individually depicted)"
+      ],
+      "output": "/public/classics/artwork/sections/shahnameh-07.webp",
+      "dimensions": "1920x800",
+      "bytes": 476422,
+      "connection": "Mapped by exact section ID in lib/classics/text/section-banners.json; replaces legacy generic section artwork and preserves explicit custom reader images.",
+      "qualityControl": "Generated with built-in image_gen; optimized to WebP; no text or watermark."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1328",
+      "fullPath": "shahname/aghaz/sh8",
+      "order": 8,
+      "globalOrder": 9,
+      "title": "بخش ۸ - گفتار اندر فراهم آوردن کتاب",
+      "concept": "A noble patron gathers wise mobeds and scattered royal histories to establish a lasting chronicle.",
+      "scenePrompt": "An Iranian noble listens at a long stone table as aged mobeds present manuscripts and carved tablets in a palace archive.",
+      "characters": [
+        "Iranian noble patron",
+        "Wise mobeds"
+      ],
+      "output": "/public/classics/artwork/sections/shahnameh-08.webp",
+      "dimensions": "1920x800",
+      "bytes": 526136,
+      "connection": "Mapped by exact section ID in lib/classics/text/section-banners.json; replaces legacy generic section artwork and preserves explicit custom reader images.",
+      "qualityControl": "Generated with built-in image_gen; optimized to WebP; no text or watermark."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1329",
+      "fullPath": "shahname/aghaz/sh9",
+      "order": 9,
+      "globalOrder": 10,
+      "title": "بخش ۹ - داستانِ دقیقی شاعر",
+      "concept": "Daqiqi's promising but unfinished poem and sudden death, portrayed respectfully and without violence.",
+      "scenePrompt": "A young poet in a quiet chamber beside unfinished manuscript and reed pen, a dimming oil lamp and a fallen laurel branch; elegiac, no body or killer.",
+      "characters": [
+        "دقیقی"
+      ],
+      "output": "/public/classics/artwork/sections/shahnameh-09.webp",
+      "dimensions": "1920x800",
+      "bytes": 469976,
+      "connection": "Mapped by exact section ID in lib/classics/text/section-banners.json; replaces legacy generic section artwork and preserves explicit custom reader images.",
+      "qualityControl": "Generated with built-in image_gen; optimized to WebP; no text or watermark."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1330",
+      "fullPath": "shahname/aghaz/sh10",
+      "order": 10,
+      "globalOrder": 11,
+      "title": "بخش ۱۰ - بنیاد نهادنِ کتاب",
+      "concept": "Ferdowsi's loyal friend brings him the old royal chronicle, renewing his resolve to continue it.",
+      "scenePrompt": "A middle-aged Iranian poet at a stone desk receives a timeworn chronicle from his trusted friend; a lit lamp brightens his face and a pen waits beside it.",
+      "characters": [
+        "فردوسی",
+        "دوست وفادار (نامشخص در بخش)"
+      ],
+      "output": "/public/classics/artwork/sections/shahnameh-10.webp",
+      "dimensions": "1920x800",
+      "bytes": 501286,
+      "connection": "Mapped by exact section ID in lib/classics/text/section-banners.json; replaces legacy generic section artwork and preserves explicit custom reader images.",
+      "qualityControl": "Generated with built-in image_gen; optimized to WebP; no text or watermark."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1331",
+      "fullPath": "shahname/aghaz/sh11",
+      "order": 11,
+      "globalOrder": 12,
+      "title": "بخش ۱۱ - در داستان ابو منصور",
+      "concept": "A modest, wise young patron offers the poet support for the difficult work.",
+      "scenePrompt": "Outdoor river terrace; young Iranian noble arrives with companions and offers practical provisions to the poet, with no book handoff or library.",
+      "characters": [
+        "ابو منصور (در عنوان بخش)",
+        "فردوسی"
+      ],
+      "references": [
+        "ضَحّاک bas-relief style image",
+        "/public/classics/artwork/sections/shahnameh-01.webp"
+      ],
+      "output": "/public/classics/artwork/sections/shahnameh-11.webp",
+      "dimensions": "1920x768",
+      "bytes": 531056,
+      "connection": "Exact section ID in section-banners.json; replaces legacy generic art and preserves explicit custom reader images.",
+      "qualityControl": "Unique image visually reviewed; batch reader route passed desktop and 390px mobile layout checks in the 11–30 regression run; pre-existing Tahmures custom image was preserved."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1332",
+      "fullPath": "shahname/aghaz/sh12",
+      "order": 12,
+      "globalOrder": 13,
+      "title": "بخش ۱۲ - ستایش سلطان محمود",
+      "concept": "Praise of Sultan Mahmud and the poet's dreamlike vision of a light rising from water, a turquoise throne, and a distant host.",
+      "scenePrompt": "Twilight royal landscape, golden flame reflected in still water, dignified ruler on turquoise throne and distant procession with elephants; no sacred figure.",
+      "characters": [
+        "سلطان محمود"
+      ],
+      "references": [
+        "ضَحّاک bas-relief style image",
+        "/public/classics/artwork/sections/shahnameh-01.webp"
+      ],
+      "output": "/public/classics/artwork/sections/shahnameh-12.webp",
+      "dimensions": "1920x768",
+      "bytes": 514378,
+      "connection": "Exact section ID in section-banners.json; replaces legacy generic art and preserves explicit custom reader images.",
+      "qualityControl": "Unique image visually reviewed; batch reader route passed desktop and 390px mobile layout checks in the 11–30 regression run; pre-existing Tahmures custom image was preserved."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1335",
+      "fullPath": "shahname/qmars/sh1",
+      "order": 13,
+      "globalOrder": 15,
+      "title": "بخش ۱ - پادشاهی کیومرث سی سال بود",
+      "concept": "Keyumars, first king, rules from the mountains and draws wild and gentle animals into peaceful allegiance.",
+      "scenePrompt": "Silver-bearded patriarch in leopard-skin mantle among deer, lion, leopard and birds on a high Alborz plateau; dawn and spring landscape.",
+      "characters": [
+        "کیومرث"
+      ],
+      "references": [
+        "ضَحّاک bas-relief style image",
+        "/public/classics/artwork/sections/shahnameh-01.webp"
+      ],
+      "output": "/public/classics/artwork/sections/shahnameh-13.webp",
+      "dimensions": "1920x768",
+      "bytes": 509300,
+      "connection": "Exact section ID in section-banners.json; replaces legacy generic art and preserves explicit custom reader images.",
+      "qualityControl": "Unique image visually reviewed; batch reader route passed desktop and 390px mobile layout checks in the 11–30 regression run; pre-existing Tahmures custom image was preserved."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1336",
+      "fullPath": "shahname/qmars/sh2",
+      "order": 14,
+      "globalOrder": 16,
+      "title": "بخش ۲ - جنگ هوشنگ نوهٔ کیومرث با دیوان به کین‌خواهی پدرش سیامک",
+      "concept": "Hushang leads the animal host with Keyumars behind them to avenge Siamak against the black demon's army.",
+      "scenePrompt": "Diagonal mountain battlefield with animal ranks, young Hushang in hide tunic and bronze band, elderly Keyumars in leopard skin, distant black demon; no gore.",
+      "characters": [
+        "هوشنگ",
+        "کیومرث",
+        "دیو سیاه"
+      ],
+      "references": [
+        "ضَحّاک bas-relief style image",
+        "/public/classics/artwork/sections/shahnameh-13.webp"
+      ],
+      "output": "/public/classics/artwork/sections/shahnameh-14.webp",
+      "dimensions": "1920x800",
+      "bytes": 522216,
+      "connection": "Exact section ID in section-banners.json; replaces legacy generic art and preserves explicit custom reader images.",
+      "qualityControl": "Unique image visually reviewed; batch reader route passed desktop and 390px mobile layout checks in the 11–30 regression run; pre-existing Tahmures custom image was preserved."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1337",
+      "fullPath": "shahname/hushang/sh1",
+      "order": 15,
+      "globalOrder": 18,
+      "title": "بخش ۱ - پادشاهی هوشنگ چهل سال بود",
+      "concept": "Hushang succeeds Keyumars and applies knowledge to iron, while ruling with justice.",
+      "scenePrompt": "Same Hushang character on a mountain terrace receiving iron-bearing rock from a craftsperson; early workshops and gardens, no fire-discovery or battle.",
+      "characters": [
+        "هوشنگ",
+        "آهنگر"
+      ],
+      "references": [
+        "ضَحّاک bas-relief style image",
+        "/public/classics/artwork/sections/shahnameh-14.webp"
+      ],
+      "output": "/public/classics/artwork/sections/shahnameh-15.webp",
+      "dimensions": "1920x640",
+      "bytes": 476276,
+      "connection": "Exact section ID in section-banners.json; replaces legacy generic art and preserves explicit custom reader images.",
+      "qualityControl": "Unique image visually reviewed; batch reader route passed desktop and 390px mobile layout checks in the 11–30 regression run; pre-existing Tahmures custom image was preserved."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1338",
+      "fullPath": "shahname/hushang/sh2",
+      "order": 16,
+      "globalOrder": 19,
+      "title": "بخش ۲ - کشف شیوهٔ برافروختن آتش به دست هوشنگ و سابقهٔ جشن سده",
+      "concept": "Hushang's stone misses the serpent but reveals fire when it strikes another rock; the serpent escapes.",
+      "scenePrompt": "Close dynamic mountain action, same Hushang figure hurling a stone at a crag; rock collision throws sparks as the snake escapes unharmed.",
+      "characters": [
+        "هوشنگ",
+        "مار"
+      ],
+      "references": [
+        "ضَحّاک bas-relief style image",
+        "/public/classics/artwork/sections/shahnameh-14.webp"
+      ],
+      "output": "/public/classics/artwork/sections/shahnameh-16.webp",
+      "dimensions": "1920x819",
+      "bytes": 517770,
+      "connection": "Exact section ID in section-banners.json; replaces legacy generic art and preserves explicit custom reader images.",
+      "qualityControl": "Unique image visually reviewed; batch reader route passed desktop and 390px mobile layout checks in the 11–30 regression run; pre-existing Tahmures custom image was preserved."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1339",
+      "fullPath": "shahname/hushang/sh3",
+      "order": 17,
+      "globalOrder": 20,
+      "title": "بخش ۳ - بنیان کردن آهنگری و صنعت‌های دیگر به دست هوشنگ",
+      "concept": "Hushang establishes smithing, irrigation, farming, and useful livestock to ease people's lives.",
+      "scenePrompt": "Elevated view of a highland plain crossed by new canals; Hushang watches workers guide water, with a smith shaping an iron tool and cattle near fields.",
+      "characters": [
+        "هوشنگ",
+        "آهنگران",
+        "کشاورزان"
+      ],
+      "references": [
+        "ضَحّاک bas-relief style image",
+        "/public/classics/artwork/sections/shahnameh-16.webp"
+      ],
+      "output": "/public/classics/artwork/sections/shahnameh-17.webp",
+      "dimensions": "1920x800",
+      "bytes": 561964,
+      "connection": "Exact section ID in section-banners.json; replaces legacy generic art and preserves explicit custom reader images.",
+      "qualityControl": "Unique image visually reviewed; batch reader route passed desktop and 390px mobile layout checks in the 11–30 regression run; pre-existing Tahmures custom image was preserved."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1341",
+      "fullPath": "shahname/tahmoores/sh1",
+      "order": 18,
+      "globalOrder": 22,
+      "title": "تَهمورِث(تَخمورِپ، تَخمه اورپه)",
+      "concept": "Tahmures the demon-binder subdues rebellious divs; captives promise to teach new knowledge.",
+      "scenePrompt": "Strong Iranian king rides above a subdued great demon; other divs kneel while wise minister Shahrasp gives counsel on a windy basalt ridge.",
+      "characters": [
+        "تهمورث",
+        "شهرسپ",
+        "دیوان"
+      ],
+      "references": [
+        "ضَحّاک bas-relief style image",
+        "/public/classics/artwork/sections/shahnameh-13.webp"
+      ],
+      "output": "/public/classics/artwork/sections/shahnameh-18.webp",
+      "dimensions": "1920x800",
+      "bytes": 490094,
+      "connection": "Exact section ID in section-banners.json; replaces legacy generic art and preserves explicit custom reader images.",
+      "qualityControl": "Unique image visually reviewed; batch reader route passed desktop and 390px mobile layout checks in the 11–30 regression run; pre-existing Tahmures custom image was preserved."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1342",
+      "fullPath": "shahname/jamshid/sh1",
+      "order": 19,
+      "globalOrder": 24,
+      "title": "بخش ۱ - پادشاهی جمشید هفتصد سال بود",
+      "concept": "Jamshid's reforms culminate in the jeweled throne and the first Nowruz celebration.",
+      "scenePrompt": "Young crowned Jamshid on a raised jeweled throne amid a Persian spring festival; citizens celebrate among flowering branches and turquoise streams, no later downfall.",
+      "characters": [
+        "جمشید",
+        "مردم ایران"
+      ],
+      "references": [
+        "ضَحّاک bas-relief style image",
+        "/public/classics/artwork/sections/shahnameh-01.webp"
+      ],
+      "output": "/public/classics/artwork/sections/shahnameh-19.webp",
+      "dimensions": "1920x768",
+      "bytes": 560474,
+      "connection": "Exact section ID in section-banners.json; replaces legacy generic art and preserves explicit custom reader images.",
+      "qualityControl": "Unique image visually reviewed; batch reader route passed desktop and 390px mobile layout checks in the 11–30 regression run; pre-existing Tahmures custom image was preserved."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1343",
+      "fullPath": "shahname/jamshid/sh2",
+      "order": 20,
+      "globalOrder": 25,
+      "title": "بخش ۲ - مرداس تازی و فرزند ناخلفش ضحاک",
+      "concept": "Generous Merdas gives milk to the poor while a disguised devil tempts ambitious young Zahhak; Merdas's murder is within this section.",
+      "scenePrompt": "Merdas shares milk at an Arabian garden while young Zahhak, shown before the later shoulder serpents, listens to a dark-robed stranger; a leaf-covered path hints at conspiracy without showing murder.",
+      "characters": [
+        "مرداس",
+        "ضحاک جوان",
+        "ابلیس در هیئت انسان"
+      ],
+      "references": [
+        "ضَحّاک bas-relief style image",
+        "/public/classics/artwork/sections/shahnameh-01.webp"
+      ],
+      "output": "/public/classics/artwork/sections/shahnameh-20.webp",
+      "dimensions": "1920x768",
+      "bytes": 507100,
+      "connection": "Exact section ID in section-banners.json; replaces legacy generic art and preserves explicit custom reader images.",
+      "qualityControl": "Unique image visually reviewed; batch reader route passed desktop and 390px mobile layout checks in the 11–30 regression run; pre-existing Tahmures custom image was preserved."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1344",
+      "fullPath": "shahname/jamshid/sh3",
+      "order": 21,
+      "globalOrder": 26,
+      "title": "بخش ۳ - داستان رویش مار بر شانه‌های ضحاک",
+      "concept": "A disguised demon-cook kisses Zahhak’s shoulders and the first two serpents emerge; the physicians cannot cure him.",
+      "scenePrompt": "Zahhak recoils as a disguised dark-robed cook kisses both shoulders and two black serpents emerge; physicians rush through the Persian palace kitchen. Ominous but non-graphic, focused on the serpents’ origin.",
+      "characters": [
+        "ضحاک",
+        "ابلیس در هیئت خوالیگر",
+        "پزشکان"
+      ],
+      "references": [
+        "/public/classics/artwork/sections/shahnameh-20.webp",
+        "codex-clipboard-5061fdc5-29e2-4551-a612-fd09dd06fd0e.png",
+        "/public/classics/artwork/sections/shahnameh-21.webp"
+      ],
+      "output": "/public/classics/artwork/sections/shahnameh-21.webp",
+      "dimensions": "1920x800",
+      "bytes": 532356,
+      "connection": "Exact section ID in lib/classics/text/section-banners.json; selected by sectionReaderContent, replacing legacy generic section artwork while preserving explicit custom reader images.",
+      "qualityControl": "Source verses inspected; unique image reviewed at full size, in contact sheet, and on the local desktop/mobile reader routes; image, title and reading button visible; no overflow or page errors."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1345",
+      "fullPath": "shahname/jamshid/sh4",
+      "order": 22,
+      "globalOrder": 27,
+      "title": "بخش ۴ - سقوط جمشید",
+      "concept": "After Jamshid’s fall, Zahhak finds him a century later on the eastern shore and kills him.",
+      "scenePrompt": "Travel-worn Jamshid is caught by Zahhak’s horsemen on a distant eastern shore; his discarded jeweled crown lies in the sand, a pale sea and far coast complete the scene. Tragic reversal without graphic violence.",
+      "characters": [
+        "جمشید",
+        "ضحاک",
+        "سواران ضحاک"
+      ],
+      "references": [
+        "/public/classics/artwork/sections/shahnameh-19.webp",
+        "/public/classics/artwork/sections/shahnameh-21.webp",
+        "/public/classics/artwork/sections/shahnameh-22.webp"
+      ],
+      "output": "/public/classics/artwork/sections/shahnameh-22.webp",
+      "dimensions": "1920x800",
+      "bytes": 579064,
+      "connection": "Exact section ID in lib/classics/text/section-banners.json; selected by sectionReaderContent, replacing legacy generic section artwork while preserving explicit custom reader images.",
+      "qualityControl": "Source verses inspected; unique image reviewed at full size, in contact sheet, and on the local desktop/mobile reader routes; image, title and reading button visible; no overflow or page errors."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1346",
+      "fullPath": "shahname/zahak/sh1",
+      "order": 23,
+      "globalOrder": 29,
+      "title": "بخش ۱ - پادشاهی ضحاک تازی هزار سال بود",
+      "concept": "Zahhak’s thousand-year rule begins; truth and justice are suppressed and Jamshid’s daughters are taken captive.",
+      "scenePrompt": "Zahhak, crowned with both black shoulder serpents, sits on an ornate throne above subdued citizens and two captive royal sisters; scorched gardens and broken scales evoke tyranny.",
+      "characters": [
+        "ضحاک",
+        "شهرناز",
+        "ارنواز",
+        "مردم ایران"
+      ],
+      "references": [
+        "/public/classics/artwork/sections/shahnameh-21.webp",
+        "/public/classics/artwork/sections/shahnameh-22.webp",
+        "/public/classics/artwork/sections/shahnameh-23.webp"
+      ],
+      "output": "/public/classics/artwork/sections/shahnameh-23.webp",
+      "dimensions": "1920x800",
+      "bytes": 568068,
+      "connection": "Exact section ID in lib/classics/text/section-banners.json; selected by sectionReaderContent, replacing legacy generic section artwork while preserving explicit custom reader images.",
+      "qualityControl": "Source verses inspected; unique image reviewed at full size, in contact sheet, and on the local desktop/mobile reader routes; image, title and reading button visible; no overflow or page errors."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1347",
+      "fullPath": "shahname/zahak/sh2",
+      "order": 24,
+      "globalOrder": 30,
+      "title": "بخش ۲ - ارمایل و گرمایل و رهانیدن قربانیان مارهای مغزخوار روییده بر دوش ضحاک",
+      "concept": "Armayel and Garmaiyel enter Zahhak’s kitchen and secretly save one condemned youth at a time.",
+      "scenePrompt": "Two Persian cooks work secretly at the royal kitchen counter, substituting sheep’s brain for the condemned youth’s portion and guiding him toward a hidden passage; another youth waits anxiously, no gore.",
+      "characters": [
+        "ارمایل",
+        "گرمایل",
+        "جوانان ایرانی"
+      ],
+      "references": [
+        "codex-clipboard-5061fdc5-29e2-4551-a612-fd09dd06fd0e.png",
+        "/public/classics/artwork/sections/shahnameh-21.webp",
+        "/public/classics/artwork/sections/shahnameh-24.webp"
+      ],
+      "output": "/public/classics/artwork/sections/shahnameh-24.webp",
+      "dimensions": "1920x800",
+      "bytes": 554706,
+      "connection": "Exact section ID in lib/classics/text/section-banners.json; selected by sectionReaderContent, replacing legacy generic section artwork while preserving explicit custom reader images.",
+      "qualityControl": "Source verses inspected; unique image reviewed at full size, in contact sheet, and on the local desktop/mobile reader routes; image, title and reading button visible; no overflow or page errors."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1348",
+      "fullPath": "shahname/zahak/sh3",
+      "order": 25,
+      "globalOrder": 31,
+      "title": "بخش ۳ - کابوس ضحاک و پیشبینی موبدان برآمدن فریدون را",
+      "concept": "Zahhak dreams that three warriors defeat him; astrologers and wise men identify Fereydun as his future enemy.",
+      "scenePrompt": "In a night chamber, the same Zahhak and serpents awaken in fear while his dream appears above as three heroic figures—two older and one younger—with a bull-headed mace leading him toward Mount Damavand; astrologers study the omen.",
+      "characters": [
+        "ضحاک",
+        "ارنواز",
+        "موبدان و اخترشناسان",
+        "فریدون در رؤیا"
+      ],
+      "references": [
+        "/public/classics/artwork/sections/shahnameh-21.webp",
+        "/public/classics/artwork/sections/shahnameh-22.webp",
+        "/public/classics/artwork/sections/shahnameh-25.webp"
+      ],
+      "output": "/public/classics/artwork/sections/shahnameh-25.webp",
+      "dimensions": "1920x800",
+      "bytes": 583220,
+      "connection": "Exact section ID in lib/classics/text/section-banners.json; selected by sectionReaderContent, replacing legacy generic section artwork while preserving explicit custom reader images.",
+      "qualityControl": "Source verses inspected; unique image reviewed at full size, in contact sheet, and on the local desktop/mobile reader routes; image, title and reading button visible; no overflow or page errors."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1349",
+      "fullPath": "shahname/zahak/sh4",
+      "order": 26,
+      "globalOrder": 32,
+      "title": "بخش ۴ - زاده شدن فریدون، کشته شدن پدرش و پرورش او با شیر گاو برمایه",
+      "concept": "Fereydun is born; Faranak entrusts the newborn to a herdsman, who hides and nurses him with Barmaye’s milk.",
+      "scenePrompt": "In a lush Iranian pasture, Faranak entrusts newborn Fereydun to a trustworthy herdsman beside the magnificent multicolored cow Barmaye; distant riders search the valley while mountains shelter them.",
+      "characters": [
+        "فریدون نوزاد",
+        "فرانک",
+        "برمایه",
+        "نگهبان مرغزار"
+      ],
+      "references": [
+        "/public/classics/artwork/sections/shahnameh-20.webp",
+        "codex-clipboard-5061fdc5-29e2-4551-a612-fd09dd06fd0e.png",
+        "/public/classics/artwork/sections/shahnameh-26.webp"
+      ],
+      "output": "/public/classics/artwork/sections/shahnameh-26.webp",
+      "dimensions": "1920x800",
+      "bytes": 599478,
+      "connection": "Exact section ID in lib/classics/text/section-banners.json; selected by sectionReaderContent, replacing legacy generic section artwork while preserving explicit custom reader images.",
+      "qualityControl": "Source verses inspected; unique image reviewed at full size, in contact sheet, and on the local desktop/mobile reader routes; image, title and reading button visible; no overflow or page errors."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1350",
+      "fullPath": "shahname/zahak/sh5",
+      "order": 27,
+      "globalOrder": 33,
+      "title": "بخش ۵ - کشته شدن گاو برمایه",
+      "concept": "Faranak flees to the Alborz with Fereydun after Zahhak’s men kill Barmaye and destroy their home.",
+      "scenePrompt": "The great piebald cow Barmaye has fallen peacefully beneath a pasture tree; grieving Faranak leads child Fereydun toward the distant Alborz as armed riders search and a small roof burns far behind. No blood.",
+      "characters": [
+        "فرانک",
+        "فریدون خردسال",
+        "برمایه",
+        "سواران ضحاک"
+      ],
+      "references": [
+        "/public/classics/artwork/sections/shahnameh-26.webp",
+        "/public/classics/artwork/sections/shahnameh-20.webp",
+        "/public/classics/artwork/sections/shahnameh-27.webp"
+      ],
+      "output": "/public/classics/artwork/sections/shahnameh-27.webp",
+      "dimensions": "1920x800",
+      "bytes": 591562,
+      "connection": "Exact section ID in lib/classics/text/section-banners.json; selected by sectionReaderContent, replacing legacy generic section artwork while preserving explicit custom reader images.",
+      "qualityControl": "Source verses inspected; unique image reviewed at full size, in contact sheet, and on the local desktop/mobile reader routes; image, title and reading button visible; no overflow or page errors."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1351",
+      "fullPath": "shahname/zahak/sh6",
+      "order": 28,
+      "globalOrder": 34,
+      "title": "بخش ۶ - شانزده‌سالگی فریدون و آگاهی او از گذشته و سرنوشت پدرش",
+      "concept": "At sixteen, Fereydun asks his mother about his lineage and learns of Abtin, Zahhak, Barmaye, and his own survival.",
+      "scenePrompt": "In an Alborz refuge, teenage Fereydun—dark shoulder-length curls, clean-shaven, attentive—listens as Faranak explains his lineage, one hand resting on his shoulder; carved wall panels recall Abtin and Barmaye as memories, with no crown or uprising.",
+      "characters": [
+        "فریدون جوان",
+        "فرانک",
+        "آبتین در یادمان",
+        "برمایه در یادمان"
+      ],
+      "references": [
+        "/public/classics/artwork/sections/shahnameh-26.webp",
+        "/public/classics/artwork/sections/shahnameh-27.webp",
+        "/public/classics/artwork/sections/shahnameh-28.webp"
+      ],
+      "output": "/public/classics/artwork/sections/shahnameh-28.webp",
+      "dimensions": "1920x800",
+      "bytes": 595642,
+      "connection": "Exact section ID in lib/classics/text/section-banners.json; selected by sectionReaderContent, replacing legacy generic section artwork while preserving explicit custom reader images.",
+      "qualityControl": "Source verses inspected; unique image reviewed at full size, in contact sheet, and on the local desktop/mobile reader routes; image, title and reading button visible; no overflow or page errors."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1352",
+      "fullPath": "shahname/zahak/sh7",
+      "order": 29,
+      "globalOrder": 35,
+      "title": "بخش ۷ - کاوهٔ آهنگر و درفش کاویانی و ساخته شدن گرز گاوسر",
+      "concept": "Kaveh rejects Zahhak’s forced oath, raises his leather apron as the Kaviani banner, and calls the people to justice; Fereydun begins forging a bull-headed mace.",
+      "scenePrompt": "At a Persian bazaar, the soot-bearded blacksmith Kaveh tears the false decree and raises his leather apron on a spear; townspeople rally while the young Fereydun and his brothers answer the call, a partly forged bull-headed mace visible by the smithy.",
+      "characters": [
+        "کاوهٔ آهنگر",
+        "فریدون",
+        "کیانوش",
+        "پرمایه",
+        "مردم ایران"
+      ],
+      "references": [
+        "/public/classics/artwork/sections/shahname-28.webp",
+        "codex-clipboard-5061fdc5-29e2-4551-a612-fd09dd06fd0e.png",
+        "/public/classics/artwork/sections/shahnameh-29.webp"
+      ],
+      "output": "/public/classics/artwork/sections/shahnameh-29.webp",
+      "dimensions": "1920x800",
+      "bytes": 618482,
+      "connection": "Exact section ID in lib/classics/text/section-banners.json; selected by sectionReaderContent, replacing legacy generic section artwork while preserving explicit custom reader images.",
+      "qualityControl": "Source verses inspected; unique image reviewed at full size, in contact sheet, and on the local desktop/mobile reader routes; image, title and reading button visible; no overflow or page errors."
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1353",
+      "fullPath": "shahname/zahak/sh8",
+      "order": 30,
+      "globalOrder": 36,
+      "title": "بخش ۸ - به پا خاستن فریدون در برابر ضحاک",
+      "concept": "Fereydun sets out with his brothers and army, reaching the Arvand river on the campaign against Zahhak.",
+      "scenePrompt": "The same young Fereydun leads a Persian column with his brothers, elephants, and buffalo carrying supplies; the host begins crossing the wide Arvand river, no enemy city or battle shown.",
+      "characters": [
+        "فریدون",
+        "کیانوش",
+        "پرمایه",
+        "سپاه ایران"
+      ],
+      "references": [
+        "/public/classics/artwork/sections/shahname-28.webp",
+        "/public/classics/artwork/sections/shahname-29.webp",
+        "/public/classics/artwork/sections/shahnameh-30.webp"
+      ],
+      "output": "/public/classics/artwork/sections/shahnameh-30.webp",
+      "dimensions": "1920x800",
+      "bytes": 634700,
+      "connection": "Exact section ID in lib/classics/text/section-banners.json; selected by sectionReaderContent, replacing legacy generic section artwork while preserving explicit custom reader images.",
+      "qualityControl": "Source verses inspected; unique image reviewed at full size, in contact sheet, and on the local desktop/mobile reader routes; image, title and reading button visible; no overflow or page errors."
+    }
+  ],
+  "batches": [
+    {
+      "batchNumber": 2,
+      "firstBannerNumber": 11,
+      "lastBannerNumber": 20,
+      "sectionsCompleted": 10,
+      "optimizedBytes": 5190628,
+      "averageImageBytes": 519063,
+      "routeQualityControl": "All ten routes passed at desktop and mobile viewports during regression with batch 3; correct image/title/control; legacy/custom override preserved."
+    },
+    {
+      "batchNumber": 3,
+      "firstBannerNumber": 21,
+      "lastBannerNumber": 30,
+      "sectionsCompleted": 10,
+      "optimizedBytes": 5857278,
+      "averageImageBytes": 585728,
+      "contactSheet": ".local-upload-metadata/shahnameh-banner-review-21-30.webp",
+      "pageReviewSheets": [
+        ".local-upload-metadata/shahnameh-page-review-21-25.webp",
+        ".local-upload-metadata/shahnameh-page-review-26-30.webp"
+      ],
+      "routeQualityControl": "All ten mapped routes passed at 1440x900 and 390x844; correct banner image loaded, title and reading button visible, no overflow or page errors."
+    }
+  ],
+  "localRouteQa": {
+    "scope": "Banners 11–30",
+    "routeCount": 20,
+    "viewportChecks": 40,
+    "viewports": [
+      "1440x900",
+      "390x844"
+    ],
+    "pageErrors": 0,
+    "overflowFailures": 0,
+    "customOverridesPreserved": [
+      "shahname/tahmoores/sh1"
+    ],
+    "evidence": ".local-upload-metadata/shahname-reader-qa-11-30/report.json"
+  },
+  "reconciledBy": "docs/shahnameh-banners-progress-v3.json and artifacts/shahnameh-v3-review/batch-20/asset-manifest.json"
+}

@@ -1,0 +1,247 @@
+{
+  "scope": "esfandyar sh11–sh20",
+  "target": {
+    "db": "qafaseh",
+    "host": "127.0.0.1",
+    "port": 5432,
+    "ro": "on"
+  },
+  "checkedAt": "2026-12-06T00:35:49.412Z",
+  "sections": [
+    {
+      "id": "shahnameh-ganjoor-d275703c5b53:s:poem:1585",
+      "path": "shahname/esfandyar/sh11",
+      "order": 443,
+      "couplets": 36,
+      "annotations": 36,
+      "empty": 0,
+      "flags": 2,
+      "glossaryEntries": 15,
+      "notes": 5,
+      "sourceTextSha256": "d885e8079dd87e1b1b1f732437a660a345546bb40449f78cc3979c6a3abe646b",
+      "glossaryValid": true,
+      "sourcesValid": true,
+      "flagsNoted": true,
+      "status": "draft",
+      "sectionProse": {
+        "summary": true,
+        "narrative": true
+      },
+      "pass": true
+    },
+    {
+      "id": "shahnameh-ganjoor-d275703c5b53:s:poem:1586",
+      "path": "shahname/esfandyar/sh12",
+      "order": 444,
+      "couplets": 77,
+      "annotations": 77,
+      "empty": 0,
+      "flags": 0,
+      "glossaryEntries": 9,
+      "notes": 11,
+      "sourceTextSha256": "48e3dbadb1b91808183b20c96c10308f7646cca03e662ddb172c77b3fb1aa01a",
+      "glossaryValid": true,
+      "sourcesValid": true,
+      "flagsNoted": true,
+      "status": "draft",
+      "sectionProse": {
+        "summary": true,
+        "narrative": true
+      },
+      "pass": true
+    },
+    {
+      "id": "shahnameh-ganjoor-d275703c5b53:s:poem:1587",
+      "path": "shahname/esfandyar/sh13",
+      "order": 445,
+      "couplets": 36,
+      "annotations": 36,
+      "empty": 0,
+      "flags": 2,
+      "glossaryEntries": 19,
+      "notes": 0,
+      "sourceTextSha256": "5a95b61504a630bbceb21c13be4980549d4602315bd1a3ec69e5a29c5cb6f579",
+      "glossaryValid": true,
+      "sourcesValid": true,
+      "flagsNoted": true,
+      "status": "draft",
+      "sectionProse": {
+        "summary": true,
+        "narrative": true
+      },
+      "pass": true
+    },
+    {
+      "id": "shahnameh-ganjoor-d275703c5b53:s:poem:1588",
+      "path": "shahname/esfandyar/sh14",
+      "order": 446,
+      "couplets": 49,
+      "annotations": 49,
+      "empty": 0,
+      "flags": 12,
+      "glossaryEntries": 42,
+      "notes": 0,
+      "sourceTextSha256": "79020ae01bfeb30f7e16bfce0227e0dab61af3137954af13ec9809b3a67d7f55",
+      "glossaryValid": true,
+      "sourcesValid": true,
+      "flagsNoted": true,
+      "status": "draft",
+      "sectionProse": {
+        "summary": true,
+        "narrative": true
+      },
+      "pass": true
+    },
+    {
+      "id": "shahnameh-ganjoor-d275703c5b53:s:poem:1589",
+      "path": "shahname/esfandyar/sh15",
+      "order": 447,
+      "couplets": 20,
+      "annotations": 20,
+      "empty": 0,
+      "flags": 3,
+      "glossaryEntries": 7,
+      "notes": 4,
+      "sourceTextSha256": "239d5d6996f0bb6b4d6b1e21f727022473d540131083edc8208ba8a383adc81e",
+      "glossaryValid": true,
+      "sourcesValid": true,
+      "flagsNoted": true,
+      "status": "draft",
+      "sectionProse": {
+        "summary": true,
+        "narrative": true
+      },
+      "pass": true
+    },
+    {
+      "id": "shahnameh-ganjoor-d275703c5b53:s:poem:1590",
+      "path": "shahname/esfandyar/sh16",
+      "order": 448,
+      "couplets": 40,
+      "annotations": 40,
+      "empty": 0,
+      "flags": 5,
+      "glossaryEntries": 9,
+      "notes": 16,
+      "sourceTextSha256": "ecf82fd581af973636f48125213262e764b042314048ea2d8328a8bbaecfca74",
+      "glossaryValid": true,
+      "sourcesValid": true,
+      "flagsNoted": true,
+      "status": "draft",
+      "sectionProse": {
+        "summary": true,
+        "narrative": true
+      },
+      "pass": true
+    },
+    {
+      "id": "shahnameh-ganjoor-d275703c5b53:s:poem:1591",
+      "path": "shahname/esfandyar/sh17",
+      "order": 449,
+      "couplets": 42,
+      "annotations": 42,
+      "empty": 0,
+      "flags": 13,
+      "glossaryEntries": 25,
+      "notes": 0,
+      "sourceTextSha256": "63bc4f01988aa64befcf7106e652d10610aba0b76671e79f29daee16556501ae",
+      "glossaryValid": true,
+      "sourcesValid": true,
+      "flagsNoted": true,
+      "status": "draft",
+      "sectionProse": {
+        "summary": true,
+        "narrative": true
+      },
+      "pass": true
+    },
+    {
+      "id": "shahnameh-ganjoor-d275703c5b53:s:poem:1592",
+      "path": "shahname/esfandyar/sh18",
+      "order": 450,
+      "couplets": 62,
+      "annotations": 62,
+      "empty": 0,
+      "flags": 12,
+      "glossaryEntries": 47,
+      "notes": 0,
+      "sourceTextSha256": "8fe3720e4302d8cf25974c415d7ee1dbf831c603c2de1428b3043a6dc075b0d2",
+      "glossaryValid": true,
+      "sourcesValid": true,
+      "flagsNoted": true,
+      "status": "draft",
+      "sectionProse": {
+        "summary": true,
+        "narrative": true
+      },
+      "pass": true
+    },
+    {
+      "id": "shahnameh-ganjoor-d275703c5b53:s:poem:1593",
+      "path": "shahname/esfandyar/sh19",
+      "order": 451,
+      "couplets": 92,
+      "annotations": 92,
+      "empty": 0,
+      "flags": 6,
+      "glossaryEntries": 15,
+      "notes": 14,
+      "sourceTextSha256": "8db115a6abb4f979e03efb5b28365231f733b158de56f62e73f31ae456c4343b",
+      "glossaryValid": true,
+      "sourcesValid": true,
+      "flagsNoted": true,
+      "status": "draft",
+      "sectionProse": {
+        "summary": true,
+        "narrative": true
+      },
+      "pass": true
+    },
+    {
+      "id": "shahnameh-ganjoor-d275703c5b53:s:poem:1594",
+      "path": "shahname/esfandyar/sh20",
+      "order": 452,
+      "couplets": 51,
+      "annotations": 51,
+      "empty": 0,
+      "flags": 3,
+      "glossaryEntries": 17,
+      "notes": 14,
+      "sourceTextSha256": "0850087fcf34a9b11dd1ee5a0fbe8c9e26916838595fddce9917d22c9659e5d9",
+      "glossaryValid": true,
+      "sourcesValid": true,
+      "flagsNoted": true,
+      "status": "draft",
+      "sectionProse": {
+        "summary": true,
+        "narrative": true
+      },
+      "pass": true
+    }
+  ],
+  "totalSections": 10,
+  "totalCouplets": 505,
+  "totalFlags": 58,
+  "blockMetadataChanged": 158,
+  "meaningBodyChanges": [
+    {
+      "path": "shahname/esfandyar/sh19",
+      "verse": 9,
+      "previous": "رستم به یاد شاه نوشید و از آن جام، گرد و غبار زردفام برخاست.",
+      "current": "رستم جام را به یاد شاهنشاه نوشید و آن شراب زردفام را یکسره سرکشید."
+    }
+  ],
+  "poemTextChanges": 0,
+  "sourceMismatches": 0,
+  "previousFlags": 97,
+  "clearedFlags": 39,
+  "glossaryPairEntriesNormalized": 70,
+  "incompleteGlossaryExplanationsMovedToNotes": 163,
+  "allDraft": true,
+  "allContentCovered": true,
+  "allProsePresent": true,
+  "allFlagNotesPresent": true,
+  "poemTextComparedAgainstGanjoor": true,
+  "backupOrPublication": "not in this scope",
+  "productionTouched": false
+}

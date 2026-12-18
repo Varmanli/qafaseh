@@ -1,0 +1,704 @@
+{
+  "verified": true,
+  "database": {
+    "db": "qafaseh",
+    "host": "127.0.0.1",
+    "port": 5432
+  },
+  "scope": {
+    "orders": [
+      433,
+      442
+    ],
+    "sections": 10,
+    "couplets": 441
+  },
+  "sourceTextHash": "c813a5be4f1bde1ff5115c96e632e2e244f50270365b81355b04c835b230d0b5",
+  "sourceTextChanged": false,
+  "originalIdsAndOrderPreserved": true,
+  "initialFlags": 271,
+  "openFlags": 110,
+  "glossaryEntries": 221,
+  "noteBlocks": 44,
+  "malformedGlossaryEntries": 0,
+  "blockSourcesMissing": 0,
+  "openFlagsMissingReason": [],
+  "allDraftsNonempty": true,
+  "allNarrativesAndSummariesPresent": true,
+  "allSectionsDraft": true,
+  "sections": [
+    {
+      "path": "shahname/esfandyar/sh1",
+      "order": 433,
+      "couplets": 16,
+      "drafts": 16,
+      "empty": 0,
+      "flags": [
+        11,
+        12,
+        13
+      ],
+      "sectionFlag": true,
+      "glossary": 9,
+      "noteBlocks": 9,
+      "sectionHistory": 2
+    },
+    {
+      "path": "shahname/esfandyar/sh2",
+      "order": 434,
+      "couplets": 58,
+      "drafts": 58,
+      "empty": 0,
+      "flags": [
+        12,
+        27,
+        38
+      ],
+      "sectionFlag": true,
+      "glossary": 19,
+      "noteBlocks": 20,
+      "sectionHistory": 2
+    },
+    {
+      "path": "shahname/esfandyar/sh3",
+      "order": 435,
+      "couplets": 42,
+      "drafts": 42,
+      "empty": 0,
+      "flags": [
+        3,
+        12,
+        15,
+        16,
+        17,
+        18,
+        19,
+        21,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        37,
+        42
+      ],
+      "sectionFlag": true,
+      "glossary": 23,
+      "noteBlocks": 0,
+      "sectionHistory": 2
+    },
+    {
+      "path": "shahname/esfandyar/sh4",
+      "order": 436,
+      "couplets": 50,
+      "drafts": 50,
+      "empty": 0,
+      "flags": [
+        5,
+        8,
+        9,
+        18,
+        19,
+        20,
+        23,
+        24,
+        25,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        35,
+        36,
+        39,
+        43,
+        44,
+        45,
+        46
+      ],
+      "sectionFlag": true,
+      "glossary": 31,
+      "noteBlocks": 0,
+      "sectionHistory": 2
+    },
+    {
+      "path": "shahname/esfandyar/sh5",
+      "order": 437,
+      "couplets": 37,
+      "drafts": 37,
+      "empty": 0,
+      "flags": [
+        8
+      ],
+      "sectionFlag": true,
+      "glossary": 13,
+      "noteBlocks": 11,
+      "sectionHistory": 2
+    },
+    {
+      "path": "shahname/esfandyar/sh6",
+      "order": 438,
+      "couplets": 29,
+      "drafts": 29,
+      "empty": 0,
+      "flags": [
+        17,
+        27
+      ],
+      "sectionFlag": true,
+      "glossary": 15,
+      "noteBlocks": 4,
+      "sectionHistory": 2
+    },
+    {
+      "path": "shahname/esfandyar/sh7",
+      "order": 439,
+      "couplets": 66,
+      "drafts": 66,
+      "empty": 0,
+      "flags": [
+        6,
+        18,
+        19,
+        20,
+        36,
+        37,
+        38,
+        39,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        64,
+        65,
+        66
+      ],
+      "sectionFlag": true,
+      "glossary": 27,
+      "noteBlocks": 0,
+      "sectionHistory": 2
+    },
+    {
+      "path": "shahname/esfandyar/sh8",
+      "order": 440,
+      "couplets": 32,
+      "drafts": 32,
+      "empty": 0,
+      "flags": [
+        6,
+        7,
+        11,
+        12,
+        14,
+        16,
+        24,
+        25,
+        27
+      ],
+      "sectionFlag": true,
+      "glossary": 20,
+      "noteBlocks": 0,
+      "sectionHistory": 2
+    },
+    {
+      "path": "shahname/esfandyar/sh9",
+      "order": 441,
+      "couplets": 56,
+      "drafts": 56,
+      "empty": 0,
+      "flags": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        9,
+        12,
+        22,
+        24,
+        27,
+        28,
+        31,
+        32,
+        39,
+        43,
+        53,
+        54
+      ],
+      "sectionFlag": true,
+      "glossary": 30,
+      "noteBlocks": 0,
+      "sectionHistory": 2
+    },
+    {
+      "path": "shahname/esfandyar/sh10",
+      "order": 442,
+      "couplets": 55,
+      "drafts": 55,
+      "empty": 0,
+      "flags": [
+        12,
+        15,
+        16,
+        19,
+        21,
+        23,
+        24,
+        25,
+        26,
+        28,
+        29,
+        31,
+        38,
+        41,
+        49
+      ],
+      "sectionFlag": true,
+      "glossary": 34,
+      "noteBlocks": 0,
+      "sectionHistory": 2
+    }
+  ],
+  "flagResolution": {
+    "resolved": 161,
+    "open": 110,
+    "bodyEdits": [
+      {
+        "path": "shahname/esfandyar/sh3",
+        "verse": 37,
+        "bodyChanged": true,
+        "resolved": false,
+        "open": true,
+        "reason": "معنی قبلی نسبت «گنج» و «خون و رنج» را نارسا می‌کرد؛ بازنویسی محتاطانه شد و ابهام واژه/رابطه در پرچم باز ماند."
+      },
+      {
+        "path": "shahname/esfandyar/sh8",
+        "verse": 12,
+        "bodyChanged": true,
+        "resolved": false,
+        "open": true,
+        "reason": "متن محلی از پایین‌آمدنِ دیدبان نمی‌گوید؛ «پدیدار شد» و ماندن اندیشناک بر زین، از افزودهٔ بی‌شاهد جلوگیری می‌کند."
+      },
+      {
+        "path": "shahname/esfandyar/sh8",
+        "verse": 27,
+        "bodyChanged": true,
+        "resolved": false,
+        "open": true,
+        "reason": "معنی پیشین گوینده را بی‌دلیل رستم می‌گرفت؛ صورت محتاطانه، پرسیدن و شنیدن نام بهمن را نگه می‌دارد و نحو فشرده را علامت‌دار می‌کند."
+      },
+      {
+        "path": "shahname/esfandyar/sh9",
+        "verse": 22,
+        "bodyChanged": true,
+        "resolved": false,
+        "open": true,
+        "reason": "«فرود آمد» از متن برنمی‌آید؛ معنی به بازگشت از مسیر، محتاطانه شد و نحو «سر اندر کشید» همچنان پرچم دارد."
+      },
+      {
+        "path": "shahname/esfandyar/sh10",
+        "verse": 15,
+        "bodyChanged": true,
+        "resolved": false,
+        "open": true,
+        "reason": "ترتیب عبارت به زبان امروز روشن شد؛ تعبیر «سه پاس» با شرح نوبت‌های شبانه‌روز حفظ شد."
+      },
+      {
+        "path": "shahname/esfandyar/sh10",
+        "verse": 19,
+        "bodyChanged": true,
+        "resolved": false,
+        "open": true,
+        "reason": "«خواهشگری» درخواست/میانجیگری است، نه صرف پیام‌رسانی؛ معنی قبلی اصلاح شد اما مراد دقیق کنش در پرچم باقی است."
+      }
+    ]
+  },
+  "metadataNormalization": {
+    "misfiledGlossaryNotesMoved": 55,
+    "remainingValidGlossaryEntries": 221,
+    "noteBearingBlocks": 44,
+    "entries": [
+      {
+        "path": "shahname/esfandyar/sh1",
+        "verse": 3,
+        "count": 1,
+        "notes": [
+          "مصراع دوم اشاره به خوراک بزم دارد."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh1",
+        "verse": 7,
+        "count": 1,
+        "notes": [
+          "جان‌بخشی به نرگس."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh1",
+        "verse": 9,
+        "count": 1,
+        "notes": [
+          "«هر دوان» یعنی هر دوی آن دو."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh1",
+        "verse": 10,
+        "count": 1,
+        "notes": [
+          "اشاره به صدای رعد."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh1",
+        "verse": 11,
+        "count": 2,
+        "notes": [
+          "ضبط «درفشان شود» در متن محل بحث است",
+          "حاشیهٔ گنجور خوانش «در افشان شود» را پیشنهاد می‌کند."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh1",
+        "verse": 12,
+        "count": 2,
+        "notes": [
+          "در ضبط گنجور «به عشق هوا بر زمین شد گوا» آمده",
+          "حاشیهٔ بررسی‌شده خوانش «سرشک هوا بر زمین شد گوا» را برای تصویر باران پیشنهاد کرده است."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh1",
+        "verse": 13,
+        "count": 1,
+        "notes": [
+          "معنای دقیق ترکیب محل اختلاف است."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh1",
+        "verse": 14,
+        "count": 1,
+        "notes": [
+          "در بیت می‌تواند به آواز/گفتار کهن نیز اشاره داشته باشد."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh1",
+        "verse": 16,
+        "count": 1,
+        "notes": [
+          "تشبیه رعد به آواز رستم، زمینه‌ای سوگوارانه برای داستان رستم و اسفندیار می‌سازد."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh2",
+        "verse": 1,
+        "count": 1,
+        "notes": [
+          "این بیت قاب رواییِ شاعرانه‌ای است برای ورود به داستان."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh2",
+        "verse": 3,
+        "count": 1,
+        "notes": [
+          "«گرفته اندر برش» یعنی پیوسته در آغوش داشتن."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh2",
+        "verse": 12,
+        "count": 1,
+        "notes": [
+          "عبارت نیازمند مقابله با ضبط است."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh2",
+        "verse": 13,
+        "count": 2,
+        "notes": [
+          "سوگند اسفندیار، تهدیدی در اوج خشم و مستی است",
+          "آن را قصد قطعی روایت نگیریم."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh2",
+        "verse": 15,
+        "count": 1,
+        "notes": [
+          "خارشدن آن کنایه از اندوه."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh2",
+        "verse": 21,
+        "count": 2,
+        "notes": [
+          "مادر او را به شکیبایی و دلیریِ باوقار فرامی‌خواند",
+          "مصراع دوم در بافت اندرز است."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh2",
+        "verse": 23,
+        "count": 2,
+        "notes": [
+          "این داوریِ زن‌ستیزانه از زبان شخصیت است، نه حکم راوی",
+          "در بازنمایی معنایی حفظ شود."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh2",
+        "verse": 24,
+        "count": 2,
+        "notes": [
+          "این بیت ادامهٔ همان باور شخصیت‌محور و زن‌ستیزانه است",
+          "باید بافت گفتار را روشن نگه داشت."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh2",
+        "verse": 27,
+        "count": 1,
+        "notes": [
+          "ترکیب به مقابله نیاز دارد."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh2",
+        "verse": 30,
+        "count": 1,
+        "notes": [
+          "زیج/اخترشناسان در بیت‌های بعد می‌آیند."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh2",
+        "verse": 36,
+        "count": 1,
+        "notes": [
+          "سخن جاماسپ، پیش‌گوییِ اندوهبار دربارهٔ سرنوشت شاه."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh2",
+        "verse": 37,
+        "count": 1,
+        "notes": [
+          "مرگ به دست شیر در اینجا آرزوی شاعرانهٔ گریز از دیدن آیندهٔ تلخ است."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh2",
+        "verse": 38,
+        "count": 2,
+        "notes": [
+          "گوینده جاماسپ است",
+          "بیت به‌سبب فشردگی نحوی نیازمند توجه در انتساب ضمیرهاست."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh2",
+        "verse": 42,
+        "count": 1,
+        "notes": [
+          "اشاره به خوان‌های اسفندیار و کشتن اژدها."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh2",
+        "verse": 46,
+        "count": 1,
+        "notes": [
+          "«بد» در اینجا به معنی دشوار و ناخوشایند است."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh2",
+        "verse": 47,
+        "count": 1,
+        "notes": [
+          "پرسش گشتاسپ در پیِ دانستن سرنوشت پسر است."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh2",
+        "verse": 49,
+        "count": 1,
+        "notes": [
+          "زاولستان/زابلستان سرزمین اوست."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh2",
+        "verse": 52,
+        "count": 1,
+        "notes": [
+          "این پرسش بخشی از چاره‌جویی شاه برای دور نگه داشتن اسفندیار از رستم است."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh2",
+        "verse": 55,
+        "count": 1,
+        "notes": [
+          "تصویر سرنوشت چون اژدهایی چنگال‌دار."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh2",
+        "verse": 58,
+        "count": 1,
+        "notes": [
+          "این پایان، زمینهٔ تصمیم‌های زیان‌بار بعدی گشتاسپ را می‌چیند."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh5",
+        "verse": 6,
+        "count": 1,
+        "notes": [
+          "اغراق در خون‌ریزی‌های رستم."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh5",
+        "verse": 7,
+        "count": 1,
+        "notes": [
+          "تصویر حماسیِ درخشش شمشیر."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh5",
+        "verse": 8,
+        "count": 1,
+        "notes": [
+          "مرجع و لقب نیازمند بررسی نسخه‌ای."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh5",
+        "verse": 12,
+        "count": 1,
+        "notes": [
+          "این نفرین از زبان کتایون است و متوجه قدرت‌طلبی و جنگ‌افروزی دربار."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh5",
+        "verse": 16,
+        "count": 1,
+        "notes": [
+          "پند به پرهیز از رویارویی با رستم."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh5",
+        "verse": 21,
+        "count": 1,
+        "notes": [
+          "اسفندیار می‌پذیرد که فرمان ناعادلانه است، اما از اجرای آن نمی‌تواند سرباز بزند."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh5",
+        "verse": 25,
+        "count": 1,
+        "notes": [
+          "«سرد شنیدن» یعنی پاسخ نامهربان یا سرپیچی شنیدن."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh5",
+        "verse": 26,
+        "count": 1,
+        "notes": [
+          "اغراق در سوگواری کتایون."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh5",
+        "verse": 31,
+        "count": 1,
+        "notes": [
+          "تعبیر دوزخ کنایه از میدان مرگبار جنگ."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh5",
+        "verse": 33,
+        "count": 2,
+        "notes": [
+          "این نگاه زن‌ستیزانه از زبان اسفندیار است",
+          "در معنی باید به گوینده نسبت داده شود، نه راوی."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh5",
+        "verse": 35,
+        "count": 1,
+        "notes": [
+          "این تصمیمِ اسفندیار برخلاف هشدار مادر، خطر مأموریت را کم‌اهمیت می‌شمارد."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh6",
+        "verse": 7,
+        "count": 1,
+        "notes": [
+          "در روایت، رفتار با حیوان بازتاب خرافه و اضطراب جنگاوران است."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh6",
+        "verse": 12,
+        "count": 2,
+        "notes": [
+          "این سخن اسفندیار نوعی پذیرش تقدیر است",
+          "در برابر اضطراب فال."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh6",
+        "verse": 17,
+        "count": 2,
+        "notes": [
+          "مصراع دوم فشرده است و نیازمند مقابله",
+          "«راد مردان» می‌تواند بزرگان/بخشندگان سپاه باشد."
+        ]
+      },
+      {
+        "path": "shahname/esfandyar/sh6",
+        "verse": 22,
+        "count": 2,
+        "notes": [
+          "بیت ستایش رستم است",
+          "«جهان راست کردن» یعنی برقراری امنیت و داد."
+        ]
+      }
+    ]
+  },
+  "sourcesReviewed": [
+    "https://ganjoor.net/ferdousi/shahname/esfandyar/sh1",
+    "https://ganjoor.net/ferdousi/shahname/esfandyar/sh2",
+    "https://ganjoor.net/ferdousi/shahname/esfandyar/sh9",
+    "https://ganjoor.net/ferdousi/shahname/esfandyar/sh10",
+    "https://vajehyab.com/dehkhoda/%D8%A8%D8%A7%D8%AF%D9%87",
+    "https://vajehyab.com/dehkhoda/%D9%BE%D8%A7%D9%84%D9%87%D9%86%DA%AF",
+    "https://www.ivajeh.ir/ganjine/Ferdowsi/shahname/esfandyar/1584"
+  ]
+}

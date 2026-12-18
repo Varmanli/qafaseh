@@ -1,6 +1,7 @@
 import { sectionContentSchema } from "./section-content";
 import sectionBannerManifest from "./section-banners.json";
 import sectionBannerCaptions from "./section-banner-captions.json";
+import shahnameh from "./shahnameh-narratives.json";
 import { resolveClassicsReaderImage } from "../ferdowsi/image-fallback";
 import { isWorkSlugVisible } from "../catalog/visibility";
 import { pool } from "@/db";
@@ -52,8 +53,14 @@ export async function publicEdition(slug: string): Promise<Edition | null> {
   }
 }
 export async function editionSections(edition: Edition): Promise<Section[]> {
-  return (await pool.query<Section>(`SELECT id,parent_id,full_path,title,global_order,has_text,metadata FROM classics.work_sections WHERE edition_id=$1 AND ${visibility} ORDER BY global_order,id`, [edition.id, draftAccess.has(edition)])).rows;
+  return (await pool.query<Section>(`SELECT id,parent_id,full_path,title,global_order,has_text,
+    jsonb_build_object('reader',metadata->'reader') AS metadata
+    FROM classics.work_sections WHERE edition_id=$1 AND ${visibility} ORDER BY global_order,id`, [edition.id, draftAccess.has(edition)])).rows;
 }
+
+// Only the approved text snapshot is public. Later editorial drafts stay private.
+const publishedNarratives: Record<string, string> = shahnameh.narratives;
+
 export async function editionSectionAvailability(edition: Edition, includeDrafts: boolean) {
   const { rows } = await pool.query<SectionAvailability>(
     `SELECT id,parent_id,full_path,title,global_order,has_text,metadata->'reader'->>'storySlug' AS story_slug,
@@ -64,6 +71,11 @@ export async function editionSectionAvailability(edition: Edition, includeDrafts
      FROM classics.work_sections WHERE edition_id=$1 AND ${visibility} ORDER BY global_order,id`,
     [edition.id, draftAccess.has(edition), includeDrafts],
   );
+  if (edition.id === shahnameh.editionId) {
+    for (const section of rows) {
+      if (section.has_text && Object.hasOwn(publishedNarratives, section.id)) section.narrative = true;
+    }
+  }
   return rows;
 }
 export async function editionBlockCounts(edition: Edition) {
@@ -97,6 +109,10 @@ export function sectionHref(slug: string, path: string, preview?: string) {
 
 export function sectionReaderContent(section: Section) {
   const content = sectionContentSchema.parse(section.metadata?.reader ?? {});
+  const published = section.has_text && publishedNarratives[section.id];
+  if (published && (!content.narrative.trim() || shahnameh.supersededReaderRevisions.includes(content.revision ?? ""))) {
+    content.narrative = published;
+  }
   const banner = (sectionBannerManifest.sections as Record<string, string>)[section.id];
   const caption = (sectionBannerCaptions.captions as Record<string, string>)[section.id];
   const usesLegacySectionArtwork = content.banner.startsWith("/classics/artwork/section-banners/");

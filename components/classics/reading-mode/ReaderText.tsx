@@ -50,7 +50,7 @@ function OriginalBlock({ block, meaning, link, showOrnament }: { block: TextBloc
 export function OriginalText({ blocks, meanings, link, showOrnament = false }: Pick<ReaderChunk, "blocks" | "meanings"> & { link: (id: string) => string; showOrnament?: boolean }) {
   const annotations = new Map(meanings.map(meaning => [meaning.text_block_id, meaning]));
   const content = blocks.map(block => <OriginalBlock key={block.id} block={block} meaning={annotations.get(block.id)} link={link} showOrnament={showOrnament} />);
-  return showOrnament ? <div className="focus-reader-original-text is-shahnameh">{content}</div> : content;
+  return showOrnament ? <div className="focus-reader-original-text has-ornaments">{content}</div> : content;
 }
 
 function ReadingImage({ src, alt, id, title, caption }: { src: string; alt: string; id: string; title: string; caption?: string }) {

@@ -741,7 +741,6 @@ html:has(.gl-panel[open]) {
 .gl-neighbors,
 .gl-neighbors a,
 .gl-tabs,
-.gl-pair,
 .gl-meaning summary,
 .gl-tools label,
 .gl-contents {
@@ -874,11 +873,17 @@ html:has(.gl-panel[open]) {
   margin: auto;
 }
 .gl-text {
+  --size: var(--desktop-size);
   font: 400 var(--size) / var(--spacing)
     var(--font, Vazirmatn, Tahoma, sans-serif);
   overflow-wrap: anywhere;
   animation: gl-fade 0.26s;
   container-type: inline-size;
+}
+@media (max-width: 760px) {
+  .gl-text {
+    --size: var(--mobile-size);
+  }
 }
 .gl-text:is([data-mode="original"], [data-mode="narrative"], [data-mode="summary"]) {
   box-sizing: border-box;
@@ -938,45 +943,69 @@ html:has(.gl-panel[open]) {
   background: var(--surface);
   color: var(--gold);
 }
-.gl-couplet {
-  margin: 0.25em 0;
-  padding: 0.25em 0;
-}
 .gl-pair {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
-  align-items: center;
-  justify-items: stretch;
-  gap: clamp(24px, 5vw, 56px);
-  width: 100%;
-  overflow-x: auto;
-  white-space: nowrap;
   text-align: center;
   font-family: var(--font, Estedad, Vazirmatn, sans-serif);
   font-weight: 550;
-  font-size: clamp(15px, 2.2vw, var(--size));
   cursor: pointer;
   list-style: none;
-  scrollbar-width: thin;
-  scrollbar-color: var(--line) transparent;
 }
-.gl-pair > span {
-  min-width: max-content;
-  white-space: nowrap;
-}
-.gl-pair > span:first-child { justify-self: end; text-align: left; }
-.gl-pair > span:last-child { justify-self: start; text-align: right; }
-.gl-pair .gl-word {
-  white-space: nowrap;
-}
-.gl-verse-reading { margin-block: 0.2em 0.35em; }
 .gl-verse-reading > p { text-align: center; }
-.gl-couplet:has(> .gl-number) .gl-pair {
-  width: auto;
-  margin-inline: 24px;
+
+@media (width > 760px) {
+  .gl-couplet {
+    margin: 0.25em 0;
+    padding: 0.25em 0;
+  }
+  .gl-pair {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    justify-items: stretch;
+    gap: clamp(24px, 5vw, 56px);
+    overflow-x: auto;
+    white-space: nowrap;
+    font-size: clamp(15px, 2.2vw, var(--size));
+    scrollbar-width: thin;
+    scrollbar-color: var(--line) transparent;
+  }
+  .gl-pair > span {
+    min-width: max-content;
+    white-space: nowrap;
+  }
+  .gl-pair > span:first-child { justify-self: end; text-align: left; }
+  .gl-pair > span:last-child { justify-self: start; text-align: right; }
+  .gl-pair .gl-word {
+    white-space: nowrap;
+  }
+  .gl-verse-reading { margin-block: 0.2em 0.35em; }
+  .gl-couplet:has(> .gl-number) .gl-pair {
+    margin-inline: 24px;
+  }
+  .gl-pair svg {
+    color: var(--gold);
+  }
 }
-.gl-pair svg {
-  color: var(--gold);
+
+@media (max-width: 760px) {
+  .gl-couplet {
+    padding-block: .6em;
+  }
+  .gl-couplet + .gl-couplet {
+    border-block-start: 1px solid color-mix(in srgb, var(--line) 60%, transparent);
+  }
+  .gl-couplet > .gl-number {
+    top: calc((.6 + var(--spacing) / 2) * var(--size));
+  }
+  .gl-pair {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .1em;
+    text-wrap: balance;
+  }
+  .gl-couplet:has(> .gl-number) .gl-pair {
+    margin-inline: 1.25em;
+  }
+  .gl-pair > svg { display: none; }
 }
 .gl-meaning {
   font: 14px/2 Vazirmatn;
@@ -1204,9 +1233,6 @@ html:has(.gl-panel[open]) {
   .gl-tabs button {
     font-size: 13px;
     padding: 10px 3px;
-  }
-  .gl-text {
-    font-size: calc(var(--size) - 2px);
   }
   .gl-neighbors {
     font-size: 13px;

@@ -1,0 +1,306 @@
+{
+  "mission": "زیرنویس ادبی اختصاصی ۸۵۷ تصویر شاهنامه‌سرا",
+  "editionId": "shahnameh-ganjoor-d275703c5b53",
+  "totalImages": 857,
+  "completed": 857,
+  "remaining": 0,
+  "visuallyReviewed": 857,
+  "needsReview": [],
+  "lastCompletedImage": 857,
+  "batches": [
+    {
+      "from": 1,
+      "to": 25,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-001.jpg",
+      "textEvidence": [
+        "docs/shahnameh-editorial-progress.json",
+        "artifacts/shahnameh-caption-work/section-context.json",
+        "https://ganjoor.net/ferdousi/shahname/aghaz/sh1",
+        "https://ganjoor.net/ferdousi/shahname/aghaz/sh2",
+        "https://ganjoor.net/ferdousi/shahname/aghaz/sh3",
+        "https://ganjoor.net/ferdousi/shahname/aghaz/sh4",
+        "https://ganjoor.net/ferdousi/shahname/aghaz/sh5",
+        "https://ganjoor.net/ferdousi/shahname/aghaz/sh6",
+        "https://ganjoor.net/ferdousi/shahname/aghaz/sh7",
+        "https://ganjoor.net/ferdousi/shahname/aghaz/sh8",
+        "https://ganjoor.net/ferdousi/shahname/aghaz/sh9",
+        "https://ganjoor.net/ferdousi/shahname/aghaz/sh10",
+        "artifacts/shahnameh-caption-work/section-context.json (items 11–25)"
+      ]
+    },
+    {
+      "from": 26,
+      "to": 50,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-026.jpg",
+      "textEvidence": "artifacts/shahnameh-caption-work/section-context.json (items 26–50; poems and editorial headings)"
+    },
+    {
+      "from": 51,
+      "to": 75,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-051.jpg",
+      "textEvidence": "artifacts/shahnameh-caption-work/section-context.json (items 51–75; poems and editorial headings)"
+    },
+    {
+      "from": 76,
+      "to": 100,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-076.jpg",
+      "textEvidence": "artifacts/shahnameh-caption-work/section-context.json (items 76–100; poems and editorial headings)"
+    },
+    {
+      "from": 101,
+      "to": 125,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-101.jpg",
+      "textEvidence": "artifacts/shahnameh-caption-work/section-context.json (items 101–125; editorial headings)"
+    },
+    {
+      "from": 126,
+      "to": 150,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-126.jpg",
+      "textEvidence": "artifacts/shahnameh-caption-work/section-context.json (items 126–150; editorial headings)"
+    },
+    {
+      "from": 151,
+      "to": 175,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-151.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 151–175)"
+    },
+    {
+      "from": 176,
+      "to": 200,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-176.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 176–201)"
+    },
+    {
+      "from": 201,
+      "to": 225,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-201.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 201–225)"
+    },
+    {
+      "from": 226,
+      "to": 250,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-226.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 226–250)"
+    },
+    {
+      "from": 251,
+      "to": 275,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-251.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 251–275)"
+    },
+    {
+      "from": 276,
+      "to": 300,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-276.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 276–300)"
+    },
+    {
+      "from": 301,
+      "to": 325,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-301.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 301–325)"
+    },
+    {
+      "from": 326,
+      "to": 350,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-326.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 326–351)"
+    },
+    {
+      "from": 351,
+      "to": 375,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-351.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 351–375)"
+    },
+    {
+      "from": 376,
+      "to": 400,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-376.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 376–400)"
+    },
+    {
+      "from": 401,
+      "to": 425,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-401.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 401–425)"
+    },
+    {
+      "from": 426,
+      "to": 450,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-426.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 426–450)"
+    },
+    {
+      "from": 451,
+      "to": 475,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-451.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 451–475)"
+    },
+    {
+      "from": 476,
+      "to": 500,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-476.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 476–500)"
+    },
+    {
+      "from": 501,
+      "to": 525,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-501.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 501–525)"
+    },
+    {
+      "from": 526,
+      "to": 550,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-526.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 526–550)"
+    },
+    {
+      "from": 551,
+      "to": 575,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-551.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 551–575)"
+    },
+    {
+      "from": 576,
+      "to": 600,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-576.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 576–600)"
+    },
+    {
+      "from": 601,
+      "to": 625,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-601.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 601–625)"
+    },
+    {
+      "from": 626,
+      "to": 650,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-626.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 626–650)"
+    },
+    {
+      "from": 651,
+      "to": 675,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-651.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 651–675)"
+    },
+    {
+      "from": 676,
+      "to": 700,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-676.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 676–700)"
+    },
+    {
+      "from": 701,
+      "to": 725,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-701.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 701–725)"
+    },
+    {
+      "from": 726,
+      "to": 750,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-726.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 726–751)"
+    },
+    {
+      "from": 751,
+      "to": 775,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-751.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 751–775)"
+    },
+    {
+      "from": 776,
+      "to": 800,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-776.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 776–800)"
+    },
+    {
+      "from": 801,
+      "to": 825,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-801.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 801–825)"
+    },
+    {
+      "from": 826,
+      "to": 850,
+      "captionCount": 25,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-826.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 826–850)"
+    },
+    {
+      "from": 851,
+      "to": 857,
+      "captionCount": 7,
+      "status": "complete",
+      "visualReview": "artifacts/shahnameh-caption-work/batch-851.jpg",
+      "textEvidence": "docs/shahnameh-editorial-progress.json (section title and story summary; items 851–857)"
+    }
+  ]
+}

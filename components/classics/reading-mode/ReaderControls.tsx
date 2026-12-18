@@ -5,12 +5,12 @@ import { RotateCcw, X } from "lucide-react";
 import { normalizeLiteraryText } from "@/lib/classics/text/normalize";
 import type { ReaderSection } from "@/lib/classics/text/reading-mode";
 import { SITE_FONT_OPTIONS } from "@/lib/settings/fonts";
+import { defaultSizes, readerSizes, resetReaderSettings, savedSizes, useReaderSizeKey } from "./reader-size";
 
-const sizes = [18, 22, 26, 30];
 const spacings = [1.75, 2, 2.5, 3];
 const widths = [560, 700, 900, 1100];
 const themes = ["system", "light", "dark", "paper"] as const;
-export const defaultSettings = { size: 22, spacing: 2.5, width: 700, theme: "system", font: "site", numbers: true };
+export const defaultSettings = { ...defaultSizes, spacing: 2.5, width: 700, theme: "system", font: "site", numbers: true };
 export const shahnamehDefaultSettings = { ...defaultSettings, width: 1100 };
 export type ReaderSettings = typeof defaultSettings;
 
@@ -18,7 +18,7 @@ export function validatedSettings(value: unknown, defaults: ReaderSettings = def
   const saved = value as Partial<ReaderSettings> | null;
   if (!saved) return defaults;
   return {
-    size: sizes.includes(saved.size ?? 0) ? saved.size! : defaults.size,
+    ...savedSizes(saved),
     spacing: spacings.includes(saved.spacing ?? 0) ? saved.spacing! : defaults.spacing,
     width: widths.includes(saved.width ?? 0) ? saved.width! : defaults.width,
     theme: themes.some(theme => theme === saved.theme) ? saved.theme! : defaults.theme,
@@ -32,14 +32,15 @@ export function ReaderPreferences({ settings, change, defaults = defaultSettings
   change: (settings: ReaderSettings) => void;
   defaults?: ReaderSettings;
 }) {
+  const sizeKey = useReaderSizeKey();
   const number = (value: number) => value.toLocaleString("fa-IR");
   return <div className="focus-reader-preferences">
     <label>فونت متن<select value={settings.font} onChange={event => change({ ...settings, font: event.target.value })}>
       <option value="site">فونت کتاب‌خوان</option>
       {SITE_FONT_OPTIONS.map(font => <option key={font.value} value={font.value}>{font.label}</option>)}
     </select></label>
-    <label>اندازهٔ قلم<select value={settings.size} onChange={event => change({ ...settings, size: Number(event.target.value) })}>
-      {sizes.map(size => <option key={size} value={size}>{number(size)}</option>)}
+    <label>اندازهٔ قلم<select value={settings[sizeKey]} onChange={event => change({ ...settings, [sizeKey]: Number(event.target.value) })}>
+      {readerSizes.map(size => <option key={size} value={size}>{number(size)}</option>)}
     </select></label>
     <label>فاصلهٔ سطرها<select value={settings.spacing} onChange={event => change({ ...settings, spacing: Number(event.target.value) })}>
       {spacings.map(spacing => <option key={spacing} value={spacing}>{number(spacing)}</option>)}
@@ -51,7 +52,7 @@ export function ReaderPreferences({ settings, change, defaults = defaultSettings
       {themes.map((theme, index) => <option key={theme} value={theme}>{["پوستهٔ سایت", "روشن", "تیره", "کاغذ گرم"][index]}</option>)}
     </select></label>
     <label className="focus-reader-check"><input type="checkbox" checked={settings.numbers} onChange={event => change({ ...settings, numbers: event.target.checked })} /> شمارهٔ ابیات</label>
-    <button type="button" onClick={() => change(defaults)}><RotateCcw size={16} aria-hidden="true" />بازنشانی تنظیمات</button>
+    <button type="button" onClick={() => change(resetReaderSettings(defaults, settings, sizeKey))}><RotateCcw size={16} aria-hidden="true" />بازنشانی تنظیمات</button>
   </div>;
 }
 

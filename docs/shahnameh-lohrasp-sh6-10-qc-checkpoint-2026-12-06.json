@@ -1,0 +1,211 @@
+{
+  "checkpoint": "lohrasp-sh6-10",
+  "createdAt": "2026-12-05T23:59:01.459Z",
+  "target": {
+    "db": "qafaseh",
+    "host": "127.0.0.1",
+    "port": 5432,
+    "ro": "on"
+  },
+  "scope": {
+    "orders": [
+      370,
+      374
+    ],
+    "sections": 5,
+    "couplets": 263
+  },
+  "sourceComparison": {
+    "source": "Ganjoor Shahnameh / lohrasp sh6–sh10 JSON mirrors",
+    "sectionsCompared": 5,
+    "exactMatches": 5,
+    "mismatches": 0
+  },
+  "criticalReference": "تصحیح جلال خالقی‌مطلق، جلد پنجم، داستان گشتاسپ و کتایون؛ استفاده برای حل اختلاف ضبط و واژه‌گزینی، بدون تغییر متن اصلی.",
+  "transaction": {
+    "isolation": "SERIALIZABLE",
+    "optimisticSnapshotGuards": true,
+    "advisoryLock": true,
+    "postWriteQC": "REPEATABLE READ READ ONLY",
+    "historyPreserved": true
+  },
+  "edits": [
+    {
+      "path": "shahname/lohrasp/sh6",
+      "verse": 13,
+      "reason": "کم‌کردن استنباط روان‌شناختی بی‌پشتوانه دربارهٔ پرسش تبار."
+    },
+    {
+      "path": "shahname/lohrasp/sh6",
+      "verse": 15,
+      "reason": "حذف ادعای کلی دربارهٔ پیوند فرهنگی؛ یادداشت به تقسیم قلمرو در روایت محدود شد."
+    },
+    {
+      "path": "shahname/lohrasp/sh7",
+      "verse": 4,
+      "reason": "اصلاح یادداشت تایپیِ تأییدنشده دربارهٔ صورت «نامدارن»."
+    },
+    {
+      "path": "shahname/lohrasp/sh7",
+      "verse": 12,
+      "reason": "اصلاح ادعای نسخه‌بدل «دل‌آرام» با ضبط‌های دقیق خالقی‌مطلق."
+    },
+    {
+      "path": "shahname/lohrasp/sh9",
+      "verse": 9,
+      "reason": "ثبت اختلاف نام بیشه فاسقون/فاسفون و بازگذاشتن برای انسان."
+    },
+    {
+      "path": "shahname/lohrasp/sh9",
+      "verse": 39,
+      "reason": "ثبت اختلاف معنایی آزردگی/آزادگی و بازگذاشتن برای انسان."
+    },
+    {
+      "path": "shahname/lohrasp/sh9",
+      "verse": 49,
+      "reason": "خنثی‌کردن ادعای تصحیف؛ تصحیح انتقادی و ترجمه بنداری از معنی حاضر پشتیبانی می‌کنند؛ پرچم رفع شد."
+    },
+    {
+      "path": "shahname/lohrasp/sh9",
+      "verse": 54,
+      "reason": "اصلاح ایرمان به معنای مهمان با شاهد دهخدا و تصحیح خالقی‌مطلق؛ پرچم رفع شد."
+    },
+    {
+      "path": "shahname/lohrasp/sh9",
+      "verse": 57,
+      "reason": "ثبت اختلاف کری/کاری به‌صورت شفاف، حفظ متن اصلی و بازگذاشتن برای انسان."
+    },
+    {
+      "path": "shahname/lohrasp/sh10",
+      "verse": 48,
+      "reason": "رفع برداشت دوگانه و بازگویی تصویر شکافته‌شدن گرگ."
+    }
+  ],
+  "resolvedFlags": 2,
+  "remainingFlags": [
+    {
+      "path": "shahname/lohrasp/sh9",
+      "verse": 9,
+      "blockId": "shahnameh-ganjoor-d275703c5b53:b:1518:17-18",
+      "reason": "نام بیشه در متن گنجور «فاسقون» است؛ تصحیح خالقی‌مطلق «فاسفون» را در متن برگزیده و ضبط‌های «قاسفون» را نیز در دستگاه نسخه‌بدل آورده است. نام اصلی دست‌نخورده ماند و تعیین ضبط نیازمند بررسی انسانی است."
+    },
+    {
+      "path": "shahname/lohrasp/sh9",
+      "verse": 39,
+      "blockId": "shahnameh-ganjoor-d275703c5b53:b:1518:77-78",
+      "reason": "اختلاف ضبط «آزردگی» در متن محلی و «آزادگی» در تصحیح خالقی‌مطلق بر معنای بیت اثر می‌گذارد؛ تا تصمیم دربارهٔ متن اصلی، پرچم باز می‌ماند."
+    },
+    {
+      "path": "shahname/lohrasp/sh9",
+      "verse": 57,
+      "blockId": "shahnameh-ganjoor-d275703c5b53:b:1518:113-114",
+      "reason": "اختلاف «کری رواست» در متن محلی با «کاری رواست» در تصحیح خالقی‌مطلق حل نسخه‌شناختی نشده است؛ چون متن منظوم دست‌نخورده می‌ماند، برگردان با احتیاط است و بررسی انسانی لازم است."
+    }
+  ],
+  "sections": [
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1515",
+      "path": "shahname/lohrasp/sh6",
+      "order": 370,
+      "title": "بخش ۶ - اندوه گشتاسپ در سایهٔ درخت روستا، مهمانی کدخدای نژاد آفریدون و گذشتن ماه‌ها",
+      "couplets": 19,
+      "annotations": 19,
+      "emptyMeanings": 0,
+      "glossaryTerms": 20,
+      "noteCount": 2,
+      "flags": [],
+      "summaryPresent": true,
+      "narrativePresent": true,
+      "status": "draft",
+      "sourceTextSha256": "04ec7bbb69f1817bdb33b6054180ade717fa6ae6943d8167b351c21995dae0fe",
+      "pass": true
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1516",
+      "path": "shahname/lohrasp/sh7",
+      "order": 371,
+      "title": "بخش ۷ - خواب کتایون، برگزیدن گشتاسپِ غریب در انجمن قیصر و خشم پدر",
+      "couplets": 45,
+      "annotations": 45,
+      "emptyMeanings": 0,
+      "glossaryTerms": 40,
+      "noteCount": 8,
+      "flags": [],
+      "summaryPresent": true,
+      "narrativePresent": true,
+      "status": "draft",
+      "sourceTextSha256": "56a9c455104efb7c9f78053effaff0b9b9cf95b2dd78e1e04031e6c5c8d31f1f",
+      "pass": true
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1517",
+      "path": "shahname/lohrasp/sh8",
+      "order": 372,
+      "title": "بخش ۸ - پیوند گشتاسپ و کتایون بی‌گنج و تاج، فروش یاقوت و دوستی با هیشوی",
+      "couplets": 30,
+      "annotations": 30,
+      "emptyMeanings": 0,
+      "glossaryTerms": 19,
+      "noteCount": 1,
+      "flags": [],
+      "summaryPresent": true,
+      "narrativePresent": true,
+      "status": "draft",
+      "sourceTextSha256": "482b435ffe823248b49d18f6cd3c65e80848e39ccb2f336d6f97971b79691796",
+      "pass": true
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1518",
+      "path": "shahname/lohrasp/sh9",
+      "order": 373,
+      "title": "بخش ۹ - خواستگاری میرین از دختر قیصر، شرط گرگ فاسقون و رفتن گشتاسپ به بیشه",
+      "couplets": 79,
+      "annotations": 79,
+      "emptyMeanings": 0,
+      "glossaryTerms": 44,
+      "noteCount": 7,
+      "flags": [
+        {
+          "blockId": "shahnameh-ganjoor-d275703c5b53:b:1518:17-18",
+          "verse": 9,
+          "reason": "نام بیشه در متن گنجور «فاسقون» است؛ تصحیح خالقی‌مطلق «فاسفون» را در متن برگزیده و ضبط‌های «قاسفون» را نیز در دستگاه نسخه‌بدل آورده است. نام اصلی دست‌نخورده ماند و تعیین ضبط نیازمند بررسی انسانی است."
+        },
+        {
+          "blockId": "shahnameh-ganjoor-d275703c5b53:b:1518:77-78",
+          "verse": 39,
+          "reason": "اختلاف ضبط «آزردگی» در متن محلی و «آزادگی» در تصحیح خالقی‌مطلق بر معنای بیت اثر می‌گذارد؛ تا تصمیم دربارهٔ متن اصلی، پرچم باز می‌ماند."
+        },
+        {
+          "blockId": "shahnameh-ganjoor-d275703c5b53:b:1518:113-114",
+          "verse": 57,
+          "reason": "اختلاف «کری رواست» در متن محلی با «کاری رواست» در تصحیح خالقی‌مطلق حل نسخه‌شناختی نشده است؛ چون متن منظوم دست‌نخورده می‌ماند، برگردان با احتیاط است و بررسی انسانی لازم است."
+        }
+      ],
+      "summaryPresent": true,
+      "narrativePresent": true,
+      "status": "draft",
+      "sourceTextSha256": "ab78f5deb7ac01570b968692badaf7429e4a0f6c52c93cac65db8915af6468ae",
+      "pass": true
+    },
+    {
+      "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1519",
+      "path": "shahname/lohrasp/sh10",
+      "order": 374,
+      "title": "بخش ۱۰ - کشتن گرگ بیشه به دست گشتاسپ، پنهان داشتن راز از کتایون و دعوی دروغین میرین نزد قیصر",
+      "couplets": 90,
+      "annotations": 90,
+      "emptyMeanings": 0,
+      "glossaryTerms": 48,
+      "noteCount": 5,
+      "flags": [],
+      "summaryPresent": true,
+      "narrativePresent": true,
+      "status": "draft",
+      "sourceTextSha256": "5d7770b049c6132068ff34b484d9124841ea2d71ed2e4d47300048f4b4063d78",
+      "pass": true
+    }
+  ],
+  "status": "draft",
+  "productionTouched": false,
+  "deployPerformed": false
+}

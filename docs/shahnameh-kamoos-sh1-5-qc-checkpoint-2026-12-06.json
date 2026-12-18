@@ -1,0 +1,169 @@
+{
+  "mission": "ممیزی مستقل محتوای شاهنامه",
+  "scope": {
+    "story": "Kamoos",
+    "sections": [
+      "shahname/kamoos/sh1",
+      "shahname/kamoos/sh2",
+      "shahname/kamoos/sh3",
+      "shahname/kamoos/sh4",
+      "shahname/kamoos/sh5"
+    ],
+    "orders": [
+      226,
+      230
+    ],
+    "couplets": 343
+  },
+  "database": {
+    "name": "qafaseh",
+    "host": "127.0.0.1",
+    "port": 5432,
+    "transactionIsolation": "SERIALIZABLE",
+    "writes": "فقط meaning_draft و metadata editorialDraft در پنج بخش مجاز؛ متن اصلی دست‌نخورده"
+  },
+  "status": "draft",
+  "review": {
+    "allCoupletsRead": true,
+    "allMeaningsReviewed": true,
+    "allGlossaryReviewed": true,
+    "allNotesAndSourcesReviewed": true,
+    "allSummaryAndNarrativeReviewed": true,
+    "originalTextCompared": true,
+    "unresolvedFlags": 0,
+    "remainingHumanReview": []
+  },
+  "counts": {
+    "sections": 5,
+    "couplets": 343,
+    "glossaryTerms": 154,
+    "notes": 37,
+    "meaningDrafts": 343,
+    "missingDrafts": 0,
+    "emptyMeanings": 0,
+    "duplicateAnnotations": 0,
+    "changedOriginalBlocks": 0,
+    "corrections": 2,
+    "resolvedReviewFlags": 1,
+    "remainingScopeFlags": 0
+  },
+  "sections": [
+    {
+      "path": "shahname/kamoos/sh1",
+      "globalOrder": 226,
+      "id": "shahnameh-ganjoor-d275703c5b53:s:poem:1504",
+      "couplets": 16,
+      "glossary": 21,
+      "notes": 4,
+      "flags": 0,
+      "originalTextSha256": "4a13e19025d8126efe2708b53417110f5beb06447a1db506ce4d62c16ea2d00f"
+    },
+    {
+      "path": "shahname/kamoos/sh2",
+      "globalOrder": 227,
+      "id": "shahnameh-ganjoor-d275703c5b53:s:poem:87980",
+      "couplets": 81,
+      "glossary": 34,
+      "notes": 11,
+      "flags": 0,
+      "originalTextSha256": "b33f63dd0b5e0399424f893e7ac5265770cf51a23822300a83fa9631bf2c2274"
+    },
+    {
+      "path": "shahname/kamoos/sh3",
+      "globalOrder": 228,
+      "id": "shahnameh-ganjoor-d275703c5b53:s:poem:87981",
+      "couplets": 86,
+      "glossary": 36,
+      "notes": 8,
+      "flags": 0,
+      "originalTextSha256": "b018799f1209f58570885a85bf40f45bb86077e79b093ab94695f78dc1cf48e3"
+    },
+    {
+      "path": "shahname/kamoos/sh4",
+      "globalOrder": 229,
+      "id": "shahnameh-ganjoor-d275703c5b53:s:poem:87982",
+      "couplets": 128,
+      "glossary": 50,
+      "notes": 11,
+      "flags": 0,
+      "originalTextSha256": "8c13f558ba301b5411972442e70400376f4494faefe6974138ded2d9a0ea77f4"
+    },
+    {
+      "path": "shahname/kamoos/sh5",
+      "globalOrder": 230,
+      "id": "shahnameh-ganjoor-d275703c5b53:s:poem:87983",
+      "couplets": 32,
+      "glossary": 13,
+      "notes": 3,
+      "flags": 0,
+      "originalTextSha256": "9076e63b5bb1032d035e80425b43a7cd89d4cc12555c489037bb5ae0fc2c9456"
+    }
+  ],
+  "changes": [
+    {
+      "path": "shahname/kamoos/sh4",
+      "verse": 2,
+      "fields": [
+        "meaning",
+        "glossary",
+        "notes",
+        "sources"
+      ],
+      "reason": "«باره» اسب است، نه دژ یا حصار؛ معنی پیشین نادرست بود. گنجور «آهنست» و تصحیح خالقی‌مطلق «آهرمنست» دارد؛ هر دو صفت اسب‌اند. ضبط منظوم گنجور حفظ شد.",
+      "sources": [
+        {
+          "title": "Ganjoor Kamoos sh4",
+          "url": "https://ganjoor.net/ferdousi/shahname/kamoos/sh4"
+        },
+        {
+          "title": "تصحیح جلال خالقی‌مطلق، جلد ۳، بخش نبرد طوس با هومان، ص چاپی ۱۱۷",
+          "url": "https://zozanage.com/download/pdf/shahnameh/khaleghi/Shahnameh-Khaleghi_Motlagh-jeld3-hiWord_ir.pdf#page=129"
+        }
+      ]
+    },
+    {
+      "path": "shahname/kamoos/sh4",
+      "verse": 64,
+      "fields": [
+        "meaning",
+        "notes",
+        "sources",
+        "review flags"
+      ],
+      "reason": "پرچم ضبط با شاهد تصحیح خالقی‌مطلق حل شد؛ معنی «زمین گشت گردان ز گردان سپاه» روشن شد. ضبط گنجور «ز می گشت گردان» و متن منظوم پایگاه تغییری نکرد.",
+      "sources": [
+        {
+          "title": "Ganjoor Kamoos sh4",
+          "url": "https://ganjoor.net/ferdousi/shahname/kamoos/sh4"
+        },
+        {
+          "title": "تصحیح جلال خالقی‌مطلق، جلد ۳، ص چاپی ۱۲۰",
+          "url": "https://zozanage.com/download/pdf/shahnameh/khaleghi/Shahnameh-Khaleghi_Motlagh-jeld3-hiWord_ir.pdf#page=135"
+        }
+      ]
+    }
+  ],
+  "history": {
+    "oldMeaningAndMetadataRecorded": true,
+    "sectionReviewNoteResolutionRecorded": true,
+    "idsPreserved": true,
+    "glossaryAndNotesPreserved": true,
+    "sourcesPreservedAndAugmented": true,
+    "allSectionsRemainDraft": true
+  },
+  "qc": {
+    "timestamp": "2026-12-06T02:40:14+03:30",
+    "coverage": "343 source couplets ↔ 343 unique nonempty meaning_draft annotations",
+    "narrativeAndSummaryPresent": true,
+    "glossaryAndNotesTypedAndCounted": true,
+    "flagsCheckedAgainstLiveDB": true,
+    "originalTextHashMatch": true,
+    "postSaveTransactionCheck": true
+  },
+  "globalObservation": {
+    "databaseHumanReviewFlagsAtCheck": 7608,
+    "ledgerQueueArrayAfterRemovingThisScope": 7560,
+    "globalLedgerQueueRequiresReconciliation": true
+  },
+  "updatedAt": "2026-12-06T02:40:14+03:30"
+}

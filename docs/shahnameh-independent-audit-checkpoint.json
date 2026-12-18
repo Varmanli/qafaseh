@@ -1,0 +1,1652 @@
+{
+  "status": "incomplete",
+  "updatedAt": "2026-12-06T04:06:59+03:30",
+  "editionId": "shahnameh-ganjoor-d275703c5b53",
+  "database": {
+    "name": "qafaseh",
+    "host": "127.0.0.1",
+    "port": 5432
+  },
+  "backup": {
+    "path": ".local-upload-metadata/classics-text/pre-editorial-audit-20261206-001214.dump",
+    "sha256": "F54446B2D991B879600236333129D04727637158FDA9CB1B0C877011DFC5E057",
+    "bytes": 21738737,
+    "archiveReadVerified": true,
+    "restoreTested": true,
+    "restoreDatabase": "qafaseh_restore_audit_a66d2f4b5807",
+    "restoreValidation": "all 20 classics table row counts match; row contents not compared"
+  },
+  "preliminaryRead": {
+    "sectionId": "shahnameh-ganjoor-d275703c5b53:s:poem:1335",
+    "path": "shahname/qmars/sh1",
+    "blocksRead": 51,
+    "sectionApproved": false
+  },
+  "completedAudit": {
+    "sections": 1,
+    "blocks": 8
+  },
+  "changes": {
+    "meaningBodies": 141,
+    "narratives": 51,
+    "summaries": 12,
+    "annotationsChangedOrFlagged": 270,
+    "flagsResolved": 3,
+    "published": 0,
+    "countNote": "Counts are cumulative edits and may include repeated edits to records; historic flag lists were found misattributed across Fereydoon and Manoochehr and must be reconciled by block ID."
+  },
+  "inProgress": [
+    {
+      "path": "shahname/qmars/sh1",
+      "blocksRead": 51,
+      "unresolvedVerseFlags": [
+        27,
+        37
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/qmars/sh2",
+      "blocksRead": 21,
+      "unresolvedVerseFlags": [
+        20
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/hushang/sh1",
+      "blocksRead": 8,
+      "approved": true,
+      "qc": "متن، معانی، واژگان، یادداشت‌ها، روایت و خلاصه بررسی شد؛ اشاره به بخش آینده حذف و تاریخچه ثبت شد؛ همچنان Draft است و مانیفست انتشار تهیه نشده است."
+    },
+    {
+      "path": "shahname/hushang/sh2",
+      "blocksRead": 15,
+      "unresolvedVerseFlags": [
+        11
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/hushang/sh3",
+      "blocksRead": 15,
+      "unresolvedVerseFlags": [
+        13
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/tahmoores/sh1",
+      "blocksRead": 46,
+      "unresolvedVerseFlags": [
+        5
+      ],
+      "approved": false
+    }
+  ],
+  "introductoryInProgress": [
+    {
+      "path": "shahname/aghaz/sh1",
+      "blocksRead": 15,
+      "unresolvedVerseFlags": [
+        1,
+        4,
+        7
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/aghaz/sh2",
+      "blocksRead": 19,
+      "unresolvedVerseFlags": [
+        6,
+        12,
+        16
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/aghaz/sh3",
+      "blocksRead": 25,
+      "unresolvedVerseFlags": [
+        18
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/aghaz/sh4",
+      "blocksRead": 15,
+      "unresolvedVerseFlags": [
+        5,
+        6,
+        7,
+        15
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/aghaz/sh5",
+      "blocksRead": 5,
+      "unresolvedVerseFlags": [
+        1,
+        5
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/aghaz/sh6",
+      "blocksRead": 8,
+      "approved": false
+    },
+    {
+      "path": "shahname/aghaz/sh7",
+      "blocksRead": 31,
+      "unresolvedVerseFlags": [
+        5,
+        11,
+        15,
+        16,
+        21,
+        22
+      ],
+      "approved": false
+    }
+  ],
+  "jamshidInProgress": [
+    {
+      "path": "shahname/jamshid/sh1",
+      "blocksRead": 74,
+      "approved": false
+    },
+    {
+      "path": "shahname/jamshid/sh2",
+      "blocksRead": 45,
+      "unresolvedVerseFlags": [
+        6,
+        33
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/jamshid/sh3",
+      "blocksRead": 45,
+      "unresolvedVerseFlags": [
+        33
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/jamshid/sh4",
+      "blocksRead": 28,
+      "approved": false
+    }
+  ],
+  "zahakInProgress": [
+    {
+      "path": "shahname/zahak/sh1",
+      "blocksRead": 11,
+      "approved": false
+    },
+    {
+      "path": "shahname/zahak/sh2",
+      "blocksRead": 30,
+      "approved": false
+    },
+    {
+      "path": "shahname/zahak/sh3",
+      "blocksRead": 64,
+      "unresolvedVerseFlags": [
+        42,
+        61
+      ],
+      "approved": false
+    }
+  ],
+  "additionalZahakInProgress": [
+    {
+      "path": "shahname/zahak/sh4",
+      "blocksRead": 26,
+      "unresolvedVerseFlags": [
+        23
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/zahak/sh5",
+      "blocksRead": 17,
+      "approved": false
+    },
+    {
+      "path": "shahname/zahak/sh6",
+      "blocksRead": 34,
+      "unresolvedVerseFlags": [
+        17
+      ],
+      "approved": false
+    }
+  ],
+  "furtherZahakInProgress": [
+    {
+      "path": "shahname/zahak/sh7",
+      "blocksRead": 86,
+      "unresolvedVerseFlags": [
+        47,
+        58
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/zahak/sh8",
+      "blocksRead": 9,
+      "unresolvedVerseFlags": [
+        5
+      ],
+      "approved": false
+    }
+  ],
+  "latestZahakInProgress": [
+    {
+      "path": "shahname/zahak/sh9",
+      "blocksRead": 28,
+      "unresolvedVerseFlags": [
+        14
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/zahak/sh10",
+      "blocksRead": 43,
+      "unresolvedVerseFlags": [
+        38
+      ],
+      "approved": false
+    }
+  ],
+  "finalZahakInProgress": [
+    {
+      "path": "shahname/zahak/sh11",
+      "blocksRead": 53,
+      "unresolvedVerseFlags": [
+        3
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/zahak/sh12",
+      "blocksRead": 69,
+      "unresolvedVerseFlags": [
+        54,
+        65
+      ],
+      "approved": false
+    }
+  ],
+  "fereydoonInProgress": [
+    {
+      "path": "shahname/fereydoon/sh1",
+      "blocksRead": 48,
+      "unresolvedVerseFlags": [
+        6,
+        30,
+        48
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/fereydoon/sh2",
+      "blocksRead": 70,
+      "unresolvedVerseFlags": [
+        1,
+        26,
+        29,
+        32
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/fereydoon/sh3",
+      "blocksRead": 35,
+      "unresolvedVerseFlags": [
+        5,
+        7,
+        30
+      ],
+      "approved": false
+    }
+  ],
+  "fereydoonMiddleInProgress": [
+    {
+      "path": "shahname/fereydoon/sh4",
+      "blocksRead": 24,
+      "unresolvedVerseFlags": [
+        16
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/fereydoon/sh5",
+      "blocksRead": 13,
+      "unresolvedVerseFlags": [
+        1
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/fereydoon/sh6",
+      "blocksRead": 111,
+      "unresolvedVerseFlags": [
+        10,
+        25,
+        45,
+        74,
+        79,
+        104
+      ],
+      "approved": false
+    }
+  ],
+  "fereydoonLaterInProgress": [
+    {
+      "path": "shahname/fereydoon/sh7",
+      "blocksRead": 38,
+      "unresolvedVerseFlags": [
+        21,
+        33
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/fereydoon/sh8",
+      "blocksRead": 19,
+      "unresolvedVerseFlags": [
+        4
+      ],
+      "approved": false
+    }
+  ],
+  "fereydoonNextInProgress": [
+    {
+      "path": "shahname/fereydoon/sh9",
+      "blocksRead": 21,
+      "unresolvedVerseFlags": [
+        12
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/fereydoon/sh10",
+      "blocksRead": 43,
+      "approved": false
+    },
+    {
+      "path": "shahname/fereydoon/sh11",
+      "blocksRead": 50,
+      "unresolvedVerseFlags": [
+        10,
+        27
+      ],
+      "approved": false
+    }
+  ],
+  "fereydoonTwelfthInProgress": [
+    {
+      "path": "shahname/fereydoon/sh12",
+      "blocksRead": 40,
+      "unresolvedVerseFlags": [
+        20,
+        38
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/fereydoon/sh13",
+      "blocksRead": 128,
+      "unresolvedVerseFlags": [
+        21,
+        28,
+        79,
+        95,
+        122,
+        126
+      ],
+      "approved": false
+    }
+  ],
+  "fereydoonFourteenthInProgress": [
+    {
+      "path": "shahname/fereydoon/sh14",
+      "blocksRead": 59,
+      "unresolvedVerseFlags": [
+        2
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/fereydoon/sh15",
+      "blocksRead": 16,
+      "unresolvedVerseFlags": [
+        10
+      ],
+      "approved": false
+    }
+  ],
+  "fereydoonSixteenthInProgress": [
+    {
+      "path": "shahname/fereydoon/sh16",
+      "blocksRead": 17,
+      "unresolvedVerseFlags": [
+        7
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/fereydoon/sh17",
+      "blocksRead": 23,
+      "unresolvedVerseFlags": [
+        15
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/fereydoon/sh18",
+      "blocksRead": 23,
+      "unresolvedVerseFlags": [
+        15,
+        16,
+        22
+      ],
+      "approved": false
+    }
+  ],
+  "continued20261206": [
+    {
+      "path": "shahname/fereydoon/sh19",
+      "blocksRead": 45,
+      "approved": false
+    },
+    {
+      "path": "shahname/fereydoon/sh20",
+      "blocksRead": 75,
+      "unresolvedVerseFlags": [
+        6,
+        70
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/manoochehr/sh1",
+      "blocksRead": 42,
+      "unresolvedVerseFlags": [
+        6,
+        9
+      ],
+      "approved": false
+    }
+  ],
+  "manoochehrSecondBatch": [
+    {
+      "path": "shahname/manoochehr/sh2",
+      "blocksRead": 121,
+      "unresolvedVerseFlags": [
+        42,
+        69
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/manoochehr/sh3",
+      "blocksRead": 125,
+      "unresolvedVerseFlags": [
+        19,
+        42,
+        68
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/manoochehr/sh4",
+      "blocksRead": 63,
+      "unresolvedVerseFlags": [
+        53
+      ],
+      "approved": false
+    }
+  ],
+  "manoochehrThirdBatch": [
+    {
+      "path": "shahname/manoochehr/sh5",
+      "blocksRead": 24,
+      "approved": false
+    },
+    {
+      "path": "shahname/manoochehr/sh6",
+      "blocksRead": 41,
+      "unresolvedVerseFlags": [
+        14,
+        31
+      ],
+      "approved": false
+    }
+  ],
+  "manoochehrFourthBatch": [
+    {
+      "path": "shahname/manoochehr/sh7",
+      "blocksRead": 83,
+      "unresolvedVerseFlags": [
+        26,
+        37,
+        79
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/manoochehr/sh8",
+      "blocksRead": 36,
+      "unresolvedVerseFlags": [
+        18
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/manoochehr/sh9",
+      "blocksRead": 51,
+      "unresolvedVerseFlags": [
+        16
+      ],
+      "approved": false
+    }
+  ],
+  "manoochehrFifthBatch": [
+    {
+      "path": "shahname/manoochehr/sh10",
+      "blocksRead": 110,
+      "unresolvedVerseFlags": [
+        20,
+        21,
+        22,
+        49,
+        70
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/manoochehr/sh11",
+      "blocksRead": 32,
+      "approved": false
+    }
+  ],
+  "manoochehrSixthBatch": [
+    {
+      "path": "shahname/manoochehr/sh12",
+      "blocksRead": 62,
+      "unresolvedVerseFlags": [
+        19,
+        40,
+        50
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/manoochehr/sh13",
+      "blocksRead": 73,
+      "unresolvedVerseFlags": [
+        12,
+        50,
+        61,
+        73
+      ],
+      "approved": false
+    }
+  ],
+  "manoochehrSeventhBatch": [
+    {
+      "path": "shahname/manoochehr/sh14",
+      "blocksRead": 85,
+      "unresolvedVerseFlags": [
+        50,
+        60
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/manoochehr/sh15",
+      "blocksRead": 131,
+      "unresolvedVerseFlags": [
+        27,
+        55,
+        64,
+        82
+      ],
+      "approved": false
+    }
+  ],
+  "additionalIntroductoryInProgress": [
+    {
+      "path": "shahname/aghaz/sh8",
+      "blocksRead": 18,
+      "unresolvedVerseFlags": [
+        2,
+        14
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/aghaz/sh9",
+      "blocksRead": 10,
+      "unresolvedVerseFlags": [
+        3,
+        5
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/aghaz/sh10",
+      "blocksRead": 15,
+      "unresolvedVerseFlags": [
+        1,
+        7,
+        12
+      ],
+      "approved": false
+    }
+  ],
+  "finalIntroductoryInProgress": [
+    {
+      "path": "shahname/aghaz/sh11",
+      "blocksRead": 16,
+      "unresolvedVerseFlags": [
+        1,
+        11,
+        14
+      ],
+      "approved": false
+    },
+    {
+      "path": "shahname/aghaz/sh12",
+      "blocksRead": 48,
+      "unresolvedVerseFlags": [
+        15,
+        19,
+        21,
+        37,
+        40,
+        42,
+        43
+      ],
+      "approved": false
+    }
+  ],
+  "validation20261206": {
+    "introCoverage": "225 couplets and 225 nonempty draft meanings across all 12 introductory sections; no missing/empty drafts; existing 15 published meanings are all in aghaz/sh1 and unchanged",
+    "introFlags": "All 35 verse flags across 12 sections reviewed; sh2:12 resolved, 34 remain (sh1 1,4,7; sh2 6,16; sh3 18; sh4 5,6,7,15; sh5 1,5; sh7 5,11,15,16,21,22; sh8 2,14; sh9 3,5; sh10 1,7,12; sh11 1,11,14; sh12 15,19,21,37,40,42,43). All 12 narratives/summaries reviewed. 11 section flags remain with clear reasons, sh6 has none; source checkpoint docs/shahnameh-intro-final-review-checkpoint-2026-12-06.md",
+    "fereydoonFlags": "All 41 flags across sh1-sh20 reviewed (18 in sh1-sh6, 23 in sh7-sh20); none cleared in QC due to insufficient reliable evidence. Section-level flags require separate audit.",
+    "fereydoonSources": "Misleading/unverified source metadata normalized to exact Ganjoor text URLs on 3 sections and 226 verse annotations; original sources and rationale retained in editorialAudit. This confirms text source only, not interpretation."
+  },
+  "liveCoverageCheck20261206": {
+    "target": "qafaseh at 127.0.0.1:5432, READ ONLY",
+    "textSections": 857,
+    "couplets": 49609,
+    "hemistichs": 2,
+    "sourceBlocks": 49611,
+    "meaningDrafts": 49611,
+    "missing": 0,
+    "duplicates": 0,
+    "empty": 0,
+    "draftsOutsideEdition": 0,
+    "narrativesMissing": 0,
+    "summariesMissing": 0,
+    "publishedMeanings": 15,
+    "progressSectionIdsMissingOrExtra": 0,
+    "dbVerseFlags": 7618,
+    "progressQueueVerseFlags": 7510,
+    "onlyInDb": 112,
+    "onlyInQueue": 4,
+    "sectionFlagsDb": 600,
+    "interpretation": "Coverage counts match. Queue drift changes as review writes occur: 112 current-only and 4 stale-queue flags, plus 600 section-level flags. Do not use the historical list for publication; reconcile IDs and reasons against live rows first."
+  },
+  "manoochehr16to20QC": {
+    "sections": 5,
+    "blocks": 194,
+    "meaningsNonempty": 194,
+    "missing": 0,
+    "verseFlags": 0,
+    "sectionFlags": 0,
+    "status": "content QC complete; still draft; prior checkpoint verse numbers 15/16/22 and 6/70 were incorrectly attributed from Fereydoon; only correction was removing premature Rostam reference from sh19 summary with prior value/reason retained",
+    "sourceNote": "Ganjoor text checked; one lexeme checked in Dehkhoda; all glossary and note sources not individually revalidated"
+  },
+  "manoochehr21to27QC": {
+    "sections": 7,
+    "blocks": 344,
+    "drafts": 344,
+    "missingOrEmpty": 0,
+    "remainingVerseFlags": {
+      "sh27": [
+        8
+      ]
+    },
+    "published": 0,
+    "edits": "flags resolved sh21:13,15,46 and sh24:44 from Moscow edition; sh25:28 source claim narrowed; sh26:12 etymology qualified; sh27 summary corrected",
+    "status": "sh21–26 have no verse flags after QC; sh27 remains flagged at v8 and section flag; all remain draft",
+    "sources": [
+      "https://ablibrary.net/book_content/b/16870/92",
+      "https://www.irannamag.com/article/رستم-و-زین-پلنگ-او/"
+    ]
+  },
+  "zahak3to6QC": {
+    "sections": 4,
+    "blocks": 141,
+    "drafts": 141,
+    "published": 0,
+    "meaningEdits": 1,
+    "verseFlagsResolved": 1,
+    "remaining": {
+      "sh3": [
+        42
+      ],
+      "sh4": [
+        23
+      ],
+      "sh6": [
+        17
+      ]
+    },
+    "status": "all 141 texts/meanings/word and narrative-summary fields reviewed; sh3:61 meaning changed to avoid disputed proper name and flag resolved with reason/source history; all sections remain draft",
+    "backupSha256": "F54446B2D991B879600236333129D04727637158FDA9CB1B0C877011DFC5E057",
+    "checkpoint": ".local-upload-metadata/classics-text/checkpoint-zahak-sh3-6-20261206.json"
+  },
+  "zahak7to12QC": {
+    "sections": 6,
+    "blocks": 288,
+    "drafts": 288,
+    "published": 0,
+    "flagsResolved": 4,
+    "remainingVerseFlags": {
+      "sh8": [
+        5
+      ],
+      "sh9": [
+        14
+      ],
+      "sh11": [
+        3
+      ],
+      "sh12": [
+        65
+      ]
+    },
+    "remainingSectionFlags": [
+      "shahname/zahak/sh8",
+      "shahname/zahak/sh9",
+      "shahname/zahak/sh11",
+      "shahname/zahak/sh12"
+    ],
+    "status": "all six sections reviewed and verified draft; flag resolutions supported by lexicon/interpretive sources; unresolveds retained",
+    "backupSha256": "F54446B2D991B879600236333129D04727637158FDA9CB1B0C877011DFC5E057",
+    "checkpoint": ".local-upload-metadata/classics-text/checkpoint-zahak-sh7-12-20261206.json"
+  },
+  "nozar1to8QC": {
+    "sections": 8,
+    "blocks": 349,
+    "drafts": 349,
+    "missingOrEmpty": 0,
+    "edits": 2,
+    "remainingVerseFlags": {
+      "sh1": [
+        12
+      ],
+      "sh8": [
+        15
+      ]
+    },
+    "remainingSectionFlags": [
+      "shahname/nozar/sh1",
+      "shahname/nozar/sh8"
+    ],
+    "status": "all meanings structurally compared; narrative/glossary not fully line-edited, not approved for publication",
+    "checkpoint": "docs/shahnameh-nozar-sh1-sh8-qc-checkpoint-2026-12-06.md"
+  },
+  "nozar9to12QC": {
+    "sections": 4,
+    "blocks": 174,
+    "drafts": 174,
+    "published": 0,
+    "edits": 3,
+    "remainingVerseFlags": {
+      "sh12": [
+        22,
+        56
+      ]
+    },
+    "status": "all annotations covered; three meaning/glossary refinements stored with history; all sections draft",
+    "checkpoint": ".local-upload-metadata/classics-text/checkpoint-nozar-sh9-12-20261206.json",
+    "backupSha256": "F54446B2D991B879600236333129D04727637158FDA9CB1B0C877011DFC5E057"
+  },
+  "next": "Continue Esfandyar sh21–sh31, Shqad sh1–sh8, and Bahman sh1–sh5 in separate ranges.",
+  "report": "docs/shahnameh-independent-audit-2026-12-06.md",
+  "batchExecutionLog": [
+    {
+      "id": "2026-12-06-zutahmasb-garshasp-kqobad",
+      "sections": 11,
+      "blocks": 453,
+      "drafts": 453,
+      "published": 0,
+      "changes": 3,
+      "remainingFlags": [
+        "shahname/garshasp/sh3:17",
+        "shahname/kqobad/sh4:18",
+        "shahname/kqobad/sh5:18"
+      ],
+      "status": "QC verified IDs, block coverage, original text preservation, summaries/narratives; changes retained in Draft",
+      "checkpoint": ".local-upload-metadata/classics-text/checkpoint-zutahmasb-garshasp-kqobad-20261206.json"
+    },
+    {
+      "id": "2026-12-06-kkavoos-sh1-sh10",
+      "sections": 10,
+      "blocks": 560,
+      "drafts": 560,
+      "published": 0,
+      "changes": 4,
+      "remainingFlags": [
+        "shahname/kkavoos/sh1:5",
+        "shahname/kkavoos/sh2:30",
+        "shahname/kkavoos/sh9:61"
+      ],
+      "resolvedFlags": [
+        "shahname/kkavoos/sh9:41"
+      ],
+      "status": "QC verified coverage and Draft; narratives/summaries reviewed; line-by-line glossary/notes review incomplete, therefore not approved for publication",
+      "checkpoint": "docs/shahnameh-kkavoos-sh1-sh10-qc-2026-12-06.md"
+    },
+    {
+      "id": "2026-12-06-kkavoos-hamavaran",
+      "sections": 14,
+      "blocks": 725,
+      "drafts": 725,
+      "published": 0,
+      "changes": 1,
+      "remainingFlags": [
+        "shahname/hamavaran/sh5:16",
+        "shahname/hamavaran/sh6:54"
+      ],
+      "resolvedFlags": [
+        "shahname/hamavaran/sh5:9",
+        "shahname/hamavaran/sh7:15"
+      ],
+      "status": "post-commit QC verified all 14 sections and unique nonempty Draft meanings; original poem unchanged",
+      "checkpoint": "docs/shahnameh-kkavoos-hamavaran-qc-checkpoint-2026-12-06.json"
+    },
+    {
+      "id": "2026-12-06-sohrab-sh1-sh5",
+      "sections": 5,
+      "blocks": 142,
+      "drafts": 142,
+      "published": 0,
+      "changes": 0,
+      "remainingFlags": [
+        "shahname/sohrab/sh4:17"
+      ],
+      "status": "read and QC checked; no content edits required; source notes retained for two difficult items",
+      "checkpoint": ".local-upload-metadata/classics-text/checkpoint-sohrab-sh1-5-20261206.json"
+    },
+    {
+      "id": "2026-12-06-sohrab-sh6-sh10",
+      "sections": 5,
+      "blocks": 310,
+      "drafts": 310,
+      "published": 0,
+      "changes": 1,
+      "remainingFlags": [
+        "shahname/sohrab/sh6:34",
+        "shahname/sohrab/sh7:75",
+        "shahname/sohrab/sh9:2",
+        "shahname/sohrab/sh10:25"
+      ],
+      "status": "full text/meaning/glossary/notes/narrative/summary review; one cautious glossary and meaning edit; post-commit QC passed",
+      "checkpoint": ".local-upload-metadata/classics-text/checkpoint-sohrab-sh6-10-20261206.json"
+    },
+    {
+      "id": "2026-12-06-hamavaran-sh8-sh12",
+      "sections": 5,
+      "blocks": 254,
+      "drafts": 254,
+      "published": 0,
+      "changes": 3,
+      "resolvedFlags": [
+        "shahname/hamavaran/sh8:40"
+      ],
+      "remainingFlags": [
+        "shahname/hamavaran/sh10:6",
+        "shahname/hamavaran/sh11:12"
+      ],
+      "status": "QC verified full unique nonempty Draft coverage; original text unchanged",
+      "checkpoint": "docs/shahname-hamavaran-sh8-12-qc-checkpoint-2026-12-06.json"
+    },
+    {
+      "id": "2026-12-06-aghaz-second-pass-flags",
+      "sections": 12,
+      "blocks": 225,
+      "drafts": 225,
+      "published": 0,
+      "resolvedFlags": 4,
+      "remainingVerseFlags": 31,
+      "remainingSectionFlags": 11,
+      "sourceMetadataCleanups": 15,
+      "status": "second-pass QC complete; unresolved items retained in human review; all Draft",
+      "checkpoint": "docs/shahnameh-aghas-second-pass-flags-checkpoint-2026-12-06.md"
+    },
+    {
+      "id": "2026-12-06-sohrab-sh11-sh20",
+      "sections": 10,
+      "blocks": 577,
+      "drafts": 577,
+      "published": 0,
+      "changes": 1,
+      "remainingFlags": [
+        "shahname/sohrab/sh18:12",
+        "shahname/sohrab/sh19:16"
+      ],
+      "status": "full review and post-commit QC passed; one meaning correction, four note/source clarifications; poem/narrative/summary unchanged",
+      "checkpoint": ".local-upload-metadata/classics-text/checkpoint-sohrab-sh11-20-20261206.json"
+    },
+    {
+      "id": "2026-12-06-sohrab-sh21",
+      "sections": 1,
+      "blocks": 28,
+      "drafts": 28,
+      "published": 0,
+      "changes": 5,
+      "remainingFlags": [
+        "shahname/sohrab/sh21:21"
+      ],
+      "status": "review/QC complete; poem text and IDs unchanged; summary and narrative corrected with history",
+      "checkpoint": ".local-upload-metadata/classics-text/checkpoint-sohrab-sh21-20261206.json"
+    },
+    {
+      "id": "2026-12-06-fereydoon-sh1-sh20-flag-second-pass",
+      "sections": 20,
+      "blocks": 898,
+      "drafts": 898,
+      "published": 0,
+      "reviewedFlags": 41,
+      "resolvedFlags": 7,
+      "remainingVerseFlags": 34,
+      "remainingSectionFlags": 15,
+      "status": "post-commit QC verified; 49 live review entries synced into progress; all content remains Draft",
+      "checkpoint": "docs/shahnameh-fereydoon-flags-round2-qc-checkpoint-2026-12-06.json",
+      "report": "docs/shahnameh-fereydoon-flags-round2-report-2026-12-06.md"
+    },
+    {
+      "id": "2026-12-06-siavosh-sh1-sh4",
+      "sections": 4,
+      "blocks": 567,
+      "drafts": 567,
+      "published": 0,
+      "meaningOrMetadataEdits": 26,
+      "remainingFlags": [
+        "shahname/siavosh/sh1:3",
+        "shahname/siavosh/sh1:12",
+        "shahname/siavosh/sh3:60",
+        "shahname/siavosh/sh3:116",
+        "shahname/siavosh/sh4:17",
+        "shahname/siavosh/sh4:39",
+        "shahname/siavosh/sh4:255",
+        "shahname/siavosh/sh4:262"
+      ],
+      "status": "full coverage and metadata/narrative review; QC blank=0, published=0, all Draft; poem unchanged",
+      "checkpoint": "docs/shahnameh-siavosh-sh1-sh4-checkpoint-2026-12-06.md"
+    },
+    {
+      "id": "2026-12-06-siavosh-sh9",
+      "sections": 1,
+      "blocks": 602,
+      "drafts": 602,
+      "published": 0,
+      "changes": 6,
+      "remainingFlags": [],
+      "status": "full text review and post-commit QC passed; original poem, IDs, narrative and summary preserved",
+      "checkpoint": ".local-upload-metadata/classics-text/checkpoint-siavosh9-20261206.json"
+    },
+    {
+      "id": "2026-12-06-siavosh-sh12-sh16",
+      "sections": 5,
+      "blocks": 676,
+      "drafts": 676,
+      "published": 0,
+      "changes": 13,
+      "remainingFlags": [],
+      "status": "full text/glossary/metadata/prose review; QC confirms all Draft, no blanks or published; original text unchanged",
+      "checkpoint": "docs/shahnameh-siavosh-sh12-sh16-checkpoint-2026-12-06.md"
+    },
+    {
+      "id": "2026-12-06-siavosh-sh10",
+      "sections": 1,
+      "blocks": 303,
+      "drafts": 303,
+      "published": 0,
+      "changes": 10,
+      "remainingFlags": [],
+      "status": "full review, no open flags; post-commit coverage/text/ID QC passed, original poem preserved",
+      "checkpoint": ".local-upload-metadata/classics-text/checkpoint-siavosh10-20261206.json"
+    },
+    {
+      "id": "2026-12-06-siavosh-sh5-sh8",
+      "sections": 4,
+      "blocks": 634,
+      "drafts": 634,
+      "published": 0,
+      "remainingFlags": [
+        "shahname/siavosh/sh8:199"
+      ],
+      "remainingSectionFlags": [
+        "shahname/siavosh/sh8"
+      ],
+      "resolvedFlags": [
+        "shahname/siavosh/sh7:62"
+      ],
+      "status": "post-commit QC and live flag queue sync passed; original text unchanged",
+      "checkpoint": "docs/shahnameh-siavosh-sh5-8-qc-checkpoint-2026-12-06.json"
+    },
+    {
+      "id": "2026-12-06-siavosh-sh17-sh22",
+      "sections": 6,
+      "blocks": 755,
+      "drafts": 755,
+      "published": 0,
+      "changes": 10,
+      "remainingFlags": [
+        "shahname/siavosh/sh20:107"
+      ],
+      "status": "QC coverage complete; one human review flag; no blank or published content",
+      "checkpoint": "docs/shahnameh-siavosh-sh17-sh22-checkpoint-2026-12-06.md"
+    },
+    {
+      "id": "2026-12-06-siavosh-sh11",
+      "sections": 1,
+      "blocks": 238,
+      "drafts": 238,
+      "published": 0,
+      "changes": 8,
+      "remainingFlags": [
+        "shahname/siavosh/sh11:45"
+      ],
+      "status": "full review; matched Ganjoor against Moscow edition, unresolved variant retained; post-commit QC passed",
+      "checkpoint": ".local-upload-metadata/classics-text/checkpoint-siavosh11-20261206.json"
+    },
+    {
+      "id": "2026-12-06-forood-sh1-sh10",
+      "sections": 10,
+      "blocks": 326,
+      "drafts": 326,
+      "published": 0,
+      "changes": 3,
+      "remainingFlags": [
+        "shahname/forood/sh6:61"
+      ],
+      "status": "transactional Draft commit, all sections/blocks and original poem verified; one human review flag",
+      "checkpoint": "docs/shahname-forood-sh1-sh10-checkpoint-2026-12-06.md"
+    },
+    {
+      "id": "2026-12-06-siavosh-sh12",
+      "sections": 1,
+      "blocks": 79,
+      "drafts": 79,
+      "published": 0,
+      "changes": 5,
+      "remainingFlags": [],
+      "status": "full review and QC; narrative/summary edits; original text and IDs preserved",
+      "checkpoint": ".local-upload-metadata/classics-text/checkpoint-siavosh12-20261206.json"
+    },
+    {
+      "id": "2026-12-06-forood-sh11-sh20",
+      "sections": 10,
+      "blocks": 574,
+      "drafts": 574,
+      "published": 0,
+      "remainingFlags": [
+        "shahname/forood/sh15:50",
+        "shahname/forood/sh19:12"
+      ],
+      "status": "full review; QC confirms complete Draft coverage, original text/IDs preserved; all changes with before/reason/source history",
+      "checkpoint": ".local-upload-metadata/classics-text/checkpoint-forood11-20-20261206.json"
+    },
+    {
+      "id": "2026-12-06-kkhosro-sh1-sh3",
+      "sections": 3,
+      "blocks": 379,
+      "drafts": 379,
+      "published": 0,
+      "changes": 14,
+      "remainingFlags": [
+        "shahname/kkhosro/sh3:115"
+      ],
+      "remainingSectionFlags": [
+        "shahname/kkhosro/sh3"
+      ],
+      "status": "full audit; post-commit QC and original-poem SHA256 comparison passed; 3 sections Draft",
+      "checkpoint": "docs/shahnameh-kkhosro-sh1-3-qc-checkpoint-2026-12-06.json",
+      "report": "docs/shahnameh-kkhosro-sh1-3-report-2026-12-06.md"
+    },
+    {
+      "id": "2026-12-06-forood-sh21-sh25",
+      "sections": 5,
+      "sourceCouplets": 375,
+      "sourceHemistichRecords": 2,
+      "draftMeanings": 377,
+      "published": 0,
+      "resolvedFlags": [
+        "shahname/forood/sh22:87"
+      ],
+      "remainingFlags": [
+        "shahname/forood/sh24:47",
+        "shahname/forood/sh23:93",
+        "shahname/forood/sh23:94"
+      ],
+      "remainingSectionFlags": [
+        "shahname/forood/sh23",
+        "shahname/forood/sh24"
+      ],
+      "status": "QC verified all 377 Draft annotations across 375 couplets and 2 hemistich records; two null-source records kept flagged; Forood sh26–30 absent from live edition",
+      "checkpoint": "docs/shahname-forood-sh21-sh25-checkpoint-2026-12-06.md"
+    },
+    {
+      "id": "2026-12-06-kamoos-sh9-sh12",
+      "sections": 4,
+      "blocks": 397,
+      "drafts": 397,
+      "published": 0,
+      "changes": 14,
+      "remainingFlags": [
+        "shahname/kamoos/sh9:17"
+      ],
+      "status": "full review; post-save QC confirms nonempty Drafts, original text/IDs preserved",
+      "checkpoint": ".local-upload-metadata/classics-text/checkpoint-kamoos9-12-20261206.json"
+    },
+    {
+      "id": "2026-12-06-kamoos-sh6-sh8",
+      "sections": 3,
+      "blocks": 222,
+      "drafts": 222,
+      "published": 0,
+      "remainingFlags": [
+        "shahname/kamoos/sh7:28",
+        "shahname/kamoos/sh8:28"
+      ],
+      "status": "full review; two human flags retained; no blanks; original text unchanged",
+      "checkpoint": "docs/shahnameh-kamoos-sh6-sh8-checkpoint-2026-12-06.md"
+    },
+    {
+      "id": "2026-12-06-kamoos-sh13-sh16",
+      "sections": 4,
+      "blocks": 510,
+      "drafts": 510,
+      "published": 0,
+      "changes": 0,
+      "remainingFlags": [],
+      "status": "full review; post-commit QC verified all IDs/order/text/annotations/metadata; content preserved",
+      "checkpoint": ".local-upload-metadata/classics-text/checkpoint-kamoos13-16-20261206.json"
+    },
+    {
+      "id": "2026-12-06-kamoos-sh1-sh5",
+      "sections": 5,
+      "blocks": 343,
+      "drafts": 343,
+      "published": 0,
+      "changes": 2,
+      "resolvedFlags": [
+        "shahname/kamoos/sh4:64"
+      ],
+      "remainingFlags": [],
+      "status": "full review; QC confirms unique nonempty Drafts and stable original-poem SHA256; all five sections Draft",
+      "checkpoint": "docs/shahnameh-kamoos-sh1-5-qc-checkpoint-2026-12-06.json",
+      "report": "docs/shahnameh-kamoos-sh1-5-report-2026-12-06.md"
+    },
+    {
+      "id": "2026-12-06-khaghan-sh6-sh10",
+      "sections": 5,
+      "blocks": 304,
+      "drafts": 304,
+      "published": 0,
+      "changes": 5,
+      "resolvedFlags": [
+        "shahname/khaghan/sh10:60"
+      ],
+      "remainingFlags": [
+        "shahname/khaghan/sh6:48",
+        "shahname/khaghan/sh10:121"
+      ],
+      "status": "full review and QC verified IDs/source joins; original text preserved; all Draft",
+      "checkpoint": ".local-upload-metadata/classics-text/checkpoint-khaghan6-10-20261206.json"
+    },
+    {
+      "id": "2026-12-06-khaghan-sh1-sh5",
+      "sections": 5,
+      "blocks": 525,
+      "drafts": 525,
+      "published": 0,
+      "changes": 7,
+      "resolvedFlags": [
+        "shahname/khaghan/sh5:35"
+      ],
+      "remainingFlags": [
+        "shahname/khaghan/sh3:28",
+        "shahname/khaghan/sh3:50",
+        "shahname/khaghan/sh4:24",
+        "shahname/khaghan/sh4:41",
+        "shahname/khaghan/sh4:81",
+        "shahname/khaghan/sh4:239"
+      ],
+      "status": "full content/metadata/narrative QC; false flag resolved, six real flags retained; source poem unchanged; all Draft",
+      "checkpoint": "docs/shahnameh-khaghan-sh1-sh5-checkpoint-2026-12-06.md"
+    },
+    {
+      "id": "2026-12-06-khaghan-sh11-sh17",
+      "sections": 7,
+      "blocks": 593,
+      "drafts": 593,
+      "published": 0,
+      "changes": 3,
+      "remainingFlags": [
+        "shahname/khaghan/sh11:35",
+        "shahname/khaghan/sh14:115",
+        "shahname/khaghan/sh14:209"
+      ],
+      "status": "serializable commit and read-only QC passed; 593 unique nonempty Drafts, original poem unchanged; live ledger sync",
+      "checkpoint": "docs/shahnameh-khaqan-sh11-17-qc-checkpoint-2026-12-06.json",
+      "report": "docs/shahnameh-khaqan-sh11-17-report-2026-12-06.md"
+    },
+    {
+      "id": "2026-12-06-bizhan-sh5-sh8",
+      "sections": 4,
+      "blocks": 453,
+      "drafts": 453,
+      "published": 0,
+      "changes": 6,
+      "remainingFlags": [
+        "shahname/bizhan/sh7:10"
+      ],
+      "status": "independent QC verified poem text/order/IDs and 453 Draft annotations; one human calendar-name flag retained",
+      "checkpoint": ".local-upload-metadata/classics-text/checkpoint-bizhan5-8-20261206.json"
+    },
+    {
+      "id": "2026-12-06-akvan1-bizhan1-4",
+      "sections": 5,
+      "blocks": 631,
+      "drafts": 631,
+      "published": 0,
+      "changes": 8,
+      "resolvedFlags": [
+        "shahname/akvan/sh1:176",
+        "shahname/bizhan/sh2:42",
+        "shahname/bizhan/sh3:27",
+        "shahname/bizhan/sh3:52"
+      ],
+      "remainingFlags": [
+        "shahname/akvan/sh1:134",
+        "shahname/bizhan/sh4:61"
+      ],
+      "status": "QC verified 631 nonempty Draft meanings, original text/IDs unchanged; no overlap at zero-text order262",
+      "checkpoint": "docs/shahnameh-akvan-sh1-bizhan-sh1-sh4-checkpoint-2026-12-06.md"
+    },
+    {
+      "id": "2026-12-06-bizhan-sh9-sh14",
+      "sections": 6,
+      "blocks": 421,
+      "drafts": 421,
+      "published": 0,
+      "changes": 5,
+      "remainingFlags": [],
+      "status": "serializable transaction and read-only QC passed; all Draft, original text SHA256 unchanged, live ledger synced",
+      "checkpoint": "docs/shahnameh-bizhan-sh9-14-qc-checkpoint-2026-12-06.json",
+      "report": "docs/shahnameh-bizhan-sh9-14-report-2026-12-06.md"
+    },
+    {
+      "id": "2026-12-06-12rokh-sh1-sh8",
+      "sections": 8,
+      "blocks": 592,
+      "drafts": 592,
+      "published": 0,
+      "changes": 11,
+      "remainingFlags": [
+        "shahname/12rokh/sh8:69"
+      ],
+      "status": "independent QC: full coverage, IDs/order/text preserved; one variant flag retained",
+      "checkpoint": ".local-upload-metadata/classics-text/checkpoint-12rokh1-8-20261206.json"
+    },
+    {
+      "id": "2026-12-06-12rokh-sh9-sh16",
+      "sections": 8,
+      "blocks": 809,
+      "drafts": 809,
+      "published": 0,
+      "changes": 13,
+      "remainingFlags": [],
+      "remainingSectionFlags": [],
+      "status": "full review; QC 809 nonempty Draft meanings, all flags zero; 352 glossary entries and 59 notes; original text and previous metadata preserved",
+      "checkpoint": "docs/shahnameh-12rokh-sh9-sh16-qc-checkpoint-2026-12-06.md"
+    },
+    {
+      "id": "2026-12-06-12rokh-sh25-sh30",
+      "sections": 6,
+      "blocks": 95,
+      "drafts": 95,
+      "published": 0,
+      "changes": 4,
+      "resolvedFlags": [
+        "shahname/12rokh/sh28:3"
+      ],
+      "remainingFlags": [],
+      "status": "post-commit QC verified source text/IDs, all Draft; backup hash matched",
+      "checkpoint": ".local-upload-metadata/classics-text/checkpoint-12rokh25-30-20261206.json"
+    },
+    {
+      "id": "2026-12-06-12rokh-sh17-sh24",
+      "sections": 8,
+      "blocks": 482,
+      "drafts": 482,
+      "published": 0,
+      "changes": 5,
+      "resolvedFlags": [
+        "shahname/12rokh/sh20:15"
+      ],
+      "remainingFlags": [
+        "shahname/12rokh/sh18:118",
+        "shahname/12rokh/sh20:24"
+      ],
+      "status": "serializable commit and read-only QC passed; all 482 unique nonempty Drafts; source poem SHA stable; ledger scoped sync",
+      "checkpoint": "docs/shahnameh-12rokh-sh17-24-qc-checkpoint-2026-12-06.json",
+      "report": "docs/shahnameh-12rokh-sh17-24-report-2026-12-06.md"
+    },
+    {
+      "id": "2026-12-06-12rokh-sh31-sh38",
+      "sections": 8,
+      "blocks": 540,
+      "drafts": 540,
+      "published": 0,
+      "changes": 2,
+      "remainingFlags": [
+        "shahname/12rokh/sh35:22",
+        "shahname/12rokh/sh36:45"
+      ],
+      "remainingSectionFlags": [
+        "shahname/12rokh/sh36"
+      ],
+      "status": "full QC; all Draft nonempty; 205 glossaries/58 notes; poem unchanged",
+      "checkpoint": "docs/shahnameh-12rokh-sh31-sh38-qc-checkpoint-2026-12-06.md"
+    },
+    {
+      "id": "2026-12-06-mahmood-sh1-sh10",
+      "sections": 10,
+      "blocks": 942,
+      "drafts": 942,
+      "published": 0,
+      "changes": 4,
+      "remainingFlags": [
+        "shahname/mahmood/sh1:29",
+        "shahname/mahmood/sh1:50",
+        "shahname/mahmood/sh2:42",
+        "shahname/mahmood/sh3:106",
+        "shahname/mahmood/sh7:41",
+        "shahname/mahmood/sh9:8"
+      ],
+      "status": "post-commit QC verified IDs/poem and Draft; four edits and one narrative correction; backup hash matched",
+      "checkpoint": ".local-upload-metadata/classics-text/checkpoint-mahmood1-10-20261206.json"
+    },
+    {
+      "id": "2026-12-06-mahmood-sh31-sh40",
+      "sections": 10,
+      "blocks": 290,
+      "drafts": 290,
+      "published": 0,
+      "changes": 1,
+      "remainingFlags": [
+        "shahname/mahmood/sh35:28"
+      ],
+      "status": "all metadata/prose/meaning reviewed; post-commit QC verified original text/IDs and Draft",
+      "checkpoint": ".local-upload-metadata/classics-text/checkpoint-mahmood31-40-20261206.json"
+    },
+    {
+      "id": "2026-12-06-mahmood-sh11-sh20",
+      "sections": 10,
+      "blocks": 959,
+      "drafts": 959,
+      "published": 0,
+      "changes": 9,
+      "resolvedFlags": 1,
+      "remainingFlags": 8,
+      "status": "10/10 Ganjoor source checks; full read-only QC, hashes unchanged, all Draft; 9 minimal documented edits",
+      "checkpoint": "docs/shahnameh-mahmood-sh11-20-qc-checkpoint-2026-12-06.json",
+      "report": "docs/shahnameh-mahmood-sh11-20-report-2026-12-06.md"
+    },
+    {
+      "id": "2026-12-06-mahmood-sh21-sh30",
+      "sections": 10,
+      "blocks": 660,
+      "drafts": 660,
+      "published": 0,
+      "changes": 9,
+      "remainingFlags": [
+        "shahname/mahmood/sh23:10"
+      ],
+      "status": "full review; poem/IDs preserved; 320 glossaries/75 notes; all Draft",
+      "checkpoint": "docs/shahnameh-mahmood-sh21-sh30-qc-checkpoint-2026-12-06.md"
+    },
+    {
+      "id": "2026-12-06-lohrasp-sh6-sh10",
+      "sections": 5,
+      "blocks": 263,
+      "drafts": 263,
+      "published": 0,
+      "changes": 10,
+      "resolvedFlags": 2,
+      "remainingFlags": [
+        "shahname/lohrasp/sh9:9",
+        "shahname/lohrasp/sh9:39",
+        "shahname/lohrasp/sh9:57"
+      ],
+      "status": "5/5 Ganjoor checks exact; QC presence/empty/metadata/history/hash all passed; all Draft",
+      "checkpoint": "docs/shahnameh-lohrasp-sh6-10-qc-checkpoint-2026-12-06.json",
+      "report": "docs/shahnameh-lohrasp-sh6-10-report-2026-12-06.md"
+    },
+    {
+      "id": "2026-12-06-mahmood-sh41-sh47",
+      "sections": 7,
+      "blocks": 253,
+      "drafts": 253,
+      "published": 0,
+      "remainingFlags": [
+        "shahname/mahmood/sh43:1",
+        "shahname/mahmood/sh43:32",
+        "shahname/mahmood/sh44:77",
+        "shahname/mahmood/sh47:30"
+      ],
+      "status": "QC all Draft/source IDs/text/metadata; stale-check refresh preserved concurrent audit history; hash verified",
+      "checkpoint": ".local-upload-metadata/classics-text/checkpoint-mahmood41-47-20261206.json"
+    },
+    {
+      "id": "2026-12-06-lohrasp-sh1-sh5",
+      "sections": 5,
+      "blocks": 197,
+      "drafts": 197,
+      "published": 0,
+      "remainingFlags": [
+        "shahname/lohrasp/sh1:7",
+        "shahname/lohrasp/sh3:43"
+      ],
+      "status": "QC original text/IDs/meanings and metadata preserved; hash verified; Draft only",
+      "checkpoint": ".local-upload-metadata/classics-text/checkpoint-lohrasp1-5-20261206.json"
+    },
+    {
+      "id": "2026-12-06-lohrasp-sh17",
+      "sections": 1,
+      "blocks": 74,
+      "drafts": 74,
+      "published": 0,
+      "changes": 1,
+      "remainingFlags": [],
+      "status": "full audit and QC; syntactic meaning corrected with history; original text preserved",
+      "checkpoint": ".local-upload-metadata/classics-text/checkpoint-lohrasp17-20261206.json"
+    },
+    {
+      "id": "2026-12-06-goshtasp-sh1-sh10",
+      "sections": 10,
+      "blocks": 433,
+      "drafts": 433,
+      "published": 0,
+      "changes": 1,
+      "remainingFlags": [
+        "shahname/goshtasp/sh2:22",
+        "shahname/goshtasp/sh6:18",
+        "shahname/goshtasp/sh10:69",
+        "shahname/goshtasp/sh10:90"
+      ],
+      "status": "full review and QC; histories/sources preserved; all Draft; backup hash matched",
+      "checkpoint": ".local-upload-metadata/classics-text/checkpoint-goshtasp1-10-20261206.json"
+    },
+    {
+      "id": "2026-12-06-lohrasp-sh11-sh16",
+      "sections": 6,
+      "blocks": 365,
+      "drafts": 365,
+      "published": 0,
+      "changes": 6,
+      "resolvedFlags": [
+        "shahname/lohrasp/sh13:46"
+      ],
+      "remainingFlags": [
+        "shahname/lohrasp/sh11:16",
+        "shahname/lohrasp/sh12:28",
+        "shahname/lohrasp/sh13:6",
+        "shahname/lohrasp/sh13:12",
+        "shahname/lohrasp/sh13:16",
+        "shahname/lohrasp/sh13:17",
+        "shahname/lohrasp/sh13:20",
+        "shahname/lohrasp/sh13:28",
+        "shahname/lohrasp/sh13:40",
+        "shahname/lohrasp/sh14:3",
+        "shahname/lohrasp/sh14:7",
+        "shahname/lohrasp/sh14:9",
+        "shahname/lohrasp/sh14:20",
+        "shahname/lohrasp/sh15:33",
+        "shahname/lohrasp/sh15:45"
+      ],
+      "remainingSectionFlags": 5,
+      "status": "post-commit independent QC, original poem/IDs stable; all Draft; sh16 unflagged",
+      "checkpoint": "docs/shahname-lohrasp-sh11-sh16-qc-checkpoint-2026-12-06.md"
+    },
+    {
+      "id": "2026-12-06-goshtasp-sh11-sh20",
+      "sections": 10,
+      "blocks": 383,
+      "drafts": 383,
+      "published": 0,
+      "changes": 72,
+      "resolvedFlags": 71,
+      "remainingFlags": 50,
+      "status": "serializable transaction; read-only QC passed; Ganjoor source 10/10 matched, zero text/ID mismatch; all Draft",
+      "checkpoint": "docs/shahnameh-goshtasp-sh11-20-qc-checkpoint-2026-12-06.json",
+      "report": "docs/shahnameh-goshtasp-sh11-20-report-2026-12-06.md"
+    },
+    {
+      "id": "2026-12-06-7esfandyar-sh11-sh15",
+      "sections": 5,
+      "blocks": 261,
+      "drafts": 261,
+      "published": 0,
+      "reviewedFlags": 108,
+      "resolvedFlags": 75,
+      "remainingFlags": 33,
+      "status": "5/5 Ganjoor source matches; serializable transaction and read-only QC passed; hashes stable, all Draft",
+      "checkpoint": "docs/shahnameh-7esfandyar-sh11-15-qc-checkpoint-2026-12-06.json",
+      "report": "docs/shahnameh-7esfandyar-sh11-15-report-2026-12-06.md"
+    },
+    {
+      "id": "2026-12-06-goshtasp-sh21-sh25",
+      "sections": 5,
+      "blocks": 205,
+      "drafts": 205,
+      "published": 0,
+      "changes": "annotation/glossary/notes normalization plus narrative meaning sh23:18",
+      "remainingFlags": 29,
+      "status": "QC verified 205 Draft; poem text/IDs stable; glossary/note structure corrected without loss; unresolved flags documented",
+      "checkpoint": ".local-upload-metadata/classics-text/checkpoint-goshtasp21-25-20261206.json"
+    },
+    {
+      "id": "2026-12-06-goshtasp-sh26-sh30",
+      "sections": 5,
+      "blocks": 274,
+      "drafts": 274,
+      "published": 0,
+      "remainingFlags": 24,
+      "status": "QC passed; original text/IDs stable; pair-style glossaries normalized with source/history; production untouched",
+      "checkpoint": ".local-upload-metadata/classics-text/checkpoint-goshtasp26-30-20261206.json"
+    },
+    {
+      "id": "2026-12-06-goshtasp-sh31-sh33",
+      "sections": 3,
+      "blocks": 227,
+      "drafts": 227,
+      "published": 0,
+      "changes": 14,
+      "reviewedFlags": 117,
+      "resolvedFlags": 95,
+      "remainingFlags": 22,
+      "status": "QC independently passed; all Draft nonempty, original poem/IDs unchanged; section flags retained as appropriate",
+      "checkpoint": "docs/shahname-goshtasp-sh31-sh33-qc-checkpoint-2026-12-06.md"
+    },
+    {
+      "id": "2026-12-06-7esfandyar-sh1-sh5",
+      "sections": 5,
+      "blocks": 232,
+      "drafts": 232,
+      "published": 0,
+      "reviewedFlags": 67,
+      "resolvedFlags": 51,
+      "remainingFlags": 16,
+      "status": "Ganjoor local source 5/5 matched; read-only QC confirms no blanks, stable IDs/text, all Draft",
+      "checkpoint": "docs/shahnameh-7esfandyar-sh1-5-qc-checkpoint-2026-12-06.json",
+      "report": "docs/shahnameh-7esfandyar-sh1-5-report-2026-12-06.md"
+    },
+    {
+      "id": "2026-12-06-7esfandyar-sh6-sh10",
+      "sections": 5,
+      "blocks": 355,
+      "drafts": 355,
+      "published": 0,
+      "changes": 3,
+      "remainingFlags": 39,
+      "status": "QC passed; source IDs/text/glossary/history stable; backup hash matched; all Draft",
+      "checkpoints": [
+        ".local-upload-metadata/classics-text/checkpoint-7esfandyar6-7-20261206.json",
+        ".local-upload-metadata/classics-text/checkpoint-7esfandyar8-10-20261206.json"
+      ]
+    },
+    {
+      "id": "2026-12-06-esfandyar-sh11-sh20",
+      "sections": 10,
+      "blocks": 505,
+      "drafts": 505,
+      "published": 0,
+      "reviewedFlags": 97,
+      "resolvedFlags": 39,
+      "remainingFlags": 58,
+      "changes": "meaning sh19:9; glossary objects normalized, 163 explanatory entries moved to notes without loss",
+      "status": "10/10 Ganjoor text matches; read-only QC confirms no blanks, stable poem IDs/text, all Draft",
+      "checkpoint": "docs/shahname-v3-batches/esfandyar-sh11-20-checkpoint-2026-12-06.json",
+      "report": "docs/shahname-v3-batches/esfandyar-sh11-20-report-2026-12-06.md"
+    },
+    {
+      "id": "2026-12-06-esfandyar-sh1-sh10",
+      "sections": 10,
+      "blocks": 441,
+      "drafts": 441,
+      "published": 0,
+      "reviewedFlags": 271,
+      "resolvedFlags": 161,
+      "remainingFlags": 110,
+      "meaningEdits": 6,
+      "glossaryNotesMoved": 55,
+      "status": "full audit of all content/metadata; QC confirms stable poem text/order/IDs, nonempty Drafts, all Draft",
+      "checkpoint": "docs/shahnameh-esfandyar-sh1-sh10-qc-checkpoint-2026-12-06.md"
+    }
+  ]
+}

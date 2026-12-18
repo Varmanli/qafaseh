@@ -1,0 +1,33 @@
+{
+  "batch": "kkavoos-hamavaran-20261206",
+  "editionId": "shahnameh-ganjoor-d275703c5b53",
+  "paths": [
+    {"path":"shahname/kkavoos/sh11","globalOrder":130,"couplets":73,"drafts":73,"flags":0},
+    {"path":"shahname/kkavoos/sh12","globalOrder":131,"couplets":36,"drafts":36,"flags":0},
+    {"path":"shahname/kkavoos/sh13","globalOrder":132,"couplets":24,"drafts":24,"flags":0},
+    {"path":"shahname/kkavoos/sh14","globalOrder":133,"couplets":59,"drafts":59,"flags":0},
+    {"path":"shahname/kkavoos/sh15","globalOrder":134,"couplets":5,"drafts":5,"flags":0},
+    {"path":"shahname/kkavoos/sh16","globalOrder":135,"couplets":119,"drafts":119,"flags":0},
+    {"path":"shahname/kkavoos/sh17","globalOrder":136,"couplets":39,"drafts":39,"flags":0},
+    {"path":"shahname/hamavaran/sh1","globalOrder":138,"couplets":71,"drafts":71,"flags":0},
+    {"path":"shahname/hamavaran/sh2","globalOrder":139,"couplets":50,"drafts":50,"flags":0},
+    {"path":"shahname/hamavaran/sh3","globalOrder":140,"couplets":82,"drafts":82,"flags":0},
+    {"path":"shahname/hamavaran/sh4","globalOrder":141,"couplets":53,"drafts":53,"flags":0},
+    {"path":"shahname/hamavaran/sh5","globalOrder":142,"couplets":37,"drafts":37,"flags":1,"unresolvedVerseFlags":[16]},
+    {"path":"shahname/hamavaran/sh6","globalOrder":143,"couplets":55,"drafts":55,"flags":1,"unresolvedVerseFlags":[54]},
+    {"path":"shahname/hamavaran/sh7","globalOrder":144,"couplets":22,"drafts":22,"flags":0}
+  ],
+  "totals": {"sections":14,"couplets":725,"drafts":725,"missingOrEmpty":0,"resolvedFlags":2,"remainingFlags":2,"meaningEdits":1},
+  "meaningEdit": {"path":"shahname/kkavoos/sh14","verse":23,"reason":"hand that turns indigo is Kalahur's, not Rostam's","source":"https://literatureofiranian.com/authors/ferdousi/shahname/en/kkavoos/ferdousi-shahname-kkavoos-sh14"},
+  "resolvedFlags": [
+    {"path":"shahname/hamavaran/sh5","verse":9,"reason":"syntax clarifies the reading; original poem retained"},
+    {"path":"shahname/hamavaran/sh7","verse":15,"reason":"transcription comparison supports befar mud; original poem retained","source":"https://farda.us/library/shahname.pdf#page=286"}
+  ],
+  "unresolvedFlags": [
+    {"path":"shahname/hamavaran/sh5","verse":16,"reason":"variant possibility az bad/az baz or bazu could not be adjudicated from a reliable critical source"},
+    {"path":"shahname/hamavaran/sh6","verse":54,"reason":"available transcriptions support current text, but an alternate reported reading needs authoritative collation"}
+  ],
+  "transaction": "committed",
+  "postCommitQC": {"allSourceCoupletsMatch":true,"oneDraftPerCouplet":true,"allDraftsNonempty":true,"status":"draft for all 14","narrativeAndSummaryReviewed":true,"textBlocksChanged":false},
+  "updatedAt": "2026-12-06"
+}

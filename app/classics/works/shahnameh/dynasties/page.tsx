@@ -6,7 +6,6 @@ import { LiteraryWorkShell } from "@/components/classics/LiteraryWorkShell";
 import { getWorkBySlug, toPersianDigits } from "@/lib/classics/catalog";
 import { SHAHNAMEH_ROUTES } from "@/lib/classics/catalog/capabilities";
 import { readCharacters } from "@/lib/classics/ferdowsi/character-store";
-import { readStories } from "@/lib/classics/ferdowsi/story-store";
 import { publicEdition } from "@/lib/classics/text/store";
 
 export const metadata: Metadata = {
@@ -46,9 +45,8 @@ export default async function ShahnamehDynastiesPage() {
   const work = getWorkBySlug("shahnameh");
   if (!work) notFound();
 
-  const [characters, stories, textEdition] = await Promise.all([
+  const [characters, textEdition] = await Promise.all([
     readCharacters().catch(() => []),
-    readStories().catch(() => []),
     publicEdition("shahnameh"),
   ]);
 
@@ -88,7 +86,7 @@ export default async function ShahnamehDynastiesPage() {
           <div className="home-section-heading">
             <h2 id="periods-heading">ادوار سه‌گانهٔ شاهنامه</h2>
             <Link href={SHAHNAMEH_ROUTES.stories}>
-              <span>همه داستان‌ها ({toPersianDigits(stories.length)})</span>
+              <span>همهٔ روایت‌ها</span>
               <ArrowLeft size={16} aria-hidden="true" />
             </Link>
           </div>
@@ -109,9 +107,9 @@ export default async function ShahnamehDynastiesPage() {
                     <ArrowLeft size={14} aria-hidden="true" />
                   </Link>
                   <Link
-                    href={`${SHAHNAMEH_ROUTES.stories}?era=${encodeURIComponent(period.eraFilter)}`}
+                    href={`${SHAHNAMEH_ROUTES.stories}?era=${encodeURIComponent(period.num === "۰۳" ? "تاریخی" : period.eraFilter)}`}
                   >
-                    <span>داستان‌ها</span>
+                    <span>روایت‌ها</span>
                     <ArrowLeft size={14} aria-hidden="true" />
                   </Link>
                 </div>

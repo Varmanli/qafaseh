@@ -6,6 +6,7 @@ import { READING_MODES, readingHref, readingPlan, type ReaderChunk, type ReaderS
 import { siteFontStack } from "@/lib/settings/fonts";
 import { OriginalText, ReaderProse } from "./ReaderText";
 import { ReaderContents, ReaderPreferences, shahnamehDefaultSettings, type ReaderSettings } from "./ReaderControls";
+import { useReaderSizeKey } from "./reader-size";
 
 const BUFFER_SIZE = 5;
 const PREFETCH_DISTANCE = 650;
@@ -30,6 +31,7 @@ export function ReadingSession({ slug, title, edition, sections, position, setti
   const bottom = useRef<HTMLDivElement>(null);
   const contentsButton = useRef<HTMLButtonElement>(null);
   const settingsButton = useRef<HTMLButtonElement>(null);
+  const sizeKey = useReaderSizeKey();
   const plan = useMemo(() => readingPlan(sections, position.mode), [sections, position.mode]);
   const start = Math.max(0, plan.chunks.findIndex(chunk => chunk.section.id === position.section && chunk.page === position.page));
   const [loaded, setLoaded] = useState<{ index: number; chunk: ReaderChunk }[]>([]);
@@ -235,7 +237,7 @@ export function ReadingSession({ slug, title, edition, sections, position, setti
     commit();
     if (panel) { event.preventDefault(); closePanel(); }
   }} data-work={slug} style={{
-    "--reading-size": `${settings.size}px`, "--reading-spacing": settings.spacing,
+    "--reading-size": `${settings[sizeKey]}px`, "--reading-spacing": settings.spacing,
     "--reading-width": `${settings.width}px`, "--reading-font": font, "--reading-poem": font,
   } as CSSProperties}>
     <header className="focus-reader-toolbar">
@@ -278,7 +280,7 @@ export function ReadingSession({ slug, title, edition, sections, position, setti
               <h2>{target.section.title}</h2>
               {target.page > 1 && <small>ادامهٔ بخش · صفحهٔ {target.page.toLocaleString("fa-IR")}</small>}
             </header>
-            {position.mode === "original" ? <><OriginalText {...chunk} showOrnament={slug === "shahnameh"} link={block => readingHref(target.section, { mode: "original", page: target.page, section: target.section.id, block })} /><ReaderProse passages={[]} images={chunk.images} title={target.section.title} mode="original" /></> : <ReaderProse {...chunk} title={target.section.title} mode={position.mode} />}
+            {position.mode === "original" ? <><OriginalText {...chunk} showOrnament={slug === "shahnameh" || slug === "golestan"} link={block => readingHref(target.section, { mode: "original", page: target.page, section: target.section.id, block })} /><ReaderProse passages={[]} images={chunk.images} title={target.section.title} mode="original" /></> : <ReaderProse {...chunk} title={target.section.title} mode={position.mode} />}
           </article>;
         })}
         {last !== undefined && last < plan.chunks.length - 1 && <div ref={bottom} className="focus-reader-edge"><button type="button" disabled={pending !== null} onClick={() => void load(last + 1, "next")}>{pending === last + 1 ? "در حال بارگذاری…" : failed === last + 1 ? "تلاش دوباره برای بخش بعد" : "خواندن بخش بعد"}</button></div>}

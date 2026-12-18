@@ -364,7 +364,8 @@ export function GolestanReader({
       dir="rtl"
       style={
         {
-          "--size": settings.size + "px",
+          "--desktop-size": settings.size + "px",
+          "--mobile-size": settings.mobileSize + "px",
           "--spacing": settings.spacing,
           "--width": settings.width + "px",
           "--font":
