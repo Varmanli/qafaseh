@@ -874,7 +874,7 @@ html:has(.gl-panel[open]) {
 }
 .gl-text {
   --size: var(--desktop-size);
-  font: 400 var(--size) / var(--spacing)
+  font: 400 var(--size) / var(--gl-line-height)
     var(--font, Vazirmatn, Tahoma, sans-serif);
   overflow-wrap: anywhere;
   animation: gl-fade 0.26s;
@@ -995,7 +995,7 @@ html:has(.gl-panel[open]) {
     border-block-start: 1px solid color-mix(in srgb, var(--line) 60%, transparent);
   }
   .gl-couplet > .gl-number {
-    top: calc((.6 + var(--spacing) / 2) * var(--size));
+    top: calc((.6 + var(--gl-line-height) / 2) * var(--size));
   }
   .gl-pair {
     grid-template-columns: minmax(0, 1fr);

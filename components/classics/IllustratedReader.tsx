@@ -21,7 +21,7 @@ export function readerStyle(settings: ReaderSettings) {
   return {
     "--desktop-size": settings.size + "px",
     "--mobile-size": settings.mobileSize + "px",
-    "--spacing": settings.spacing,
+    "--gl-line-height": settings.spacing,
     "--width": settings.width + "px",
     "--font": settings.font === "site" ? undefined : siteFontStack(settings.font),
   } as CSSProperties;
