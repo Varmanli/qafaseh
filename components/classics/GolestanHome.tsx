@@ -12,7 +12,6 @@ export function GolestanHome() {
       slug: story.slug,
       href: base + "/" + story.slug,
       title: story.title,
-      hideResumeTitle: story.slug === "hikayat-03",
       summary: story.summary,
       image: story.image,
       imageAlt: story.imageAlt,

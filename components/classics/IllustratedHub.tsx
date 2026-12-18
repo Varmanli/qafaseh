@@ -28,7 +28,6 @@ export type IllustratedCard = Painting & {
   slug: string;
   href: string;
   title: string;
-  hideResumeTitle?: boolean;
   summary: string;
   label: string;
   chapter: number;
@@ -206,7 +205,7 @@ export function IllustratedHub({
               {randomLabel}
             </button>
           </div>
-          {resume && !resume.hideResumeTitle && <p className="gl-last">{resume.title}</p>}
+          {resume && <p className="gl-last">{resume.title}</p>}
         </div>
         <div className="gl-gallery">
           <button aria-label="نگارهٔ بعدی" onClick={() => setSlide((slide + 1) % selected.length)}>
