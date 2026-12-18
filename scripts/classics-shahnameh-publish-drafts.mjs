@@ -29,6 +29,7 @@ import pg from "pg";
 
 const WORK_ID = "shahnameh";
 const EDITION_ID = "shahnameh-ganjoor-d275703c5b53";
+const SUPERSEDED_READER_REVISIONS = new Set(["0fe2df5e-b0ff-4003-a937-480c05fb0f64"]);
 const MAX_READER_TEXT_LENGTH = 30_000;
 const BATCH_SIZE = 1000;
 
@@ -177,6 +178,7 @@ async function buildPlan(client, batchId, promotedAt) {
     textSections: 0,
     alreadyHasNarrative: 0,
     willPromoteNarrative: 0,
+    willReplaceSupersededNarrative: 0,
     alreadyHasSummary: 0,
     willPromoteSummary: 0,
     sectionsNeedingHumanReview: 0,
@@ -202,6 +204,7 @@ async function buildPlan(client, batchId, promotedAt) {
 
     const existingNarrative = typeof nextReader.narrative === "string" ? nextReader.narrative.trim() : "";
     const existingSummary = typeof nextReader.summary === "string" ? nextReader.summary.trim() : "";
+    const existingRevision = typeof nextReader.revision === "string" ? nextReader.revision : "";
 
     let changed = false;
 
@@ -209,6 +212,10 @@ async function buildPlan(client, batchId, promotedAt) {
       if (!existingNarrative) {
         nextReader.narrative = draftNarrative;
         sectionStats.willPromoteNarrative++;
+        changed = true;
+      } else if (existingNarrative !== draftNarrative && SUPERSEDED_READER_REVISIONS.has(existingRevision)) {
+        nextReader.narrative = draftNarrative;
+        sectionStats.willReplaceSupersededNarrative++;
         changed = true;
       } else {
         sectionStats.alreadyHasNarrative++;
@@ -218,6 +225,7 @@ async function buildPlan(client, batchId, promotedAt) {
             globalOrder: row.global_order,
             fullPath: row.full_path,
             title: row.title,
+            existingRevision,
             existingLength: existingNarrative.length,
             draftLength: draftNarrative.length,
             action: "preserved_existing",
@@ -283,6 +291,7 @@ async function buildPlan(client, batchId, promotedAt) {
   }
 
   const annotationInserts = [];
+  const annotationMetadataUpdates = [];
   const meaningConflicts = [];
   const meaningStats = {
     totalBlocks: blkRes.rows[0].total_blocks,
@@ -292,6 +301,7 @@ async function buildPlan(client, batchId, promotedAt) {
     willInsertWithGlossary: 0,
     willInsertGlossaryItems: 0,
     willInsertWithNotes: 0,
+    willEnrichExistingMeanings: 0,
     meaningsNeedingHumanReview: 0,
     conflictExistingDifferFromDraft: 0,
   };
@@ -302,10 +312,45 @@ async function buildPlan(client, batchId, promotedAt) {
 
     const existing = existingMeanings.get(blockId);
     if (existing) {
-      const existingGlossaryLen = normalizeGlossary(existing.metadata?.glossary).length;
-      const draftGlossaryLen = normalizeGlossary(srcMeta.glossary).length;
+      const existingMeta = existing.metadata && typeof existing.metadata === "object" ? existing.metadata : {};
+      const existingGlossary = normalizeGlossary(existingMeta.glossary);
+      const existingNotes = normalizeNotes(existingMeta.notes);
+      const draftGlossary = normalizeGlossary(srcMeta.glossary);
+      const draftNotes = normalizeNotes(srcMeta.notes);
       const bodyDiffers = (existing.body || "").trim() !== (draftRow.body || "").trim();
-      if (bodyDiffers || (existingGlossaryLen === 0 && draftGlossaryLen > 0)) {
+
+      const needsGlossary = existingGlossary.length === 0 && draftGlossary.length > 0;
+      const needsNotes = existingNotes.length === 0 && draftNotes.length > 0;
+      const needsReviewFlag = existingMeta.needsHumanReview === undefined && Boolean(srcMeta.needsHumanReview);
+
+      if (needsGlossary || needsNotes || needsReviewFlag) {
+        const nextMeta = {
+          ...existingMeta,
+          ...(needsGlossary ? { glossary: draftGlossary } : {}),
+          ...(needsNotes ? { notes: draftNotes } : {}),
+          ...(needsReviewFlag
+            ? {
+                needsHumanReview: Boolean(srcMeta.needsHumanReview),
+                reviewNote: typeof srcMeta.reviewNote === "string" ? srcMeta.reviewNote : "",
+              }
+            : {}),
+          enrichmentAudit: {
+            source: "classics-shahnameh-publish-drafts",
+            batchId,
+            enrichedFromDraftId: draftRow.id,
+            enrichedAt: promotedAt,
+          },
+        };
+        annotationMetadataUpdates.push({
+          annotationId: existing.id,
+          textBlockId: blockId,
+          previousMetadata: structuredClone(existingMeta),
+          nextMetadata: nextMeta,
+        });
+        meaningStats.willEnrichExistingMeanings++;
+      }
+
+      if (bodyDiffers) {
         meaningStats.conflictExistingDifferFromDraft++;
         meaningConflicts.push({
           textBlockId: blockId,
@@ -313,9 +358,8 @@ async function buildPlan(client, batchId, promotedAt) {
           existingMeaningId: existing.id,
           draftMeaningId: draftRow.id,
           bodyDiffers,
-          existingGlossaryLen,
-          draftGlossaryLen,
-          action: "preserved_existing",
+          enrichedMetadata: needsGlossary || needsNotes || needsReviewFlag,
+          action: "preserved_existing_body",
         });
       }
       continue;
@@ -348,6 +392,7 @@ async function buildPlan(client, batchId, promotedAt) {
     meaningStats,
     sectionUpdates,
     annotationInserts,
+    annotationMetadataUpdates,
     conflicts: {
       sectionNarratives: sectionConflicts.narratives,
       sectionSummaries: sectionConflicts.summaries,
@@ -373,7 +418,21 @@ async function applyPlan(client, plan) {
     );
   }
 
-  // 2. Insert new 'meaning' rows into classics.text_block_annotations in batches
+  // 2. Enrich existing 'meaning' metadata (preserving body) in batches
+  for (let i = 0; i < plan.annotationMetadataUpdates.length; i += BATCH_SIZE) {
+    const batch = plan.annotationMetadataUpdates.slice(i, i + BATCH_SIZE);
+    const ids = batch.map((item) => item.annotationId);
+    const metas = batch.map((item) => JSON.stringify(item.nextMetadata));
+    await client.query(
+      `UPDATE classics.text_block_annotations a
+       SET metadata = u.metadata::jsonb, updated_at = now()
+       FROM unnest($1::text[], $2::text[]) AS u(id, metadata)
+       WHERE a.id = u.id AND a.annotation_type = 'meaning'`,
+      [ids, metas],
+    );
+  }
+
+  // 3. Insert new 'meaning' rows into classics.text_block_annotations in batches
   for (let i = 0; i < plan.annotationInserts.length; i += BATCH_SIZE) {
     const batch = plan.annotationInserts.slice(i, i + BATCH_SIZE);
     const ids = batch.map((r) => r.id);
@@ -495,6 +554,17 @@ async function runRollback(client, rollbackFile, apply) {
     deletedAnnotations += res.rowCount;
   }
 
+  let restoredAnnotationMetadata = 0;
+  for (const item of snapshot.previousAnnotationMetadata ?? []) {
+    const res = await client.query(
+      `UPDATE classics.text_block_annotations
+       SET metadata = $2::jsonb, updated_at = now()
+       WHERE id = $1 AND annotation_type = 'meaning'`,
+      [item.annotationId, JSON.stringify(item.previousMetadata)],
+    );
+    restoredAnnotationMetadata += res.rowCount;
+  }
+
   let restoredSections = 0;
   for (const item of snapshot.previousSectionReaders) {
     if (item.previousReader === null) {
@@ -524,6 +594,8 @@ async function runRollback(client, rollbackFile, apply) {
     batchId: snapshot.batchId,
     expectedDeletedAnnotations: snapshot.insertedAnnotationIds.length,
     deletedAnnotations,
+    expectedRestoredAnnotationMetadata: (snapshot.previousAnnotationMetadata ?? []).length,
+    restoredAnnotationMetadata,
     expectedRestoredSections: snapshot.previousSectionReaders.length,
     restoredSections,
   };
@@ -643,6 +715,10 @@ async function main() {
       workId: WORK_ID,
       editionId: EDITION_ID,
       insertedAnnotationIds: plan.annotationInserts.map((r) => r.id),
+      previousAnnotationMetadata: plan.annotationMetadataUpdates.map((u) => ({
+        annotationId: u.annotationId,
+        previousMetadata: u.previousMetadata,
+      })),
       previousSectionReaders: plan.sectionUpdates.map((u) => ({
         sectionId: u.sectionId,
         previousReader: u.previousReader,
